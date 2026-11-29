@@ -1,0 +1,48 @@
+id: nlt-lesson-load
+module: navigating-life-transitions
+type: lesson
+title: Make the invisible workload visible
+summary: Notice direct tasks, coordination, and uneven costs without assuming a shared transition.
+minutes: 6
+mode: solo
+intensity: deep
+cards:
+  - heading: Name the change without assuming who owns it
+    body: >-
+      A job loss may directly affect one person; an illness may happen to one person while others
+      provide care; a new baby may bring physical recovery as well as new tasks. A bereavement may
+      change one person's world while another is less affected. Ask whose experience is being
+      described rather than calling every transition “ours.”
+  - heading: Count the work around the work
+    body: >-
+      A medical visit may involve transport, finding an accessible clinic, arranging time off,
+      insurance or benefit forms, waiting, and following up. Infant care may include noticing
+      supplies and booking appointments, not only feeding. Care also has emotional, physical,
+      financial, and opportunity costs; the person receiving care may be managing symptoms and
+      navigating systems too.
+  - heading: Unequal is not automatically unfair, but it deserves attention
+    body: >-
+      Time, income, disability, paid leave, family expectations, discrimination, and access to
+      services affect what each person can do. A count of chores alone does not establish fairness.
+      Look at the whole cost, who has a genuine choice, and whether rest and necessary care are
+      possible. Do not make the more burdened person solely responsible for organizing relief.
+  - heading: Choose one possible adjustment
+    body: >-
+      Pick one task and separate doing it from remembering and coordinating it. If appropriate,
+      consider whether it could be delayed, simplified, handled by a willing helper, or supported
+      by a service. No one is automatically available, and an ill or disabled person retains
+      authority over their own care and what information is shared.
+  - heading: Work alone if that fits
+    body: >-
+      You can map your own workload without showing it to anyone. Where fear, abuse, coercion,
+      violence, or monitoring exists, do not use a workload discussion together; individual
+      specialist support may be a better option. A workload map cannot determine safety.
+takeaway:
+  question: What makes a workload picture more useful than counting visible chores alone?
+  options:
+    - Include coordination, recovery, and constraints alongside the tasks themselves.
+    - Assume both people have identical time and capacity.
+    - Ask the most burdened person to organize everyone else's work indefinitely.
+  answer: 0
+  explanation: A fuller picture includes hidden effort and unequal constraints without assigning blame or assuming an equal split is possible.
+sources: []

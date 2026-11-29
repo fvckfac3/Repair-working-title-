@@ -1,5 +1,5 @@
 {
-  "version": "c4c66833ccc6",
+  "version": "4460e16468d5",
   "modules": [
     {
       "slug": "calming-the-storm",
@@ -534,9 +534,784 @@
         "journal": "What I am not ready to say aloud",
         "ritual": "Six-week personal clarity check"
       }
+    },
+    {
+      "slug": "navigating-life-transitions",
+      "title": "Navigating Big Life Transitions",
+      "tier": "D",
+      "order": 15,
+      "tagline": "Make room for change, unequal burdens, and choices about support.",
+      "description": "Explore practical and emotional adjustments to caregiving, job loss, illness, a new baby, grief, or another major change. A transition may affect one person or several in different ways; use the solo material without a partner, and choose joint conversations only when freely wanted and appropriate. This is educational content, not medical, mental health, legal, or financial advice. It cannot assess safety or replace individualized support.",
+      "status": "in_review",
+      "intensity": "deep",
+      "gating": {
+        "adultsOnly": false,
+        "confirmations": [],
+        "therapistRecommended": false,
+        "hiddenInSafetyMode": false
+      },
+      "outline": {
+        "assessment": "Transition needs check",
+        "lessons": [
+          "Make the invisible workload visible",
+          "Plan for changing capacity",
+          "Let grief and meaning have different rhythms",
+          "Build support beyond the couple"
+        ],
+        "exercises": [
+          "Map the load without assigning blame",
+          "Make a flexible next-few-days plan",
+          "Make a support request, your way"
+        ],
+        "conversations": [
+          "Negotiate one practical task",
+          "Make room for a changed experience"
+        ],
+        "journal": "What has changed for me",
+        "ritual": "A three-pause transition check"
+      }
+    },
+    {
+      "slug": "addiction-and-recovery",
+      "title": "Addiction & Recovery in Relationships",
+      "tier": "D",
+      "order": 16,
+      "tagline": "Care for yourself while respecting each person's choices.",
+      "description": "Explore the effects of substance use and recovery on daily life, support and boundaries without diagnosing anyone or making sobriety a condition of worth. Use solo or, where appropriate, choose a conversation together. This educational material is not medical or mental health advice; individualized support from qualified professionals can help. Severe withdrawal or overdose can be a medical emergency. If fear, abuse, coercion, violence or monitoring is present, avoid joint work and consider individual specialist support using a safer device.",
+      "status": "in_review",
+      "intensity": "deep",
+      "gating": {
+        "adultsOnly": false,
+        "confirmations": [],
+        "therapistRecommended": false,
+        "hiddenInSafetyMode": false
+      },
+      "outline": {
+        "assessment": "My support and boundaries check-in",
+        "lessons": [
+          "Recovery belongs to the person",
+          "Boundaries are actions I can choose",
+          "Repairing trust without surveillance",
+          "Support beyond the relationship"
+        ],
+        "exercises": [
+          "A boundary with a workable next step",
+          "Map support that fits my life",
+          "Plan for a disrupted day"
+        ],
+        "conversations": [
+          "Asking what support is wanted",
+          "Negotiating one practical responsibility"
+        ],
+        "journal": "What care and limits mean to me",
+        "ritual": "A three-day personal pause"
+      }
+    },
+    {
+      "slug": "mental-health-and-relationships",
+      "title": "Mental Health in the Relationship",
+      "tier": "D",
+      "order": 17,
+      "tagline": "Make room for individual wellbeing without making a partner the treatment.",
+      "description": "Explore how changes in mental health can affect everyday connection, how to seek individual support, and how to make voluntary requests without surrendering privacy or responsibility. This educational content is not diagnosis, treatment, or crisis care. You may work alone, skip anything, and choose what to disclose. If you fear abuse, coercion, violence, or monitoring, do not use the conversation guides; consider individual specialist support using a safer device.",
+      "status": "in_review",
+      "intensity": "deep",
+      "gating": {
+        "adultsOnly": false,
+        "confirmations": [],
+        "therapistRecommended": false,
+        "hiddenInSafetyMode": false
+      },
+      "outline": {
+        "assessment": "My support and capacity reflection",
+        "lessons": [
+          "Notice changes without making a diagnosis",
+          "Support is not treatment or surveillance",
+          "Privacy, requests, and everyday boundaries",
+          "Finding individual care that fits your life"
+        ],
+        "exercises": [
+          "A capacity map for one ordinary day",
+          "Build an individual support access plan",
+          "Rehearse a request with a real choice"
+        ],
+        "conversations": [
+          "Sharing a need without sharing a diagnosis",
+          "Renegotiating one practical responsibility"
+        ],
+        "journal": "A note to myself about support",
+        "ritual": "A three-day capacity pause"
+      }
+    },
+    {
+      "slug": "rebuilding-after-separation",
+      "title": "Rebuilding After Separation",
+      "tier": "D",
+      "order": 18,
+      "tagline": "Find your footing and choose your own next steps.",
+      "description": "Separation can create space, grief, relief, uncertainty, and practical demands at once. Explore individual needs and boundaries, continuing separation, and, only if freely chosen by everyone involved, possible reconnection. This educational material is not therapy, legal advice, or a safety assessment. Choose what fits, skip what does not, and seek individual support suited to your circumstances. If fear, abuse, coercion, violence, or monitoring is present, do not use the joint guides; consider a local domestic abuse specialist using a safer device. Activity details and responses may be visible to someone with access to this device.",
+      "status": "in_review",
+      "intensity": "deep",
+      "gating": {
+        "adultsOnly": false,
+        "confirmations": [],
+        "therapistRecommended": false,
+        "hiddenInSafetyMode": false
+      },
+      "outline": {
+        "assessment": "A personal separation check-in",
+        "lessons": [
+          "Finding your footing in an in-between time",
+          "Boundaries that belong to you",
+          "Making practical support less overwhelming",
+          "Two possible futures, neither a test of worth"
+        ],
+        "exercises": [
+          "Your boundary and response map",
+          "A practical support map",
+          "Comparing two paths without a deadline"
+        ],
+        "conversations": [
+          "A limited logistics conversation",
+          "Exploring reconnection without a promise"
+        ],
+        "journal": "Notes to myself in this transition",
+        "ritual": "A three-week footing check"
+      }
     }
   ],
   "activities": [
+    {
+      "id": "arrel-assessment",
+      "module": "addiction-and-recovery",
+      "title": "My support and boundaries check-in",
+      "summary": "Notice where boundaries, daily responsibilities, or support feel difficult for you.",
+      "minutes": 5,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "assessment",
+      "kind": "standard",
+      "intro": "For the past month, think about your own life in relation to substance use or recovery, whether it is your own, someone else's, or uncertain. These original educational questions are not a validated measure, diagnostic screen, safety assessment, or way to judge anyone's substance use. The score bands and suggestion thresholds are illustrative, not clinical. Skip any question or stop; skipped answers mean no overall band or activity suggestions. Results are saved on this device when you select Done or a suggestion; anyone with access may see them. If the device may be monitored, consider not using it for this check. If fear, abuse, coercion, violence or monitoring is present, avoid conversations together and consider individual specialist support using a safer device. Severe withdrawal or overdose can be a medical emergency; seek urgent local medical help, not an assessment score. Qualified, individualized support may help at any score.",
+      "scale": {
+        "min": 0,
+        "max": 4,
+        "labels": [
+          "Never",
+          "Rarely",
+          "Sometimes",
+          "Often",
+          "Almost always"
+        ]
+      },
+      "subscales": [
+        {
+          "id": "limits",
+          "label": "Difficulty with my limits",
+          "description": "Difficulty identifying and acting on your own boundaries.",
+          "threshold": 50,
+          "recommend": [
+            "arrel-lesson-boundaries",
+            "arrel-ex-boundary"
+          ],
+          "sensitive": true
+        },
+        {
+          "id": "daily-load",
+          "label": "Disruption to daily life",
+          "description": "Strain around practical responsibilities and backup choices.",
+          "threshold": 50,
+          "recommend": [
+            "arrel-ex-disrupted-day",
+            "arrel-lesson-trust"
+          ],
+          "sensitive": true
+        },
+        {
+          "id": "support",
+          "label": "Difficulty finding support",
+          "description": "Barriers to finding support that respects your choices.",
+          "threshold": 50,
+          "recommend": [
+            "arrel-lesson-support",
+            "arrel-ex-support-map"
+          ],
+          "sensitive": true
+        }
+      ],
+      "items": [
+        {
+          "id": "limits-1",
+          "text": "I find it hard to identify a limit that would support my own well-being.",
+          "subscale": "limits",
+          "reverse": false
+        },
+        {
+          "id": "limits-2",
+          "text": "I feel unsure what action is actually within my control when a limit is crossed.",
+          "subscale": "limits",
+          "reverse": false
+        },
+        {
+          "id": "limits-3",
+          "text": "It is difficult to tell the difference between offering help and taking responsibility for another person's choices.",
+          "subscale": "limits",
+          "reverse": false
+        },
+        {
+          "id": "daily-1",
+          "text": "I am unsure how essential tasks will be covered when plans change unexpectedly.",
+          "subscale": "daily-load",
+          "reverse": false
+        },
+        {
+          "id": "daily-2",
+          "text": "I am carrying more practical responsibilities than I can comfortably manage.",
+          "subscale": "daily-load",
+          "reverse": false
+        },
+        {
+          "id": "daily-3",
+          "text": "I find it hard to identify a backup for a task that matters to me.",
+          "subscale": "daily-load",
+          "reverse": false
+        },
+        {
+          "id": "support-1",
+          "text": "I find it hard to identify someone I could approach for support on my own terms.",
+          "subscale": "support",
+          "reverse": false
+        },
+        {
+          "id": "support-2",
+          "text": "Cost, access, language, stigma, or other barriers make it difficult to find support that fits me.",
+          "subscale": "support",
+          "reverse": false
+        },
+        {
+          "id": "support-3",
+          "text": "I have trouble making room for my own needs alongside concerns about substance use or recovery.",
+          "subscale": "support",
+          "reverse": false
+        }
+      ],
+      "bands": [
+        {
+          "id": "fewer",
+          "label": "Fewer difficulties reported on these questions",
+          "min": 0,
+          "narrative": "These answers suggest fewer difficulties on these particular prompts; they cannot establish safety, diagnose anyone, or rule out a need for support. Choose any solo activity or none.",
+          "suggestTherapist": false
+        },
+        {
+          "id": "some",
+          "label": "Some areas may need attention",
+          "min": 35,
+          "narrative": "You identified difficulties in some areas. Suggested activities are optional starting points, not treatment; consider individualized support that fits your circumstances.",
+          "suggestTherapist": false
+        },
+        {
+          "id": "more",
+          "label": "More areas may need attention",
+          "min": 65,
+          "narrative": "Your answers suggest several current difficulties. You can seek individual support from a qualified professional or trusted service, regardless of anyone else's choices. No score determines your next step or whether to stay in a relationship.",
+          "suggestTherapist": false
+        }
+      ],
+      "gapThreshold": 25
+    },
+    {
+      "id": "arrel-lesson-recovery",
+      "module": "addiction-and-recovery",
+      "title": "Recovery belongs to the person",
+      "summary": "Separate support for a person's choices from trying to manage their substance use.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "People are more than a label",
+          "body": "Substance use can affect health, relationships, money and daily responsibilities in different ways. Use the words a person chooses for themself; do not infer a diagnosis from a single incident, a score or a relationship conflict. You can name a concrete impact on you without deciding what label fits someone else."
+        },
+        {
+          "heading": "More than one path",
+          "body": "Recovery means different things to different people. Some pursue abstinence; others pursue different changes or support. A person may want professional care, peer support, community or spiritual connection, or a combination. Culture, disability, money, language and stigma can affect what is accessible. No single path or timeline fits everyone."
+        },
+        {
+          "heading": "Offer, then respect the answer",
+          "body": "If conversation is freely chosen and appropriate, ask, “Would help finding options be welcome, or would you prefer I listen?” Accept no, and do not demand proof of appointments, a treatment history or a disclosure. Support can also mean letting someone seek help without involving you."
+        },
+        {
+          "heading": "Your needs also matter",
+          "body": "Respecting another person's autonomy does not require accepting harm or taking on every task. You may set limits, seek your own support, live separately, or reconsider the relationship. Severe withdrawal or overdose can be a medical emergency; seek urgent local medical care rather than using this lesson to assess the situation."
+        }
+      ],
+      "takeaway": {
+        "question": "Which offer best respects someone's autonomy?",
+        "options": [
+          "Demand a detailed treatment history before offering care.",
+          "Ask whether a specific kind of help is wanted and accept the answer.",
+          "Decide which recovery path everyone must follow."
+        ],
+        "answer": 1,
+        "explanation": "An offer can be declined; the person offering it may still make choices about their own limits."
+      },
+      "sources": []
+    },
+    {
+      "id": "arrel-lesson-boundaries",
+      "module": "addiction-and-recovery",
+      "title": "Boundaries are actions I can choose",
+      "summary": "Make a specific, feasible limit without policing another person or treating it as a cure.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "Start with an impact, not a verdict",
+          "body": "Identify what affects you in observable terms: “When plans for a ride change at the last minute, I miss work.” You need not prove what caused the change. If discussing it risks retaliation, you do not have to explain a boundary to the other person."
+        },
+        {
+          "heading": "Name an action that is yours",
+          "body": "Try “I will arrange another ride when our plan is no longer available” rather than “You must show me your phone so I can check on you.” Boundaries concern what you will do, not forced treatment, threats, searches, tracking or testing. You do not need to announce a limit that would expose you to danger."
+        },
+        {
+          "heading": "Check the practical constraints",
+          "body": "A boundary must fit your resources and obligations. Consider cost, transport, disability, children or other dependents, housing and cultural or family ties. A trusted individual advocate or qualified professional can help explore options; if the first idea is not feasible, choose a smaller action or seek assistance rather than blame yourself."
+        },
+        {
+          "heading": "Plan for immediate needs without confrontation",
+          "body": "If an essential task cannot be done safely, consider an appropriate backup or local urgent support. If fear, abuse, coercion, violence or monitoring is present, do not negotiate boundaries together; an individual domestic abuse specialist can help you consider options using a safer device. A boundary is not a guarantee of another person's behavior or safety."
+        }
+      ],
+      "takeaway": {
+        "question": "Which is a self-directed boundary rather than surveillance?",
+        "options": [
+          "Require access to another person's messages.",
+          "Arrange my own backup transport when a shared ride is unavailable, if feasible.",
+          "Promise I can make someone stop using substances."
+        ],
+        "answer": 1,
+        "explanation": "The action addresses a practical need without controlling another person's decisions."
+      },
+      "sources": []
+    },
+    {
+      "id": "arrel-lesson-trust",
+      "module": "addiction-and-recovery",
+      "title": "Repairing trust without surveillance",
+      "summary": "Address specific impacts and voluntary commitments without demanding proof of recovery.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "Name the specific rupture",
+          "body": "Trust may be strained by a missed pickup, an unkept financial agreement or a hurtful interaction. Describe the event and its impact rather than inferring a person's condition or making a blanket accusation. Substance use never excuses abuse, and a person harmed is not responsible for preventing another person's harmful behavior."
+        },
+        {
+          "heading": "Accountability is not an open file",
+          "body": "If both people freely want to discuss a non-abusive incident, the person responsible can acknowledge its effect and offer a concrete action they choose, such as arranging a backup for a pickup. An apology can be accepted or declined. No one must provide tests, location data, private journal entries or treatment records to prove they are trustworthy."
+        },
+        {
+          "heading": "Respond to uncertainty without predicting an outcome",
+          "body": "Some people experience setbacks or changes in their goals. A setback does not erase a person's dignity or make a particular future inevitable. You may respond to an immediate practical impact and review your own limits without interrogation, a forced confession or a promise of sobriety. Qualified care can be tailored to the person who wants it."
+        },
+        {
+          "heading": "Repair can be incomplete",
+          "body": "A specific agreement may be kept, changed or declined; one action does not prove future behavior. Someone can choose more time, independent support, a different living arrangement or separation. Do not attempt joint repair where fear, abuse, coercion, violence or monitoring is present; seek individual specialist support if possible."
+        }
+      ],
+      "takeaway": {
+        "question": "What is a proportionate response to a missed pickup?",
+        "options": [
+          "Demand access to private medical records.",
+          "Address the pickup's impact and consider a feasible backup, without assuming its cause.",
+          "Decide that an apology guarantees it will never happen again."
+        ],
+        "answer": 1,
+        "explanation": "A practical response can address the impact without making a diagnosis or requiring surveillance."
+      },
+      "sources": []
+    },
+    {
+      "id": "arrel-lesson-support",
+      "module": "addiction-and-recovery",
+      "title": "Support beyond the relationship",
+      "summary": "Find support that fits your needs and recognize when urgent medical help is needed.",
+      "minutes": 7,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "Your own support counts",
+          "body": "Whether the concern involves your substance use or someone else's, you can seek support for yourself without obtaining a partner's permission or disclosing their private information. Depending on what you want, a qualified health professional, counselor, peer group, cultural or faith community, or trusted friend may be useful. You may ask about confidentiality and its limits before deciding what to share."
+        },
+        {
+          "heading": "Fit matters",
+          "body": "Options differ in cost, wait times, language, accessibility, cultural approach, and whether they welcome your identity or family structure. Consider asking “What will this cost? Is an interpreter available? What are your privacy practices? Can I leave or change providers?” A free, culturally relevant or remote option may exist locally, but availability varies."
+        },
+        {
+          "heading": "Urgent medical concerns are different",
+          "body": "Severe withdrawal or overdose can be a medical emergency. If someone is unresponsive, has slow or absent breathing, has a seizure, or there is concern about overdose or severe withdrawal, call your local emergency number immediately and follow the dispatcher's instructions. If you are unsure but concerned, seek urgent medical advice. This module cannot assess severity or tell you how to manage withdrawal; individualized qualified care matters."
+        },
+        {
+          "heading": "Make contact on your terms",
+          "body": "You can ask for general information before giving details, and you may stop or choose another provider. If fear, abuse, coercion, violence or monitoring is present, avoid joint work and consider an individual domestic abuse specialist using a safer device. Support options and confidentiality rules vary by location; ask a provider what applies to you."
+        }
+      ],
+      "takeaway": {
+        "question": "What is an appropriate response if someone is unresponsive and overdose is possible?",
+        "options": [
+          "Wait for a relationship exercise to determine what happened.",
+          "Call the local emergency number immediately and follow the dispatcher's instructions.",
+          "Demand a promise about future substance use first."
+        ],
+        "answer": 1,
+        "explanation": "Possible overdose or severe withdrawal can be an emergency; this module is not medical care."
+      },
+      "sources": []
+    },
+    {
+      "id": "arrel-ex-boundary",
+      "module": "addiction-and-recovery",
+      "title": "A boundary with a workable next step",
+      "summary": "Turn one impact into a self-directed action and a feasible fallback.",
+      "minutes": 10,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "exercise",
+      "intro": "Use this alone, whether the concern involves your own substance use, someone else's, or uncertainty. Skip steps or stop anytime. Responses and drafts are stored unencrypted on this device without an app lock; someone with access may see them. If the device may be monitored, consider not recording anything and use a safer device for support. If fear, abuse, coercion, violence or monitoring is present, do not negotiate together; consider an individual domestic abuse specialist. You do not need to announce or share a boundary.",
+      "steps": [
+        {
+          "id": "impact",
+          "kind": "text",
+          "prompt": "What one practical impact would you like to address? Describe the event and its effect on you, without guessing its cause.",
+          "help": "For example, a ride is unavailable and I cannot get to work on time. Use broad terms or leave blank.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "control",
+          "kind": "text",
+          "prompt": "What could you choose to do in response, without requiring another person to change, report, test, or give access to private information?",
+          "help": "For example, if feasible, arrange another ride or ask a supervisor about an alternative schedule.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "feasibility",
+          "kind": "text",
+          "prompt": "What might make that action difficult, such as cost, access, caring responsibilities, housing, or possible retaliation?",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "backup",
+          "kind": "text",
+          "prompt": "What smaller action or individual support could you consider if your first choice is not possible?",
+          "help": "You may seek options without recording a name, disclosing the plan, or making an immediate decision.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "statement",
+          "kind": "text",
+          "prompt": "If useful, finish for yourself: “When this impact occurs, I may choose to ___. If that is not possible, I could ___.” Does this avoid threats, surveillance and promises about the other person?",
+          "alwaysPrivate": true
+        }
+      ],
+      "outro": "This plan is yours to revise, keep unspoken, or set aside. A boundary cannot guarantee another person's behavior or your safety."
+    },
+    {
+      "id": "arrel-ex-support-map",
+      "module": "addiction-and-recovery",
+      "title": "Map support that fits my life",
+      "summary": "Identify a need, possible support, access questions, and a self-chosen first step.",
+      "minutes": 10,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "exercise",
+      "intro": "Work on your own behalf; you do not need a diagnosis or anyone else's consent to seek information. Skip or stop at any time. Responses and drafts are stored unencrypted on this device without an app lock and may be seen by anyone with access. If it may be monitored, consider thinking through the steps without recording details and using a safer device to seek support. If fear, abuse, coercion, violence or monitoring is present, an individual domestic abuse specialist may help.",
+      "steps": [
+        {
+          "id": "need",
+          "kind": "choice",
+          "prompt": "What kind of support would be most useful today, if any?",
+          "options": [
+            "Help with my own health or substance use",
+            "Someone to listen without taking over",
+            "Practical help with a task or resource",
+            "Individual support around fear, control, or abuse",
+            "I am unsure or do not want support now"
+          ],
+          "alwaysPrivate": true
+        },
+        {
+          "id": "possibilities",
+          "kind": "list",
+          "prompt": "List one or two possible sources, such as a qualified health professional, peer group, trusted person, or local service.",
+          "help": "Use a general label rather than a name if identifying details would be sensitive. No particular type is required.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "fit",
+          "kind": "text",
+          "prompt": "What would help a source fit you—language, cost, accessibility, cultural understanding, confidentiality limits, or another condition?",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "questions",
+          "kind": "text",
+          "prompt": "What could you ask before sharing personal details, and how could you contact them using a device or method you consider safer?",
+          "help": "For example, ask about fees, interpretation, wait times, and what information they must disclose under local rules.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "step",
+          "kind": "text",
+          "prompt": "Choose one optional next step, such as asking a general question, seeking another option, or waiting. What could you do if your first option is unavailable?",
+          "alwaysPrivate": true
+        }
+      ],
+      "outro": "You may change providers or decide not to proceed. A support source should respect your choices; availability and confidentiality limits vary."
+    },
+    {
+      "id": "arrel-ex-disrupted-day",
+      "module": "addiction-and-recovery",
+      "title": "Plan for a disrupted day",
+      "summary": "Identify a backup for an essential responsibility without assigning blame or policing use.",
+      "minutes": 10,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "exercise",
+      "intro": "Unexpected changes can disrupt work, travel, caregiving, or other responsibilities. This solo planning exercise is not a medical, child-protection, or emergency plan. Skip any step or stop. Responses and drafts are stored unencrypted on this device without an app lock; anyone with access may see them. If monitoring is possible, consider not recording details and use a safer device for support. Where fear, abuse, coercion, violence or monitoring exists, avoid joint planning and consider an individual specialist. Severe withdrawal or overdose can be a medical emergency; call your local emergency number for urgent concerns and follow the dispatcher's instructions.",
+      "steps": [
+        {
+          "id": "task",
+          "kind": "text",
+          "prompt": "Pick one essential task that can be disrupted, such as a pickup, meal, shift, or transport. What must happen and by when?",
+          "help": "You do not need to identify another person or decide why a disruption happened.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "limits",
+          "kind": "text",
+          "prompt": "What can you realistically do yourself, and what is beyond your resources, access, or capacity?",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "backup",
+          "kind": "text",
+          "prompt": "Name one backup that could cover the task, if available, and any cost, accessibility, language, or timing barrier.",
+          "help": "Consider a trusted person, service, alternate route, or arranging a different time. Check availability without assuming someone has agreed.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "if-unavailable",
+          "kind": "text",
+          "prompt": "If that backup is unavailable, what local service or individual support could help you explore another option?",
+          "help": "For immediate danger or an urgent medical concern, contact local emergency services rather than relying on this worksheet.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "review",
+          "kind": "text",
+          "prompt": "What one low-effort action, if any, would make the backup more workable, and when might you review it?",
+          "help": "Examples include checking a bus schedule or asking whether a service accepts new requests; no one must disclose a recovery history.",
+          "alwaysPrivate": true
+        }
+      ],
+      "outro": "You may revise the plan or choose no next step. Another person's missed responsibility is not proof of a diagnosis, and a backup is not a guarantee."
+    },
+    {
+      "id": "arrel-conv-offer-support",
+      "module": "addiction-and-recovery",
+      "title": "Asking what support is wanted",
+      "summary": "Explore a specific offer of support without requesting a history or a promise.",
+      "minutes": 15,
+      "mode": "together",
+      "intensity": "deep",
+      "type": "conversation",
+      "intro": "Use this guide only if both people freely consent to talk and can continue to choose whether to participate. Consent is freely revocable at any time, without punishment or explanation. Do not use this guide where fear, abuse, coercion, violence or monitoring exists; consider individual support from a local domestic abuse specialist using a safer device. If either cannot participate freely, postpone or stop. This guide does not assess substance use or replace individualized professional care. Its progress may be visible on this device to someone with access.",
+      "groundRules": [
+        "Either person may decline, pass, pause, or end at any time; agreement to start is not agreement to continue or disclose.",
+        "Do not demand a diagnosis, treatment history, test results, private notes, access to a device, or a promise of sobriety.",
+        "Speak about what you want or can offer; accept no without argument, retaliation, or pressure."
+      ],
+      "phases": [
+        {
+          "id": "consent",
+          "title": "Choose whether and what to discuss",
+          "kind": "prep",
+          "prompts": [
+            "Are both freely willing to talk now about one kind of support? A no, silence, pause, or change of mind means stop or skip without pressure.",
+            "Choose a time and topic; neither needs to explain their substance use, recovery choices, or reasons for declining."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "wants",
+          "title": "Partner A names an optional need",
+          "kind": "turn",
+          "speaker": "A",
+          "prompts": [
+            "Would you like listening, practical help, help finding information, or no help on this topic? You may pass or name a different need.",
+            "What would make that offer useful or unwelcome, if anything you choose to say?"
+          ],
+          "listenerPrompts": [
+            "Reflect only what you heard, then ask whether your understanding is right. Do not ask for proof or a history."
+          ]
+        },
+        {
+          "id": "offer",
+          "title": "Partner B names an optional offer",
+          "kind": "turn",
+          "speaker": "B",
+          "prompts": [
+            "What support, if any, can you realistically offer, and what limit do you need to respect for yourself?",
+            "You may decline to offer something or ask for support yourself; do not make a promise you cannot control."
+          ],
+          "listenerPrompts": [
+            "Listen without treating an offer as an obligation. You may accept, change, or decline it."
+          ]
+        },
+        {
+          "id": "specific",
+          "title": "Clarify one offer, if both wish",
+          "kind": "together",
+          "prompts": [
+            "If both agree, specify one small action, who chooses to do it, and when it would be useful. For example, share a public service contact only if requested.",
+            "Ask whether either wants a check-in later; either may change their mind or stop the offer. No agreement is also a valid outcome."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "close",
+          "title": "End without a report",
+          "kind": "close",
+          "prompts": [
+            "Name any action each freely chose, or simply thank each other and stop. Neither owes an update, private information, or another conversation."
+          ],
+          "listenerPrompts": []
+        }
+      ]
+    },
+    {
+      "id": "arrel-conv-responsibility",
+      "module": "addiction-and-recovery",
+      "title": "Negotiating one practical responsibility",
+      "summary": "Discuss a shared task and backup plan, with room for either person to decline.",
+      "minutes": 15,
+      "mode": "together",
+      "intensity": "deep",
+      "type": "conversation",
+      "intro": "Use only if both people freely consent to this discussion, can participate without fear, and want to address a practical task. Consent is freely revocable at any time, without punishment or explanation. Do not use this guide where fear, abuse, coercion, violence or monitoring exists; consider individual support from a local domestic abuse specialist using a safer device. If either cannot participate freely, postpone or stop. The guide cannot establish safety or diagnose substance use. Progress may be visible on this device to someone with access.",
+      "groundRules": [
+        "Either person can refuse the conversation, skip a prompt, pause, or end it at any time, without pressure or retaliation.",
+        "Discuss a concrete task rather than demand disclosure, proof of treatment, tests, passwords, tracking, or a promise to change use.",
+        "A proposed agreement requires each person's voluntary yes; a no or no agreement is acceptable."
+      ],
+      "phases": [
+        {
+          "id": "consent",
+          "title": "Check willingness and choose one task",
+          "kind": "prep",
+          "prompts": [
+            "Are both freely willing to discuss a single practical responsibility now? If not, stop. Either can withdraw consent later without explanation.",
+            "Choose a non-abusive, specific task, such as arranging a meal or a ride. Neither person has to explain a medical or recovery history."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "impact",
+          "title": "Partner A describes the task",
+          "kind": "turn",
+          "speaker": "A",
+          "prompts": [
+            "What needs to happen, by when, and how has a disruption affected you? Describe the task without guessing the other person's condition."
+          ],
+          "listenerPrompts": [
+            "Summarize the practical need and ask whether you understood. Do not argue about a diagnosis or demand details."
+          ]
+        },
+        {
+          "id": "capacity",
+          "title": "Partner B describes capacity",
+          "kind": "turn",
+          "speaker": "B",
+          "prompts": [
+            "What can you realistically offer, if anything? What time, access, cost, disability, or other constraint matters to you?"
+          ],
+          "listenerPrompts": [
+            "Listen to the limits as well as the offer. Do not treat an offer as a promise to change substance use."
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "Consider a bounded plan",
+          "kind": "together",
+          "prompts": [
+            "If both want to, name who voluntarily handles which task, the time, and an available backup. Check the backup's availability rather than assuming it.",
+            "Discuss what either person can do if the plan changes, without threats or monitoring. If there is no agreement, each may consider individual support or their own alternatives."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "close",
+          "title": "Choose whether to review",
+          "kind": "close",
+          "prompts": [
+            "Is there an optional time to review the task, or would you rather stop here? Either may change or end participation; no one must disclose a treatment or recovery history."
+          ],
+          "listenerPrompts": []
+        }
+      ]
+    },
+    {
+      "id": "arrel-journal",
+      "module": "addiction-and-recovery",
+      "title": "What care and limits mean to me",
+      "summary": "Reflect on personal needs, support, and uncertainty without needing to share.",
+      "minutes": 7,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "journal",
+      "intro": "This is for your own reflection; you do not owe anyone your responses. Choose a prompt, use broad terms, or skip the journal altogether. Drafts save automatically, and drafts and entries are stored unencrypted on this device without an app lock; anyone with access may read them. If the device may be monitored, consider not writing and use a safer device to seek support. If fear, abuse, coercion, violence or monitoring is present, avoid joint work and consider individual domestic abuse specialist support. This journal is educational, not a diagnosis or treatment; qualified, individualized support may help.",
+      "prompts": [
+        "What impact on my everyday life do I want to acknowledge, without deciding what label fits anyone?",
+        "What kind of support feels welcome to me, and what kind feels like too much or not enough?",
+        "What action is within my control, and which responsibility belongs to someone else?",
+        "What practical or cultural ties, resources, or barriers shape my available choices?",
+        "What am I allowed to keep to myself, and what would help me find support without sharing more than I choose?",
+        "If a plan changes, what would I want to remember about my needs, dignity, and options?",
+        "What uncertainty can remain unanswered today, and what small step or pause would be kind to me?"
+      ]
+    },
+    {
+      "id": "arrel-ritual",
+      "module": "addiction-and-recovery",
+      "title": "A three-day personal pause",
+      "summary": "Take a brief optional moment to notice a need, a resource, and a choice.",
+      "minutes": 2,
+      "mode": "solo",
+      "intensity": "light",
+      "type": "ritual",
+      "intro": "If you wish, try one brief pause on each of three days, or adapt the timing. You can think rather than write, skip a day, or stop entirely. Progress may be stored on this device and visible to someone with access; if it may be monitored, consider not using the ritual here. No disclosure, partner participation, or outcome is required. This is not medical care; individualized support may be useful.",
+      "days": [
+        {
+          "day": 1,
+          "task": "Notice one need you have today, such as rest, food, space, or practical help; no action is required."
+        },
+        {
+          "day": 2,
+          "task": "Consider one person, service, or ordinary resource that could support you, if accessible. You do not have to contact them."
+        },
+        {
+          "day": 3,
+          "task": "Ask whether one small action, another pause, or a change of plan fits today. You may choose none and revisit whenever you wish."
+        }
+      ]
+    },
     {
       "id": "aac-assessment",
       "module": "at-a-crossroads",
@@ -2077,7 +2852,7 @@
       "mode": "solo",
       "intensity": "light",
       "type": "journal",
-      "intro": "Entries stay on this device. There is no app lock or encryption, so anyone with access to it may be able to read them. In-app sharing is not available.",
+      "intro": "Entries stay on this device. There is no app lock or encryption, so anyone with access to it may be able to read them. Journal entries are not sent to a partner.",
       "prompts": [
         "What was I really needing in that argument?",
         "What was the earliest moment I could have paused?",
@@ -7466,6 +8241,723 @@
       ]
     },
     {
+      "id": "mhr-assessment",
+      "module": "mental-health-and-relationships",
+      "title": "My support and capacity reflection",
+      "summary": "Notice possible obstacles to caring for yourself and navigating daily life, without labeling a condition.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "assessment",
+      "kind": "standard",
+      "intro": "Think about the last two weeks, or a recent relevant period. These original educational questions are not a validated measure, diagnosis, safety screen, or test of your relationship. Scores and cutoffs are only rough prompts for reflection; a low score does not rule out a need for help. You may skip any item or stop; skipping an item means no overall band or recommendations. Results are stored on this device when you select Done or a suggestion; anyone with access may see them. Do not answer if that creates concern about monitoring. Nothing here requires telling a partner your answers. If you fear abuse, coercion, violence, or monitoring, skip joint work and consider individual support from a local abuse specialist using a safer device if possible. If you may immediately harm yourself or are in immediate danger, contact local emergency services or go to an emergency department if you can; a local crisis service can also help in urgent distress.",
+      "scale": {
+        "min": 0,
+        "max": 4,
+        "labels": [
+          "Never",
+          "Rarely",
+          "Sometimes",
+          "Often",
+          "Almost always"
+        ]
+      },
+      "subscales": [
+        {
+          "id": "capacity",
+          "label": "Everyday capacity",
+          "description": "How hard it has been to make room for basic needs and ordinary tasks.",
+          "threshold": 50,
+          "recommend": [
+            "mhr-lesson-notice",
+            "mhr-ex-capacity"
+          ],
+          "sensitive": true
+        },
+        {
+          "id": "requests",
+          "label": "Making room for a request",
+          "description": "How difficult it feels to identify or express a voluntary practical request.",
+          "threshold": 50,
+          "recommend": [
+            "mhr-lesson-privacy",
+            "mhr-ex-request"
+          ],
+          "sensitive": true
+        },
+        {
+          "id": "support-access",
+          "label": "Access to individual support",
+          "description": "Obstacles to identifying or reaching support beyond a partner.",
+          "threshold": 50,
+          "recommend": [
+            "mhr-lesson-care",
+            "mhr-ex-support"
+          ],
+          "sensitive": true
+        },
+        {
+          "id": "boundaries",
+          "label": "Boundaries around support",
+          "description": "How hard it feels to distinguish support from responsibilities you do not wish to take on.",
+          "threshold": 50,
+          "recommend": [
+            "mhr-lesson-roles",
+            "mhr-ex-request"
+          ],
+          "sensitive": true
+        }
+      ],
+      "items": [
+        {
+          "id": "capacity-1",
+          "text": "Ordinary tasks have felt harder to start or finish than I would like.",
+          "subscale": "capacity",
+          "reverse": false
+        },
+        {
+          "id": "capacity-2",
+          "text": "I have been able to notice a basic need, such as rest, food, connection, or quiet, and respond in some way.",
+          "subscale": "capacity",
+          "reverse": true
+        },
+        {
+          "id": "capacity-3",
+          "text": "I have had trouble finding a manageable next step when my energy or attention is limited.",
+          "subscale": "capacity",
+          "reverse": false
+        },
+        {
+          "id": "requests-1",
+          "text": "I have found it difficult to identify a specific kind of practical help that would be useful.",
+          "subscale": "requests",
+          "reverse": false
+        },
+        {
+          "id": "requests-2",
+          "text": "I can imagine asking for help while allowing the other person to say no.",
+          "subscale": "requests",
+          "reverse": true
+        },
+        {
+          "id": "requests-3",
+          "text": "Worry about how a request might be received has kept me from considering my options.",
+          "subscale": "requests",
+          "reverse": false
+        },
+        {
+          "id": "support-1",
+          "text": "Cost, time, accessibility, language, or another obstacle has made finding individual support difficult.",
+          "subscale": "support-access",
+          "reverse": false
+        },
+        {
+          "id": "support-2",
+          "text": "I know at least one individual support option I could explore if I chose to.",
+          "subscale": "support-access",
+          "reverse": true
+        },
+        {
+          "id": "support-3",
+          "text": "I have wanted more support than I currently have outside a partner relationship.",
+          "subscale": "support-access",
+          "reverse": false
+        },
+        {
+          "id": "boundaries-1",
+          "text": "I have felt uncertain about what support I can offer without taking on more than I can sustain.",
+          "subscale": "boundaries",
+          "reverse": false
+        },
+        {
+          "id": "boundaries-2",
+          "text": "I can name something I want to keep private or a limit I want respected.",
+          "subscale": "boundaries",
+          "reverse": true
+        },
+        {
+          "id": "boundaries-3",
+          "text": "I have found it difficult to separate my own choices from another person's choices.",
+          "subscale": "boundaries",
+          "reverse": false
+        }
+      ],
+      "bands": [
+        {
+          "id": "fewer-obstacles",
+          "label": "Fewer obstacles reported here",
+          "min": 0,
+          "narrative": "On these questions you reported fewer obstacles overall. This is not evidence that you are well, that the relationship is safe, or that support is unnecessary. Choose any activity or seek individual help whenever it would be useful.",
+          "suggestTherapist": false
+        },
+        {
+          "id": "some-obstacles",
+          "label": "Some obstacles worth exploring",
+          "min": 35,
+          "narrative": "Some daily needs or support options may be hard to navigate. You can choose a solo activity, seek qualified individual support, or stop; the score does not tell you what to disclose.",
+          "suggestTherapist": false
+        },
+        {
+          "id": "more-obstacles",
+          "label": "More obstacles reported here",
+          "min": 65,
+          "narrative": "Your answers suggest several areas feel difficult right now, not a diagnosis or a judgment. Consider a qualified individual clinician or other appropriate support that fits your needs; you do not need a partner's participation. For immediate danger, use local emergency services or an emergency department if possible; for urgent distress consider a local crisis service.",
+          "suggestTherapist": false
+        }
+      ],
+      "gapThreshold": 25
+    },
+    {
+      "id": "mhr-lesson-notice",
+      "module": "mental-health-and-relationships",
+      "title": "Notice changes without making a diagnosis",
+      "summary": "Describe changes in daily life and relationship impact without turning observations into labels.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "Begin with what you can notice",
+          "body": "Mental health can affect energy, attention, sleep, appetite, connection, or the capacity to do ordinary tasks. These changes can have many causes, including stress, physical illness, disability, grief, and circumstances outside the relationship. Neither a partner nor this lesson can identify a diagnosis from a behavior."
+        },
+        {
+          "heading": "Separate an observation from its story",
+          "body": "Compare “I have cancelled two plans this week and miss connection” with “I am a bad partner.” The first gives you something concrete to explore; the second adds a harsh conclusion. You can describe what you observed, what impact it had on you, and what remains unknown without speculating about another person's mind."
+        },
+        {
+          "heading": "Let context count",
+          "body": "Work schedules, caregiving, discrimination, money worries, migration, disability access, cultural expectations, and loss can all affect capacity. People also express distress and seek care differently. Do not compare your experience to a single ideal of productivity, family life, or emotional expression."
+        },
+        {
+          "heading": "Impact still matters",
+          "body": "A difficult period can help explain an action without erasing its effect or excusing harm. If you choose, acknowledge a specific impact and ask what repair is wanted; the other person may decline. You can set limits on behavior that hurts you without deciding why it happened. Abuse is never made acceptable by a mental health explanation."
+        },
+        {
+          "heading": "Choose support by need, not score",
+          "body": "If changes persist, interfere with life, or concern you, consider an individual appointment with a qualified health or mental health professional. You can ask about accessibility, language, cost, and confidentiality before sharing details. If you may immediately harm yourself or are in immediate danger, contact local emergency services or go to an emergency department if possible; for urgent distress, a local crisis service may help. This lesson is educational, not a substitute for individualized care or crisis support."
+        }
+      ],
+      "takeaway": {
+        "question": "Which statement leaves room for both impact and uncertainty?",
+        "options": [
+          "I missed two plans and feel disconnected; I do not yet know all the reasons.",
+          "Missing plans proves that I have a particular diagnosis.",
+          "If someone is struggling, their actions cannot affect others."
+        ],
+        "answer": 0,
+        "explanation": "A concrete observation can guide a next step without diagnosing or dismissing the impact."
+      },
+      "sources": []
+    },
+    {
+      "id": "mhr-lesson-roles",
+      "module": "mental-health-and-relationships",
+      "title": "Support is not treatment or surveillance",
+      "summary": "Distinguish a freely offered practical kindness from taking responsibility for another person's care.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "An offer, not a role assignment",
+          "body": "Support can be ordinary and specific: “Would you like me to make dinner tonight?” The person asked can say no, and the person offering can name their own limits. Neither person has to become a therapist, case manager, or sole source of support for the other."
+        },
+        {
+          "heading": "Care decisions belong to the individual",
+          "body": "Each person chooses whether to seek help and what to share, subject to the laws and care options relevant to them. A partner should not demand medical records, track symptoms or appointments, administer treatment, or make decisions for someone as a condition of being loved. A qualified professional can discuss treatment and side effects with the person receiving care; do not make medication changes based on this module."
+        },
+        {
+          "heading": "Consider what you can actually offer",
+          "body": "Before offering help, check your time, finances, capacity, and willingness. “I can cook on Tuesday, but I cannot take over every evening” is more useful than an open-ended promise you may resent. The recipient can suggest another option or decline. If no one can do the task, consider reducing it, paying for help if feasible, or asking another willing person."
+        },
+        {
+          "heading": "Boundaries apply to both people",
+          "body": "You may protect time for rest, say no to a request, and seek your own support. A boundary names what you will do, not a rule controlling someone else: “I will pause this discussion and return later if we both want to” rather than “You must calm down.” A boundary is not a substitute for addressing threatening or abusive behavior."
+        },
+        {
+          "heading": "A wider circle can ease isolation",
+          "body": "Depending on preference and access, individual support might include a qualified clinician, a trusted friend, a community or faith leader, or a peer group. These roles are different and not every option is safe or confidential. Ask what each offers and what privacy limits apply. No partner needs to monitor or manage another person's health."
+        }
+      ],
+      "takeaway": {
+        "question": "Which offer respects both people's choices and capacity?",
+        "options": [
+          "I will track your appointments and decide whether you are improving.",
+          "I can bring dinner tonight if you want; it is also okay to decline.",
+          "I promise to be your only source of support from now on."
+        ],
+        "answer": 1,
+        "explanation": "A specific offer can be accepted or declined without making either person responsible for treatment."
+      },
+      "sources": []
+    },
+    {
+      "id": "mhr-lesson-privacy",
+      "module": "mental-health-and-relationships",
+      "title": "Privacy, requests, and everyday boundaries",
+      "summary": "Choose what to share and make a request without demanding agreement or personal health details.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "A need is not a medical disclosure",
+          "body": "You can ask for a practical change without naming a diagnosis, medication, therapy, or reason: “Could we make tonight quieter?” You can also decide not to ask. A partner may need to know how a shared plan changes, but does not have a claim to private health information."
+        },
+        {
+          "heading": "A request leaves a real choice",
+          "body": "Offer one concrete action and a time frame, then leave space for no or a different proposal. For example, “Would you take the school pickup today? If not, I will look for another arrangement.” Do not make refusal proof of indifference. If a task affects children or other dependents, identify a workable alternative rather than assuming it can be dropped."
+        },
+        {
+          "heading": "Share at your chosen level",
+          "body": "Consider three possible levels: a practical preference only, a broad description such as “I am having a difficult week,” or more detail you genuinely want to share. None is required. If you do share, you may set a limit: “Please do not ask for the details or repeat this to others.” Another person's response cannot be guaranteed."
+        },
+        {
+          "heading": "Responding to someone else's limit",
+          "body": "If someone declines to explain, accept that answer rather than interrogating them. You may still name your own practical needs: “I will arrange my own transport if I don't hear by noon.” Both privacy and the effects of a shared plan can matter; neither requires access to the other person's notes or care information."
+        },
+        {
+          "heading": "A conversation is optional",
+          "body": "Only use a joint guide when both people freely consent, can decline or stop at any point, and want to participate. Do not use joint conversations where fear, abuse, coercion, violence, or monitoring exists. Consider individual support from a local abuse specialist instead, using a safer device if possible. You can practice a request alone without sending it."
+        }
+      ],
+      "takeaway": {
+        "question": "Which request preserves a choice about disclosure?",
+        "options": [
+          "Tell me your diagnosis before I will consider any change.",
+          "Could we postpone the errand? I would rather not explain more, and you can say no.",
+          "Give me your private journal so I can decide what you need."
+        ],
+        "answer": 1,
+        "explanation": "A practical request can be considered without requiring a personal health explanation."
+      },
+      "sources": []
+    },
+    {
+      "id": "mhr-lesson-care",
+      "module": "mental-health-and-relationships",
+      "title": "Finding individual care that fits your life",
+      "summary": "Explore qualified care, practical access barriers, and what to ask before you begin.",
+      "minutes": 7,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "Start with your own purpose",
+          "body": "You do not need to know a diagnosis before seeking help. You might want support with sleep, persistent distress, daily functioning, grief, or questions about care. A primary care clinician, licensed mental health professional, or local community health service can help you explore appropriate options individually. This module is education, not treatment or a substitute for a qualified professional's assessment."
+        },
+        {
+          "heading": "Ask about fit and access",
+          "body": "Before booking, you can ask about fees or sliding-scale options, insurance, wait times, location or remote access, language or interpretation, disability accommodations, and experience relevant to your background. Ask how records and confidentiality work and what their legal limits are; rules differ by place and service. You may ask these questions without describing your whole history."
+        },
+        {
+          "heading": "Make one barrier smaller",
+          "body": "If calling is hard, you might use a written inquiry or ask a trusted person to sit nearby while you contact a service, only if you want that support. If the first provider is not affordable or available, ask a community clinic about alternatives or a waitlist. Lack of access is a real barrier, not a failure of motivation."
+        },
+        {
+          "heading": "Different supports have different roles",
+          "body": "A trusted elder, peer, spiritual community, or friend may be meaningful, but may not offer clinical care or confidentiality. Some people combine community practices and professional support; others choose differently. You can ask about a provider's respect for your language, culture, identity, beliefs, or family context, and look elsewhere if the fit is not right."
+        },
+        {
+          "heading": "Plan for the level of urgency",
+          "body": "You need not wait for a relationship activity or a score to seek help. If you may immediately harm yourself or are in immediate danger, contact local emergency services or go to an emergency department if possible. If distress is urgent but not an immediate emergency, consider a local crisis service or urgent health service. Availability and confidentiality vary by location. For other concerns, arrange individual care at a pace that fits you."
+        }
+      ],
+      "takeaway": {
+        "question": "What is a reasonable first question when exploring individual care?",
+        "options": [
+          "What are your fees, language options, and limits of confidentiality?",
+          "Will you guarantee that I will improve by a specific date?",
+          "Can my partner decide what I disclose to you?"
+        ],
+        "answer": 0,
+        "explanation": "Access, fit, and confidentiality questions help you make an informed choice without promising a result."
+      },
+      "sources": []
+    },
+    {
+      "id": "mhr-ex-capacity",
+      "module": "mental-health-and-relationships",
+      "title": "A capacity map for one ordinary day",
+      "summary": "Compare essential tasks with available energy and choose one manageable adjustment.",
+      "minutes": 10,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "exercise",
+      "intro": "Work alone with a recent or upcoming ordinary day; no diagnosis or partner participation is needed. This is educational, not a care plan. Skip any step, stop, or think through the prompts without typing. Responses and progress are stored on this device as you work and may be seen by anyone with access. If the device may be monitored, consider whether to use it at all.",
+      "steps": [
+        {
+          "id": "choose-day",
+          "kind": "text",
+          "prompt": "Pick one day and name two or three things it asks of you, such as paid work, meals, transport, or care.",
+          "help": "Use broad labels rather than identifying details if you prefer.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "notice-pattern",
+          "kind": "text",
+          "prompt": "When did energy or attention feel more available, and when did an ordinary task feel harder? What else was happening around that time?",
+          "help": "Notice a pattern without deciding that it proves a diagnosis or cause.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "essentials",
+          "kind": "list",
+          "prompt": "List one or two essential needs or obligations for that day, including any care that dependents cannot safely miss.",
+          "help": "Include your own basic needs as well as responsibilities; avoid treating everything as equally urgent.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "adjust",
+          "kind": "text",
+          "prompt": "Choose one task to simplify, reschedule, get optional help with, or leave as it is. What would a smaller version look like?",
+          "help": "For example, a simple meal instead of a complicated one, or one message instead of completing every call.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "alternative",
+          "kind": "text",
+          "prompt": "If the adjustment depends on someone else's help and they decline, what feasible alternative could you consider? If none is available, what support or information might you seek?",
+          "help": "Do not assume an essential care responsibility can be left unmet. It is okay not to have an answer yet.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "review",
+          "kind": "choice",
+          "prompt": "What feels most useful after this reflection?",
+          "options": [
+            "Try one small adjustment when I choose.",
+            "Explore individual support for ongoing difficulty.",
+            "Pause and revisit later, or do nothing now."
+          ],
+          "alwaysPrivate": true
+        }
+      ],
+      "outro": "A day map is a snapshot, not a measure of worth or a diagnosis. If difficulties persist or concern you, a qualified individual professional can help you explore them without requiring partner disclosure."
+    },
+    {
+      "id": "mhr-ex-support",
+      "module": "mental-health-and-relationships",
+      "title": "Build an individual support access plan",
+      "summary": "Identify a qualified support option and reduce one practical barrier to reaching it.",
+      "minutes": 12,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "exercise",
+      "intro": "This is an optional way to explore support for yourself, not treatment or a crisis plan. Choose any step, stop, or think through it without writing. Responses and progress are stored on this device as you work and may be visible to anyone with access; avoid entering details if the device may be monitored. You need not tell a partner. If you may immediately harm yourself or are in immediate danger, contact local emergency services or go to an emergency department if possible; for urgent distress, consider a local crisis service rather than relying on this exercise.",
+      "steps": [
+        {
+          "id": "purpose",
+          "kind": "text",
+          "prompt": "What would you like help with in your own words, without needing to name a diagnosis?",
+          "help": "For example, finding it harder to rest or manage ordinary activities. You may keep the description broad.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "options",
+          "kind": "list",
+          "prompt": "List one or two possible individual support options, such as a qualified clinician, a community health service, or a trusted peer alongside professional care.",
+          "help": "These roles differ; ask about qualifications and the kind of help each can provide. You do not need to contact anyone today.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "barrier",
+          "kind": "text",
+          "prompt": "What is one practical barrier, such as cost, language, disability access, transport, time, or privacy? What question could you ask to explore it?",
+          "help": "For example, “Do you offer interpretation, reduced fees, or appointments outside work hours?”",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "inquiry",
+          "kind": "text",
+          "prompt": "Draft a brief inquiry you could use if you choose, including a question about fees, availability, or confidentiality and its limits.",
+          "help": "Example: “I am looking for individual support. What are the costs and how do you handle confidentiality?” You can ask before sharing personal details.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "fallback",
+          "kind": "text",
+          "prompt": "If that option is unavailable or not a good fit, what is another possible source of information or support, or a time to look again?",
+          "help": "A community clinic, primary care office, or local health service may know alternatives. It is also okay to pause.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "next-step",
+          "kind": "choice",
+          "prompt": "Choose a next step that you control, or choose not to act now.",
+          "options": [
+            "Ask one access question.",
+            "Look for another option later.",
+            "Pause without contacting anyone."
+          ],
+          "alwaysPrivate": true
+        }
+      ],
+      "outro": "You choose whether and when to reach out. A service can explain its own qualifications, confidentiality limits, costs, and availability; no result or appointment is guaranteed."
+    },
+    {
+      "id": "mhr-ex-request",
+      "module": "mental-health-and-relationships",
+      "title": "Rehearse a request with a real choice",
+      "summary": "Draft a specific optional request and a response to no without disclosing health details.",
+      "minutes": 9,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "exercise",
+      "intro": "Practice privately on your own; there is no requirement to send or say what you draft. Skip any step, stop, or think instead of typing. Responses and progress are stored on this device as you work and may be visible to anyone with access, including someone monitoring it. If fear, abuse, coercion, violence, or monitoring exists, do not initiate a joint conversation using this exercise; consider individual support from a local abuse specialist using a safer device if possible.",
+      "steps": [
+        {
+          "id": "situation",
+          "kind": "text",
+          "prompt": "Choose one ordinary situation in which a specific practical change might help you, without describing another person's health.",
+          "help": "For example, needing quiet while completing a task, or wanting help with one errand.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "disclosure",
+          "kind": "choice",
+          "prompt": "What would you choose to share about yourself, if anything?",
+          "options": [
+            "Only the practical request.",
+            "A broad description of my situation.",
+            "More detail that I freely choose to share.",
+            "Nothing; I do not want to make a request now."
+          ],
+          "alwaysPrivate": true
+        },
+        {
+          "id": "request",
+          "kind": "text",
+          "prompt": "Draft one bounded request with an action and time frame, making clear that the other person may decline.",
+          "help": "For example, “Would you be willing to handle dinner tonight? It's okay if you can't.” No health explanation is required.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "no",
+          "kind": "text",
+          "prompt": "If the answer is no, how could you acknowledge it without arguing, punishing, or assuming the person does not care?",
+          "help": "You might say, “Thanks for considering it; I'll look at another option.”",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "alternative",
+          "kind": "text",
+          "prompt": "Name a realistic alternative you can choose, or note that you need more information and can wait.",
+          "help": "Consider simplifying a task, asking another willing person, or making a different arrangement. Essential dependent care needs a workable plan.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "choice",
+          "kind": "choice",
+          "prompt": "What would you like to do with this rehearsal?",
+          "options": [
+            "Keep it as a solo reflection.",
+            "Revise it later.",
+            "Consider asking, only if everyone can freely choose and stop.",
+            "Set it aside."
+          ],
+          "alwaysPrivate": true
+        }
+      ],
+      "outro": "A request is not a test of love, and either person may say no. Where there is fear, abuse, coercion, violence, or monitoring, do not use a conversation guide; individual specialist support may be a better option."
+    },
+    {
+      "id": "mhr-conv-sharing-need",
+      "module": "mental-health-and-relationships",
+      "title": "Sharing a need without sharing a diagnosis",
+      "summary": "If both freely choose, discuss a practical preference without seeking personal health details.",
+      "minutes": 15,
+      "mode": "together",
+      "intensity": "deep",
+      "type": "conversation",
+      "intro": "This conversation is optional and requires each person's freely given, revocable consent: either may decline, pass, pause, or end at any point without explaining. Do not use this guide where fear, abuse, coercion, violence, or monitoring exists. Consider individual support from a local abuse specialist using a safer device if possible. You need not disclose a diagnosis, treatment, notes, or assessment results. The guide saves its place on this device; someone with access may see that it was used. Educational guidance cannot guarantee confidentiality or how someone will respond.",
+      "groundRules": [
+        "Ask permission before beginning; a yes can be withdrawn at any time. Do not proceed if either person cannot freely decline or stop.",
+        "No interrogation, pressure to disclose, recording, threats, or use of someone's words as leverage.",
+        "A request may be declined; neither person is responsible for treating or monitoring the other."
+      ],
+      "phases": [
+        {
+          "id": "prep",
+          "title": "Agree on a narrow topic",
+          "kind": "prep",
+          "prompts": [
+            "Ask separately, “Would you freely like to discuss one everyday need now?” If either says no, is unsure, or cannot freely choose, stop. Either may change their mind later.",
+            "If both want to continue, agree on a topic such as quiet time or an errand. Decide who will speak first; no one needs to explain why they chose the topic."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "a",
+          "title": "Partner A offers only what they choose",
+          "kind": "turn",
+          "speaker": "A",
+          "prompts": [
+            "If you wish, name a practical preference and one specific request, such as a quiet evening. You may pass or keep the reason private."
+          ],
+          "listenerPrompts": [
+            "Reflect the request in your own words and ask if you understood. Do not ask for diagnosis, treatment, or private notes."
+          ],
+          "seconds": 180
+        },
+        {
+          "id": "b",
+          "title": "Partner B names their own capacity",
+          "kind": "turn",
+          "speaker": "B",
+          "prompts": [
+            "If you wish, say whether the request fits your capacity, suggest a different version, or decline. You may also name a practical need of your own or pass."
+          ],
+          "listenerPrompts": [
+            "Listen without treating a no as proof of lack of care. Ask before offering a new idea."
+          ],
+          "seconds": 180
+        },
+        {
+          "id": "together",
+          "title": "Make an optional next step specific",
+          "kind": "together",
+          "prompts": [
+            "If both want a change, name the action and its time frame. If not, leave it undecided or consider a separate alternative; neither owes an agreement.",
+            "Ask what, if anything, each is comfortable having repeated to anyone else. Do not assume agreement to share."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "close",
+          "title": "Close or stop",
+          "kind": "close",
+          "prompts": [
+            "Each person may stop here. If both want another discussion later, decide when; either can change their mind and no explanation is required."
+          ],
+          "listenerPrompts": []
+        }
+      ]
+    },
+    {
+      "id": "mhr-conv-responsibility",
+      "module": "mental-health-and-relationships",
+      "title": "Renegotiating one practical responsibility",
+      "summary": "Explore a limited change to a shared task without turning either person into the other's caregiver.",
+      "minutes": 18,
+      "mode": "together",
+      "intensity": "deep",
+      "type": "conversation",
+      "intro": "Use this only if both people freely consent to participate and can revoke consent at any time; either may decline, pass, pause, or end without explanation. Do not use it where fear, abuse, coercion, violence, or monitoring exists. Consider individual support from a local abuse specialist using a safer device if possible. This is not treatment, crisis planning, or a requirement to share health information. The guide saves its place on this device; someone with access may see that it was used. The guide cannot guarantee how another person will respond.",
+      "groundRules": [
+        "Each person can say no to the conversation or to any proposed arrangement; do not proceed without freely given, ongoing consent.",
+        "Discuss a task, not diagnoses, blame, access to records, or another person's treatment.",
+        "Make no assumption that either person can absorb an unlimited share of work; be honest about capacity and essential dependent care."
+      ],
+      "phases": [
+        {
+          "id": "prep",
+          "title": "Consent and choose one task",
+          "kind": "prep",
+          "prompts": [
+            "Ask, “Do we both freely want to talk about one shared task now?” If either declines, is unsure, or cannot freely stop, do not proceed. Recheck consent before any later discussion.",
+            "Choose one concrete task, such as groceries, transport, or laundry. Avoid using this guide to plan or monitor anyone's health care."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "a",
+          "title": "Partner A describes the current load",
+          "kind": "turn",
+          "speaker": "A",
+          "prompts": [
+            "If you wish, describe what you currently do for this task, one constraint, and one change you would consider. You may pass or omit personal reasons."
+          ],
+          "listenerPrompts": [
+            "Reflect the task and constraint without interpreting the speaker's mental health. Ask whether you understood."
+          ],
+          "seconds": 180
+        },
+        {
+          "id": "b",
+          "title": "Partner B describes their capacity",
+          "kind": "turn",
+          "speaker": "B",
+          "prompts": [
+            "If you wish, describe your own commitments, what you can offer for a limited period, and what you cannot take on. You may pass or decline the proposed change."
+          ],
+          "listenerPrompts": [
+            "Acknowledge the limit without pressuring an explanation. Consider whether the task itself can be simplified."
+          ],
+          "seconds": 180
+        },
+        {
+          "id": "together",
+          "title": "Design an optional small trial",
+          "kind": "together",
+          "prompts": [
+            "If both genuinely agree, specify who will do what and for how long, such as one week. A trial is optional and either may withdraw; it is not a treatment plan.",
+            "If the task is essential for a child or dependent, consider a workable alternative if either person cannot do it. Explore another willing helper or available service without assuming access or agreement.",
+            "If no arrangement is acceptable to both, leave it unresolved and consider individual options; do not force a compromise."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "close",
+          "title": "Decide whether to revisit",
+          "kind": "close",
+          "prompts": [
+            "If both wish, choose a time to ask whether the arrangement still works. Either person can decline the review or end the arrangement; no one must justify their limit."
+          ],
+          "listenerPrompts": []
+        }
+      ]
+    },
+    {
+      "id": "mhr-journal",
+      "module": "mental-health-and-relationships",
+      "title": "A note to myself about support",
+      "summary": "Choose a prompt about capacity, privacy, cultural context, or individual support.",
+      "minutes": 7,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "journal",
+      "intro": "Choose any prompt, think without writing, skip it, or stop. No partner needs to see your answer. Drafts save automatically and entries are stored on this device without an app lock; anyone with access may read them. If someone may monitor this device, consider not writing here and seek individual support using a safer device if possible. This is educational reflection, not diagnosis, treatment, or crisis care. If you may immediately harm yourself or are in immediate danger, contact local emergency services or go to an emergency department if possible; for urgent distress consider a local crisis service.",
+      "prompts": [
+        "What has felt different in my ordinary day lately, and which parts of the story am I unsure about?",
+        "What basic need gets overlooked when my capacity is limited? What is one smaller way to respond to it?",
+        "Which cultural, family, spiritual, identity, or community expectations shape how I think about asking for help? Which feel supportive, and which do not fit me?",
+        "What would I choose to share, keep to myself, or leave undecided? A practical need need not become a health disclosure.",
+        "Where am I taking on more than I can sustain, or expecting more from someone else than they have offered? What limit could I consider?",
+        "What is one qualified individual support option I could explore, and what question about cost, access, or confidentiality would matter to me?",
+        "If I do not want to act or talk today, what would respecting that choice look like?"
+      ]
+    },
+    {
+      "id": "mhr-ritual",
+      "module": "mental-health-and-relationships",
+      "title": "A three-day capacity pause",
+      "summary": "Spend a minute or two noticing one need over three days, without sharing or making a commitment.",
+      "minutes": 2,
+      "mode": "solo",
+      "intensity": "light",
+      "type": "ritual",
+      "intro": "This is an optional solo pause, not a treatment or a promise of improvement. Try the prompts on three days at your own pace, skip any, or stop; nothing needs to be written or reported. If you mark a day, progress is stored on this device and may be seen by someone with access. If the device may be monitored, consider leaving it unmarked or not using the activity.",
+      "days": [
+        {
+          "day": 1,
+          "task": "Notice one basic need, such as food, rest, quiet, or connection. You do not need to explain why it matters."
+        },
+        {
+          "day": 2,
+          "task": "Consider one manageable adjustment to your day, or decide that pausing is enough for now."
+        },
+        {
+          "day": 3,
+          "task": "Think of one possible source of individual support or one access question; reaching out is optional. Notice whether you want to continue, change, or stop this practice."
+        }
+      ]
+    },
+    {
       "id": "mat-assessment",
       "module": "money-as-a-team",
       "title": "Money Harmony",
@@ -8147,6 +9639,689 @@
         {
           "day": 7,
           "task": "Review what you noticed and choose whether any next step, conversation or independent advice would be useful."
+        }
+      ]
+    },
+    {
+      "id": "nlt-assessment-transition-needs",
+      "module": "navigating-life-transitions",
+      "title": "Transition needs check",
+      "summary": "Notice possible pressures around tasks, capacity, support, and making space for change.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "assessment",
+      "kind": "standard",
+      "intro": "Think of one change that matters to you, or several if they overlap, during the past two weeks or the nearest relevant two-week period. It need not be a change shared with a partner. These original questions are for education and reflection, not a validated measure, diagnosis, or safety screen. Scores and cutoffs are illustrative; they cannot judge your relationship or tell you what to do. You may skip any question that does not fit or stop at any time. A skipped question means no overall band or activity suggestions. Results may be saved on this device, where someone with access could see them; consider a safer device or skip the check. If fear, abuse, coercion, violence, or monitoring exists, avoid joint activities and consider individual support from a local domestic abuse specialist using a safer device if possible.",
+      "scale": {
+        "min": 0,
+        "max": 4,
+        "labels": [
+          "Never",
+          "Rarely",
+          "Sometimes",
+          "Often",
+          "Almost always"
+        ]
+      },
+      "subscales": [
+        {
+          "id": "task-load",
+          "label": "Practical load",
+          "description": "Pressure from tasks and coordination during the change.",
+          "threshold": 50,
+          "recommend": [
+            "nlt-lesson-load",
+            "nlt-ex-load-map"
+          ],
+          "sensitive": true
+        },
+        {
+          "id": "capacity",
+          "label": "Changing capacity",
+          "description": "Difficulty making plans fit changing time, energy, or circumstances.",
+          "threshold": 50,
+          "recommend": [
+            "nlt-lesson-capacity",
+            "nlt-ex-flex-plan"
+          ],
+          "sensitive": true
+        },
+        {
+          "id": "support-access",
+          "label": "Access to support",
+          "description": "Barriers to finding support that fits your situation.",
+          "threshold": 50,
+          "recommend": [
+            "nlt-lesson-support",
+            "nlt-ex-support-request"
+          ],
+          "sensitive": true
+        },
+        {
+          "id": "meaning-space",
+          "label": "Space for what changed",
+          "description": "Difficulty finding the space you want for feelings or meaning.",
+          "threshold": 50,
+          "recommend": [
+            "nlt-lesson-grief",
+            "nlt-journal-change"
+          ],
+          "sensitive": true
+        }
+      ],
+      "items": [
+        {
+          "id": "load-1",
+          "text": "I had more practical tasks than I could reasonably manage.",
+          "subscale": "task-load",
+          "reverse": false
+        },
+        {
+          "id": "load-2",
+          "text": "Planning, coordinating, or following up took time or energy I could not spare.",
+          "subscale": "task-load",
+          "reverse": false
+        },
+        {
+          "id": "capacity-1",
+          "text": "Unexpected changes made it hard to protect time for basic needs or rest.",
+          "subscale": "capacity",
+          "reverse": false
+        },
+        {
+          "id": "capacity-2",
+          "text": "It was difficult to adjust plans when my time, health, energy, or circumstances changed.",
+          "subscale": "capacity",
+          "reverse": false
+        },
+        {
+          "id": "support-1",
+          "text": "I wanted support but was unsure whom to ask or where to look.",
+          "subscale": "support-access",
+          "reverse": false
+        },
+        {
+          "id": "support-2",
+          "text": "Support I needed was unavailable, inaccessible, unaffordable, or did not fit my needs.",
+          "subscale": "support-access",
+          "reverse": false
+        },
+        {
+          "id": "meaning-1",
+          "text": "I wanted space for my feelings about the change but could not find it.",
+          "subscale": "meaning-space",
+          "reverse": false
+        },
+        {
+          "id": "meaning-2",
+          "text": "I wanted to acknowledge something important that changed or was lost but found that difficult.",
+          "subscale": "meaning-space",
+          "reverse": false
+        }
+      ],
+      "bands": [
+        {
+          "id": "lower",
+          "label": "Fewer pressures reported on these questions",
+          "min": 0,
+          "narrative": "Your answers indicate fewer pressures on these particular questions. That does not mean everything is manageable or that you should avoid asking for support. Choose any material that fits, or stop here.",
+          "suggestTherapist": false
+        },
+        {
+          "id": "middle",
+          "label": "Some pressures may need attention",
+          "min": 35,
+          "narrative": "Your answers suggest some of these pressures are present. You might choose one practical issue or support option to explore, without needing to address the whole transition at once.",
+          "suggestTherapist": false
+        },
+        {
+          "id": "higher",
+          "label": "Consider more support or fewer demands",
+          "min": 65,
+          "narrative": "Your answers suggest several pressures on these questions. If useful and accessible, consider individual support from a qualified professional, community service, or trusted person. A score is not a diagnosis or a measure of safety, and no particular action is required.",
+          "suggestTherapist": false
+        }
+      ],
+      "gapThreshold": 25
+    },
+    {
+      "id": "nlt-lesson-load",
+      "module": "navigating-life-transitions",
+      "title": "Make the invisible workload visible",
+      "summary": "Notice direct tasks, coordination, and uneven costs without assuming a shared transition.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "Name the change without assuming who owns it",
+          "body": "A job loss may directly affect one person; an illness may happen to one person while others provide care; a new baby may bring physical recovery as well as new tasks. A bereavement may change one person's world while another is less affected. Ask whose experience is being described rather than calling every transition “ours.”"
+        },
+        {
+          "heading": "Count the work around the work",
+          "body": "A medical visit may involve transport, finding an accessible clinic, arranging time off, insurance or benefit forms, waiting, and following up. Infant care may include noticing supplies and booking appointments, not only feeding. Care also has emotional, physical, financial, and opportunity costs; the person receiving care may be managing symptoms and navigating systems too."
+        },
+        {
+          "heading": "Unequal is not automatically unfair, but it deserves attention",
+          "body": "Time, income, disability, paid leave, family expectations, discrimination, and access to services affect what each person can do. A count of chores alone does not establish fairness. Look at the whole cost, who has a genuine choice, and whether rest and necessary care are possible. Do not make the more burdened person solely responsible for organizing relief."
+        },
+        {
+          "heading": "Choose one possible adjustment",
+          "body": "Pick one task and separate doing it from remembering and coordinating it. If appropriate, consider whether it could be delayed, simplified, handled by a willing helper, or supported by a service. No one is automatically available, and an ill or disabled person retains authority over their own care and what information is shared."
+        },
+        {
+          "heading": "Work alone if that fits",
+          "body": "You can map your own workload without showing it to anyone. Where fear, abuse, coercion, violence, or monitoring exists, do not use a workload discussion together; individual specialist support may be a better option. A workload map cannot determine safety."
+        }
+      ],
+      "takeaway": {
+        "question": "What makes a workload picture more useful than counting visible chores alone?",
+        "options": [
+          "Include coordination, recovery, and constraints alongside the tasks themselves.",
+          "Assume both people have identical time and capacity.",
+          "Ask the most burdened person to organize everyone else's work indefinitely."
+        ],
+        "answer": 0,
+        "explanation": "A fuller picture includes hidden effort and unequal constraints without assigning blame or assuming an equal split is possible."
+      },
+      "sources": []
+    },
+    {
+      "id": "nlt-lesson-capacity",
+      "module": "navigating-life-transitions",
+      "title": "Plan for changing capacity",
+      "summary": "Use small, adaptable plans when health, energy, time, or resources fluctuate.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "Plan for variation rather than a return date",
+          "body": "Fatigue during illness, recovery after birth, a caregiving schedule, or uncertainty after job loss can make a routine unpredictable. Some changes are temporary; others are ongoing. Do not assume a person's capacity, recovery timeline, disability, or employment prospects. Ask what they choose to share, and let them revise a plan."
+        },
+        {
+          "heading": "Sort by consequence, not by guilt",
+          "body": "List what truly needs attention in the next few days, what could be simplified, and what can wait. For example, a necessary medication question belongs with a clinician or pharmacist; a nonessential chore may be deferred. This sorting exercise is not a substitute for medical advice or an instruction to stop essential care."
+        },
+        {
+          "heading": "Give a plan a smaller version",
+          "body": "Try a version for a more demanding day: “If the appointment runs late, I will order a simple meal if affordable, or use food already available.” Include an alternative that does not depend on money or a helper when possible. A plan involving another person needs their explicit agreement, not an assumption of availability."
+        },
+        {
+          "heading": "Specify the limit and the review",
+          "body": "A useful plan says who has agreed to do what, by when, and what happens if they cannot. If help is not available, identify a local service or professional who might know of options. Review after a few days if you wish; adjusting or ending the plan is information, not failure."
+        },
+        {
+          "heading": "Keep autonomy in the plan",
+          "body": "Support a person's choices about their body, care, and disclosures; caring for someone does not grant authority over them. People providing care also have limits. For situation-specific health, benefits, workplace, or caregiving questions, consider qualified local advice."
+        }
+      ],
+      "takeaway": {
+        "question": "What is a realistic way to make a plan more adaptable?",
+        "options": [
+          "Promise a fixed routine will work no matter what changes.",
+          "Choose a smaller fallback and a time to reconsider, without assuming someone else has agreed.",
+          "Cancel essential care so every task can be completed."
+        ],
+        "answer": 1,
+        "explanation": "A fallback and an optional review allow for changing capacity while preserving consent and essential care."
+      },
+      "sources": []
+    },
+    {
+      "id": "nlt-lesson-grief",
+      "module": "navigating-life-transitions",
+      "title": "Let grief and meaning have different rhythms",
+      "summary": "Make space for loss and change without prescribing a timetable or a single response.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "Loss can take different forms",
+          "body": "Grief may follow a death, a change in health, a lost job, a disrupted plan, or a relationship to a former life. A new baby or caregiving role can bring joy, loss, exhaustion, or mixed feelings. Not everyone experiences a transition as loss, and you do not have to name it grief."
+        },
+        {
+          "heading": "No required stages or schedule",
+          "body": "Feelings may arrive in waves, be quiet, or change on an anniversary or ordinary day. People affected by the same event may respond differently, and one person's relative calm does not prove they care less. There is no required timeline, forgiveness, closure, or positive lesson."
+        },
+        {
+          "heading": "Culture and choice shape acknowledgment",
+          "body": "Family, community, faith, language, disability, and cultural traditions may shape how a person marks change or remembers someone. Some prefer ceremony or community; others prefer quiet or no ritual. Rather than deciding what another person needs, ask if they want company, practical help, a particular practice, or no response right now."
+        },
+        {
+          "heading": "Listening is not fixing",
+          "body": "If someone invites a conversation, try “Would you like me to listen, help with something specific, or leave space?” Avoid comparing losses or insisting on gratitude. Declining a conversation is valid; no one has to reveal details or comfort a listener about their own loss."
+        },
+        {
+          "heading": "Care and limits can coexist",
+          "body": "Feelings do not excuse threats, coercion, or abuse, and acknowledging loss does not require carrying all the practical work. Individual grief support, a culturally relevant community practice, or a qualified professional may be helpful if wanted and accessible. Seek urgent local help if there is immediate danger; this lesson cannot assess or manage a crisis."
+        }
+      ],
+      "takeaway": {
+        "question": "Which response leaves room for different experiences of change?",
+        "options": [
+          "Expect everyone affected to grieve in the same way and finish by a set date.",
+          "Ask what, if anything, the person wants and accept that the answer may change.",
+          "Treat quietness as proof that someone did not care."
+        ],
+        "answer": 1,
+        "explanation": "People may experience and express loss differently, and support is most respectful when it is invited."
+      },
+      "sources": []
+    },
+    {
+      "id": "nlt-lesson-support",
+      "module": "navigating-life-transitions",
+      "title": "Build support beyond the couple",
+      "summary": "Identify different sources of support without assuming a partner, family, or services are available.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "Different needs call for different people",
+          "body": "A trusted friend might listen, a neighbor might be willing to collect groceries, and a local caregiver organization might explain respite options. Someone facing job loss may want a worker-support or benefits service; someone managing illness may want a clinician or patient advocate. These are possibilities, not promises of availability."
+        },
+        {
+          "heading": "Ask whether support fits",
+          "body": "Consider cost, transportation, language or interpretation, accessibility, opening hours, immigration or benefit concerns, cultural fit, and whether a person can receive help without unwanted disclosure. If one source cannot help, that is not evidence that you asked badly. Local rules and resources vary; a qualified local service can explain applicable options."
+        },
+        {
+          "heading": "Make a request small and specific",
+          "body": "If you choose to ask, try “Could you pick up groceries on Thursday, or is that not possible?” Offer a genuine way to say no, confirm the details, and avoid sharing someone else's health or personal information without their permission. You can request listening rather than advice."
+        },
+        {
+          "heading": "People giving care need support too",
+          "body": "Someone providing care can need rest, practical relief, income advice, or their own counseling. The person receiving care also has their own needs and choices. Individual support is not a verdict on the relationship and does not require a partner to participate or agree."
+        },
+        {
+          "heading": "Choose support with your circumstances in mind",
+          "body": "Some people rely on chosen family, neighbors, faith communities, or mutual aid rather than relatives; others prefer confidential professional advice. If fear, abuse, coercion, violence, or monitoring exists, do not use joint activities. Consider a local domestic abuse specialist individually from a safer device if possible; emergency services may be an option for immediate danger where safe and appropriate."
+        }
+      ],
+      "takeaway": {
+        "question": "What makes a support request more workable and respectful?",
+        "options": [
+          "Assume a relative can help and share another person's diagnosis to persuade them.",
+          "Name a specific request, allow a genuine no, and check whether the option is accessible.",
+          "Treat the first refusal as proof that no help exists."
+        ],
+        "answer": 1,
+        "explanation": "A clear, voluntary request respects both people's limits and can be adapted to access needs."
+      },
+      "sources": []
+    },
+    {
+      "id": "nlt-ex-load-map",
+      "module": "navigating-life-transitions",
+      "title": "Map the load without assigning blame",
+      "summary": "Identify one transition's visible and invisible demands and a possible source of relief.",
+      "minutes": 12,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "exercise",
+      "intro": "Use this alone for a transition affecting you; it does not need to be shared with anyone. You may think through each step without typing, skip any step, or stop. Responses and drafts are stored on this device as you work and may be visible to someone with access. Use broad terms, another safer method, or do not record anything if the device may be monitored. The map does not assess safety or obligate anyone to explain their circumstances.",
+      "steps": [
+        {
+          "id": "choose-change",
+          "kind": "text",
+          "prompt": "What change do you want to consider, and what period is useful to look at, such as the next week?",
+          "help": "A broad phrase such as “new care schedule” is enough; do not include names, diagnoses, or other details you do not want on this device.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "list-work",
+          "kind": "list",
+          "prompt": "List the recurring tasks and less visible work you notice, including planning, waiting, follow-up, and recovery where relevant.",
+          "help": "For example, a clinic visit might involve booking, travel, paperwork, and arranging time off; a job search might include applications and benefits calls.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "notice-cost",
+          "kind": "text",
+          "prompt": "For one or two items, note who currently does or coordinates each task, roughly how often, and any time, money, physical, or emotional cost.",
+          "help": "Include work you do yourself and costs that are hard to count. If unknown, write “unknown” rather than guessing about another person.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "sort",
+          "kind": "text",
+          "prompt": "Which items must be addressed soon, which could be simplified or postponed, and which need qualified advice before changing?",
+          "help": "Do not postpone necessary care based on this worksheet; ask an appropriate professional when unsure.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "possible-relief",
+          "kind": "text",
+          "prompt": "Choose one demand and name a possible reduction, willing helper, or outside service to explore. What barrier might make that option unavailable?",
+          "help": "A helper has not agreed until asked and may decline. You are not obligated to organize everyone else's contribution.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "next-step",
+          "kind": "text",
+          "prompt": "If useful, choose one action you control and a time to reconsider it, or choose to wait.",
+          "help": "An action might be checking a local caregiver service, simplifying a meal, or asking a trusted person whether they can listen.",
+          "alwaysPrivate": true
+        }
+      ],
+      "outro": "A map is a snapshot, not proof of fault or a demand for an equal split. You decide whether to use it, keep it to yourself, seek individual support, or do nothing further."
+    },
+    {
+      "id": "nlt-ex-flex-plan",
+      "module": "navigating-life-transitions",
+      "title": "Make a flexible next-few-days plan",
+      "summary": "Create a small plan and fallback for a changeable situation without promising a particular outcome.",
+      "minutes": 10,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "exercise",
+      "intro": "This optional planning exercise is for one person and one short period, not a recovery schedule or emergency plan. Skip steps, think without typing, or stop. Responses and drafts are stored on this device as you work and could be seen by someone with access; use broad terms or a safer method if needed. Consult a qualified local professional for health, care, benefit, or work decisions. If fear, abuse, coercion, violence, or monitoring exists, avoid joint planning and consider individual specialist support from a safer device if possible.",
+      "steps": [
+        {
+          "id": "horizon",
+          "kind": "text",
+          "prompt": "Choose a short horizon, such as the next two days, and name what is uncertain for you.",
+          "help": "Examples include an appointment time, energy level, sleep, income, or access to care. No diagnosis or identifying details are needed.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "essentials",
+          "kind": "text",
+          "prompt": "What one or two needs require attention in that period, and what might be simplified or left until later?",
+          "help": "Consider food, rest, necessary care, dependent care, and urgent deadlines as relevant. When uncertain whether care or a deadline can wait, consult an appropriate professional.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "ordinary-plan",
+          "kind": "text",
+          "prompt": "What is a manageable first version of a plan for one need, based on your current time and resources?",
+          "help": "Example: “If I can, prepare a simple meal using what is already available.” Include costs and accessibility.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "fallback",
+          "kind": "text",
+          "prompt": "If a specific change makes that plan unworkable, what is a smaller or alternative next step?",
+          "help": "For example, if the appointment runs late, use a simple available meal or contact a service about meal options. A helper's availability must be confirmed; do not assume it.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "help-or-limit",
+          "kind": "text",
+          "prompt": "What help, permission, or information does the plan need, and what will you do if it is unavailable?",
+          "help": "Respect each person's decisions about their own care and disclosure. You may choose not to ask anyone or seek individual advice.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "revisit",
+          "kind": "text",
+          "prompt": "When, if at all, would you like to check whether this plan still fits? What sign would make you adjust it sooner?",
+          "help": "You can change or abandon the plan without treating it as a failure.",
+          "alwaysPrivate": true
+        }
+      ],
+      "outro": "This plan cannot guarantee that needs will be met. If a situation becomes urgent, use appropriate local professional or emergency help where available and safe rather than relying on this exercise."
+    },
+    {
+      "id": "nlt-ex-support-request",
+      "module": "navigating-life-transitions",
+      "title": "Make a support request, your way",
+      "summary": "Identify a need, possible support, access barriers, and an optional request or alternative.",
+      "minutes": 10,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "exercise",
+      "intro": "Do this alone whether or not you have a partner. You are not required to contact anyone, disclose a diagnosis, or justify your needs. Skip any step or stop. Responses and drafts are stored on this device as you work and may be visible to someone with access; think through the steps without typing or use a safer method if recording is a concern. Services and eligibility vary locally.",
+      "steps": [
+        {
+          "id": "need",
+          "kind": "text",
+          "prompt": "What is one need you want to address, such as a meal, time to rest, a listening ear, care information, or employment advice?",
+          "help": "Choose something specific enough to act on; it does not need to be the biggest problem.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "options",
+          "kind": "list",
+          "prompt": "List possible sources, if any, such as a trusted person, community group, professional, local service, or mutual aid group.",
+          "help": "Include chosen family if relevant. You can write types of support rather than names; it is also okay not to know anyone yet.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "fit",
+          "kind": "text",
+          "prompt": "For one option, what might make it usable or hard to use, including cost, language, accessibility, transport, hours, or unwanted disclosure?",
+          "help": "A local information service, librarian, or relevant organization may know other options, but availability varies.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "request",
+          "kind": "text",
+          "prompt": "If you want to ask, draft a short request that lets the other person freely decline. What details would you choose not to share?",
+          "help": "Example: “Would you be available to bring groceries on Thursday? It is okay if not.” Ask permission before sharing another person's personal or health information.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "alternative",
+          "kind": "text",
+          "prompt": "If the answer is no, the service is inaccessible, or you prefer not to ask, what other option or pause could you choose?",
+          "help": "You might try a different source, ask for a smaller task, seek individual professional information, or take no action for now.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "follow-up",
+          "kind": "text",
+          "prompt": "What, if anything, will you do next, and when might you revisit the need?",
+          "help": "A support request is not a test of your worth, and someone else's refusal need not be interpreted as a judgment of you.",
+          "alwaysPrivate": true
+        }
+      ],
+      "outro": "Support can be practical, emotional, professional, spiritual, or none of these. Choose what fits your circumstances, and remember that choosing not to ask is also an option."
+    },
+    {
+      "id": "nlt-conv-practical-task",
+      "module": "navigating-life-transitions",
+      "title": "Negotiate one practical task",
+      "summary": "If both freely want to, discuss one task's full workload and an optional, revisable arrangement.",
+      "minutes": 15,
+      "mode": "together",
+      "intensity": "deep",
+      "type": "conversation",
+      "intro": "This optional guide is for two people who freely want to discuss one practical demand. The transition may affect only one of you, and neither owes the other private medical or financial details. Do not use this guide together where fear, abuse, coercion, violence, or monitoring exists. Consider individual support from a local domestic abuse specialist using a safer device if possible. Freely given consent must be ongoing and may be revoked at any time: either person can decline, pass, pause, or end without having to explain or resume. This guide cannot determine safety. Its progress may be visible to someone with access to this device.",
+      "groundRules": [
+        "Both must freely agree to participate now; either can withdraw consent, skip, pause, or stop at any time without pressure or punishment.",
+        "Discuss one task, not a verdict on the relationship. Do not demand private notes, diagnoses, account details, or assessment results.",
+        "Recognize hidden coordination and unequal capacity. No one is required to accept a task, share care details, or organize another person's contribution.",
+        "Respect the affected person's decisions about their own body, care, and disclosures. Only commit for yourself; outside helpers must agree for themselves."
+      ],
+      "phases": [
+        {
+          "id": "consent-and-scope",
+          "title": "Choose the task and check consent",
+          "kind": "prep",
+          "prompts": [
+            "Is each person freely willing to discuss one specific task now? “No,” “not now,” and stopping later are all acceptable; do not proceed unless both freely choose to.",
+            "Choose one bounded task and a period, such as arranging transport for one appointment this week. Avoid details the affected person does not want disclosed."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "first-perspective",
+          "title": "Person A describes the work",
+          "kind": "turn",
+          "speaker": "A",
+          "prompts": [
+            "What does this task involve before, during, and after it? What time, energy, costs, or constraints would you like the other person to know about?",
+            "Is there anything you are not willing or able to take on? You may pass."
+          ],
+          "listenerPrompts": [
+            "Reflect one part you heard and ask if you understood. Do not interrupt, correct, or ask for private evidence."
+          ],
+          "seconds": 120
+        },
+        {
+          "id": "second-perspective",
+          "title": "Person B describes the work",
+          "kind": "turn",
+          "speaker": "B",
+          "prompts": [
+            "What part of this task or its coordination do you notice, and what capacity or constraints would you like to name?",
+            "Is there anything you are not willing or able to take on? You may pass."
+          ],
+          "listenerPrompts": [
+            "Reflect one part you heard and ask if you understood. Avoid treating a limit as a failure of care."
+          ],
+          "seconds": 120
+        },
+        {
+          "id": "possible-arrangement",
+          "title": "Explore a limited arrangement",
+          "kind": "together",
+          "prompts": [
+            "If both still want to continue, can the task be simplified, postponed where appropriate, or taken on by someone who freely agrees? Include remembering, coordination, and follow-up, not only the visible task.",
+            "If there is agreement, state who volunteers for what, by when, and how they will communicate if they cannot do it. Do not assign an outside helper without asking them.",
+            "If no arrangement works, name an individual or local service each may choose to explore; no agreement is a valid outcome."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "close-and-review",
+          "title": "Close without obligation",
+          "kind": "close",
+          "prompts": [
+            "Would each person like an optional check-in about this one arrangement, and if so when? Either may decline or later change their mind.",
+            "Identify any unresolved question without forcing a solution. No one needs to share notes or continue the conversation."
+          ],
+          "listenerPrompts": []
+        }
+      ]
+    },
+    {
+      "id": "nlt-conv-changed-experience",
+      "module": "navigating-life-transitions",
+      "title": "Make room for a changed experience",
+      "summary": "Invite each person's chosen perspective on a change without comparing grief or requiring disclosure.",
+      "minutes": 15,
+      "mode": "together",
+      "intensity": "deep",
+      "type": "conversation",
+      "intro": "This optional conversation is about listening, not solving a task or agreeing on a shared story. A transition may affect one person more directly, and only that person decides what to disclose. Do not use this guide together where fear, abuse, coercion, violence, or monitoring exists. Consider individual support from a local domestic abuse specialist using a safer device if possible. Both must freely consent, and either may revoke consent at any time, pass, pause, or end without pressure to explain or resume. The guide cannot determine safety; progress on this device may be visible to someone with access.",
+      "groundRules": [
+        "Consent must be freely given by both and remains revocable throughout; no one must disclose, continue, or comfort the listener.",
+        "Listen without comparing losses, prescribing a timeline, requiring gratitude, or treating silence as agreement.",
+        "Ask before offering advice, touch, a ritual, or sharing the story with anyone else. Accept no and do not assume a request for help.",
+        "A difficult transition does not excuse threats, control, or harm. Either person may seek individual support regardless of the other's choice."
+      ],
+      "phases": [
+        {
+          "id": "choose-to-listen",
+          "title": "Ask whether now is wanted",
+          "kind": "prep",
+          "prompts": [
+            "Are both people freely willing to listen and share only what they choose? If either declines, stop; consent can also be withdrawn after starting.",
+            "Choose a broad topic or pass. Agree whether each person wants listening, a practical response, or no response; do not assume this is the same for both."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "a-speaks",
+          "title": "Person A chooses what to share",
+          "kind": "turn",
+          "speaker": "A",
+          "prompts": [
+            "What has changed for you, if anything, and what feeling or part of your former routine would you like acknowledged? You may share nothing or choose an ordinary detail.",
+            "Is there a response you would welcome now, or would you rather have quiet?"
+          ],
+          "listenerPrompts": [
+            "Listen without explaining away, comparing, or asking for more detail. Reflect a few words and check whether you heard them correctly."
+          ],
+          "seconds": 120
+        },
+        {
+          "id": "b-speaks",
+          "title": "Person B chooses what to share",
+          "kind": "turn",
+          "speaker": "B",
+          "prompts": [
+            "What has changed for you, if anything? Your experience may be different or less directly affected; you do not have to match the other person's account.",
+            "Is there a response you would welcome now, or would you rather have quiet?"
+          ],
+          "listenerPrompts": [
+            "Reflect without correcting or making a promise on someone else's behalf. A pass is enough."
+          ],
+          "seconds": 120
+        },
+        {
+          "id": "ask-and-respond",
+          "title": "Offer only what is invited",
+          "kind": "together",
+          "prompts": [
+            "If both still want to continue, ask “Would listening, practical help, a meaningful practice, or space be welcome?” Accept the answer without persuasion.",
+            "If a request is made, the other person may agree, suggest a different action, or decline. No one has to make the experiences equal or resolve grief."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "close",
+          "title": "End without a conclusion",
+          "kind": "close",
+          "prompts": [
+            "Each may name one thing they want to carry forward, or simply stop. There is no required summary, embrace, ritual, or future conversation.",
+            "Do not repeat another person's story to others without their permission. Separate individual support remains an option."
+          ],
+          "listenerPrompts": []
+        }
+      ]
+    },
+    {
+      "id": "nlt-journal-change",
+      "module": "navigating-life-transitions",
+      "title": "What has changed for me",
+      "summary": "A personal prompt set for noticing burdens, losses, preferences, and support without sharing them.",
+      "minutes": 8,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "journal",
+      "intro": "Choose one prompt or none; you do not owe anyone your answers. Drafts save automatically on this device and could be seen by someone with access. Avoid names or details you do not want recorded, consider a safer device or method, or reflect without writing. If fear, abuse, coercion, violence, or monitoring exists, do not use joint activities; consider individual support from a local domestic abuse specialist using a safer device if possible. This is educational reflection, not diagnosis or treatment, and you may stop whenever you wish.",
+      "prompts": [
+        "What changed for me directly, and what has changed around me? Which parts do I not want others to define for me?",
+        "What work, waiting, recovery, or coordination am I carrying that might not be visible? What can remain undone for now?",
+        "Is there something I miss, welcome, or feel more than one way about? I do not have to call it grief or find a lesson in it.",
+        "What cultural, family, spiritual, or personal practice feels meaningful to me, if any? What expectation would I rather set aside?",
+        "What do I want others to know, and what do I prefer not to share? Those choices can change.",
+        "What kind of individual support, practical help, or rest would fit my circumstances? What barrier might I need help navigating?",
+        "What is one small choice available to me now, including waiting or doing nothing further?"
+      ]
+    },
+    {
+      "id": "nlt-ritual-three-pauses",
+      "module": "navigating-life-transitions",
+      "title": "A three-pause transition check",
+      "summary": "Three optional moments over a week to notice needs and adjust one small demand.",
+      "minutes": 3,
+      "mode": "solo",
+      "intensity": "light",
+      "type": "ritual",
+      "intro": "These are three optional pauses on days 1, 4, and 7, not a daily obligation. Choose another pace, skip any pause, stop, or simply think without recording. Activity progress may be visible to someone with access to this device; avoid using it if monitoring is a concern. This practice is not treatment or a substitute for individual support, and it need not involve a partner.",
+      "days": [
+        {
+          "day": 1,
+          "task": "Notice one thing that changed and one need you have today. You need not name a feeling or solve anything."
+        },
+        {
+          "day": 4,
+          "task": "Notice one demand you could simplify, leave for later, or ask a willing person or service about. Choose none if that fits better."
+        },
+        {
+          "day": 7,
+          "task": "Ask whether your needs or capacity have changed and whether you want to keep, change, or end any plan. Individual support or rest may also be an option."
         }
       ]
     },
@@ -8897,6 +11072,692 @@
         {
           "day": 14,
           "task": "Review ownership, reminders, rest and fairness; decide whether to continue, revise or stop."
+        }
+      ]
+    },
+    {
+      "id": "ras-assessment-check-in",
+      "module": "rebuilding-after-separation",
+      "title": "A personal separation check-in",
+      "summary": "Notice where clarity, boundaries, practical questions, or support may need attention.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "assessment",
+      "kind": "standard",
+      "intro": "Think about the last two weeks, or another recent period that fits your situation. This original educational reflection is not a validated assessment, diagnosis, or safety screen; its scores and illustrative cutoffs cannot decide whether you should reconnect or remain separated. Skip any item or stop at any time. If an item is skipped, no overall band or suggestions are shown. Results saved in the app are stored on this device without an app lock and may be seen by someone with access. If using this device could expose you to monitoring, consider not entering answers. If fear, abuse, coercion, violence, or monitoring is present, do not use joint guides; consider individual support from a local domestic abuse specialist using a safer device. If in immediate danger, contact local emergency services if safe to do so.",
+      "scale": {
+        "min": 0,
+        "max": 4,
+        "labels": [
+          "Never",
+          "Rarely",
+          "Sometimes",
+          "Often",
+          "Almost always"
+        ]
+      },
+      "subscales": [
+        {
+          "id": "inner-footing",
+          "label": "Naming my needs",
+          "description": "How difficult it feels to notice your own needs during the transition.",
+          "threshold": 50,
+          "recommend": [
+            "ras-lesson-footing",
+            "ras-ex-paths"
+          ],
+          "sensitive": true
+        },
+        {
+          "id": "boundaries",
+          "label": "Boundaries and choices",
+          "description": "How difficult it feels to identify limits and responses within your control.",
+          "threshold": 50,
+          "recommend": [
+            "ras-lesson-boundaries",
+            "ras-ex-boundary-map"
+          ],
+          "sensitive": true
+        },
+        {
+          "id": "practical-load",
+          "label": "Practical questions",
+          "description": "The weight of unanswered practical questions, without judging resources or circumstances.",
+          "threshold": 50,
+          "recommend": [
+            "ras-lesson-support",
+            "ras-ex-support-map"
+          ],
+          "sensitive": true
+        },
+        {
+          "id": "support-space",
+          "label": "Space for support",
+          "description": "Difficulty finding chosen, independent support or time to consider options.",
+          "threshold": 50,
+          "recommend": [
+            "ras-lesson-support",
+            "ras-ex-paths"
+          ],
+          "sensitive": true
+        }
+      ],
+      "items": [
+        {
+          "id": "needs-1",
+          "text": "I find it hard to distinguish what I want from what others expect of me.",
+          "subscale": "inner-footing",
+          "reverse": false
+        },
+        {
+          "id": "needs-2",
+          "text": "Mixed feelings make it difficult to name even one need for the near future.",
+          "subscale": "inner-footing",
+          "reverse": false
+        },
+        {
+          "id": "boundaries-1",
+          "text": "I am unsure which kinds of contact or information-sharing I want to limit.",
+          "subscale": "boundaries",
+          "reverse": false
+        },
+        {
+          "id": "boundaries-2",
+          "text": "I find it hard to identify a response that is within my control when a limit is crossed.",
+          "subscale": "boundaries",
+          "reverse": false
+        },
+        {
+          "id": "practical-1",
+          "text": "Unanswered questions about daily living, money, care, or work feel hard to sort.",
+          "subscale": "practical-load",
+          "reverse": false
+        },
+        {
+          "id": "practical-2",
+          "text": "I am unsure where to start looking for information or practical help that fits my situation.",
+          "subscale": "practical-load",
+          "reverse": false
+        },
+        {
+          "id": "support-1",
+          "text": "It is difficult to find a person or service I would choose for support without pressure to choose a path.",
+          "subscale": "support-space",
+          "reverse": false
+        },
+        {
+          "id": "support-2",
+          "text": "I have too little time or space to consider what I need, even without reaching a decision.",
+          "subscale": "support-space",
+          "reverse": false
+        }
+      ],
+      "bands": [
+        {
+          "id": "fewer-barriers",
+          "label": "Fewer barriers reported here",
+          "min": 0,
+          "narrative": "Your answers suggest fewer difficulties on these particular prompts. This does not establish safety or indicate that either separation or reconnection is the right choice. You can still seek support or choose any activity.",
+          "suggestTherapist": false
+        },
+        {
+          "id": "some-barriers",
+          "label": "Some areas may need room",
+          "min": 35,
+          "narrative": "Your answers suggest some parts of this transition feel difficult. A suggested solo activity or independent support may help you sort one need; there is no required outcome or deadline.",
+          "suggestTherapist": false
+        },
+        {
+          "id": "more-barriers",
+          "label": "More areas may need support",
+          "min": 65,
+          "narrative": "Your answers suggest several difficulties on these prompts. Consider choosing one small area or seeking individual support suited to your circumstances. This score is not a diagnosis or a measure of safety and cannot determine your relationship choices.",
+          "suggestTherapist": false
+        }
+      ],
+      "gapThreshold": 25
+    },
+    {
+      "id": "ras-lesson-footing",
+      "module": "rebuilding-after-separation",
+      "title": "Finding your footing in an in-between time",
+      "summary": "Make room for mixed feelings and immediate needs without turning them into a verdict.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "Separation is not one experience",
+          "body": "You may be living apart, still sharing a home, or separated in a way your community does not recognize. Relief, anger, grief, numbness, or hope can appear together or change from day to day. None of those feelings proves that you should reconnect or stay apart."
+        },
+        {
+          "heading": "Start with the next manageable period",
+          "body": "Instead of asking for a permanent answer, ask what would make the next few days more manageable. Examples include a meal, a place to rest, an interpreter for an appointment, or an hour without relationship discussion. Select what is possible rather than treating a complete routine as a requirement."
+        },
+        {
+          "heading": "Separate feeling from instruction",
+          "body": "Try three phrases silently or on paper if doing so is safe: “I feel ...”, “I need ...”, and “One option I can consider is ...”. Missing someone may point to a need for comfort or community; it does not obligate you to contact them. Relief does not require you to explain your decision to anyone."
+        },
+        {
+          "heading": "Expectations are not a timetable",
+          "body": "Family, faith communities, friends, and cultural traditions may offer comfort or place pressure on your choices. You can take what helps, decline what does not, and seek someone who respects your identity, language, relationships, and pace. A person can value community and still choose limits around what is shared."
+        },
+        {
+          "heading": "Help can be individual",
+          "body": "This is educational material, not therapy, legal advice, or a safety assessment. If fear, abuse, coercion, violence, or monitoring is present, avoid joint guides and consider a local domestic abuse specialist individually, using a safer device. If immediate danger exists, contact local emergency services if it is safe to do so. Skip any reflection; activity details or responses may be visible to someone with access to this device."
+        }
+      ],
+      "takeaway": {
+        "question": "What does feeling both relief and grief tell you to do next?",
+        "options": [
+          "Reconnect immediately to resolve the contradiction.",
+          "Notice the feelings and choose a manageable need without treating either feeling as a command.",
+          "Hide the relief because separation must feel only sad."
+        ],
+        "answer": 1,
+        "explanation": "Mixed feelings can coexist. They do not decide your path or create an obligation to contact anyone."
+      },
+      "sources": []
+    },
+    {
+      "id": "ras-lesson-boundaries",
+      "module": "rebuilding-after-separation",
+      "title": "Boundaries that belong to you",
+      "summary": "Identify limits and responses you control without using boundaries to control someone else.",
+      "minutes": 6,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "A limit is information about your participation",
+          "body": "A boundary describes what you are willing to do and, where possible, what you will do if a limit is crossed. “I will end a non-urgent call if we start debating the relationship” describes your action. “You must never feel upset” tries to control someone else. You do not have to announce every boundary or give a reason."
+        },
+        {
+          "heading": "Choose a narrow setting",
+          "body": "Consider topic, channel, time, and level of detail separately. For example, you might choose one channel for essential household logistics and decline relationship discussion. Your preference is not an agreement until the other person freely agrees; existing obligations may complicate choices, so seek appropriate independent information where relevant."
+        },
+        {
+          "heading": "Plan a response, not a punishment",
+          "body": "If a conversation is voluntary and safe, a response might be “I am stopping for today,” followed by ending the call. It is not a threat to withhold necessities or use children, money, or access to punish. You can adjust a boundary as circumstances change; someone else's disappointment does not automatically make your limit wrong."
+        },
+        {
+          "heading": "Boundaries cannot make abuse safe",
+          "body": "A boundary statement can increase risk when someone is controlling or threatening. If there is fear, abuse, coercion, violence, or monitoring, do not use joint conversation guides or test a boundary with the other person. Consider an individual local domestic abuse specialist via a safer device; immediate danger may call for emergency services if safe to contact them."
+        },
+        {
+          "heading": "Privacy is a practical question",
+          "body": "Consider who can access your device or account before recording contact preferences or plans. You may reflect without typing, use only general words, or skip this activity. There is no obligation to show a list, justify a choice, or make a plan in the app."
+        }
+      ],
+      "takeaway": {
+        "question": "Which statement is a boundary rather than an attempt to control another person's feelings?",
+        "options": [
+          "You are not allowed to be sad about this.",
+          "If our voluntary call turns to relationship debate, I will stop the call for now.",
+          "You must answer immediately whenever I want reassurance."
+        ],
+        "answer": 1,
+        "explanation": "It names your own action. It is not a safety plan, and even stating it may be risky in a controlling situation."
+      },
+      "sources": []
+    },
+    {
+      "id": "ras-lesson-support",
+      "module": "rebuilding-after-separation",
+      "title": "Making practical support less overwhelming",
+      "summary": "Sort pressing needs, information gaps, and support without prescribing a legal or financial outcome.",
+      "minutes": 7,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "Make a small triage list",
+          "body": "Separation may affect housing, transport, food, work, health care, pets, money, caregiving, or access to documents. You may have only some of these concerns. Pick one issue affecting the next few days and one question that can wait; you do not need a complete plan today."
+        },
+        {
+          "heading": "Distinguish a need from an answer",
+          "body": "“I need to understand my housing options” is a question, not a conclusion about a lease or who must leave. Write a question you could ask an independent local housing, legal, benefits, financial, or other relevant professional. Rules and resources differ; this module does not give legal, financial, housing, or parenting advice."
+        },
+        {
+          "heading": "Ask for a bounded kind of help",
+          "body": "If you have a trustworthy person, you might ask for a meal, a ride, company while making an appointment, an interpreter, or help finding a service. Specify what you do not want shared and ask whether they can respect that; they may not be able to promise confidentiality. If informal support is not available, a local community service may be another place to ask."
+        },
+        {
+          "heading": "Care responsibilities need tailored information",
+          "body": "If children, older relatives, disabled family members, or animals depend on you, list the next concrete care need separately from relationship decisions. Avoid asking dependants to carry messages or take sides. Existing arrangements and obligations vary; consult a relevant independent local professional or service instead of assuming what either person may do."
+        },
+        {
+          "heading": "Use discretion and individual support",
+          "body": "Consider whether the device or your contacts are accessible to someone else before recording names, locations, finances, or plans. You can use general categories or stop. If fear, abuse, coercion, violence, or monitoring is present, do not use joint guides; consider a local domestic abuse specialist individually from a safer device. The specialist can help adapt options to your circumstances; no app can guarantee safety."
+        }
+      ],
+      "takeaway": {
+        "question": "What is a useful first move when many practical questions compete for attention?",
+        "options": [
+          "Decide every housing and financial issue before asking for help.",
+          "Identify one near-term need and one question for an appropriate independent local service.",
+          "Ask a child to carry an urgent message between adults."
+        ],
+        "answer": 1,
+        "explanation": "A limited question can make a complex situation more manageable without presuming an answer or burdening dependants."
+      },
+      "sources": []
+    },
+    {
+      "id": "ras-lesson-futures",
+      "module": "rebuilding-after-separation",
+      "title": "Two possible futures, neither a test of worth",
+      "summary": "Consider continuing separation or exploring reconnection as distinct, non-mandatory paths.",
+      "minutes": 7,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "lesson",
+      "cards": [
+        {
+          "heading": "Continuing apart is a complete option",
+          "body": "Remaining separated can mean maintaining distance, adjusting practical arrangements, or building routines and support that do not depend on the former relationship. You might need time or relevant professional information to understand available options. Continued separation is not a waiting room for reconciliation or a failure to try."
+        },
+        {
+          "heading": "Reconnection is one possible choice",
+          "body": "Some people freely choose to explore a different relationship with the same person; others do not. Reconnection requires each person's ongoing, freely revocable willingness. A wish for closeness, a family expectation, a holiday, or an apology does not require a meeting, intimacy, or a promise about the future."
+        },
+        {
+          "heading": "Look for specific conditions, not declarations",
+          "body": "If you are considering reconnection, ask yourself what would actually matter to you, such as respect for a request to pause, consistent behavior over time, or an agreed topic for a voluntary discussion. Name what you would do if a condition does not hold, without assuming you can control the other person or that a checklist can guarantee change or safety."
+        },
+        {
+          "heading": "There are more than two positions",
+          "body": "You can remain undecided, take time for independent support, or revise your preferences. A practical contact about care or property is not a promise to rebuild a romantic relationship. If others want a firm answer, “I am not ready to discuss that” is an option when safe to say; silence and no contact may also be appropriate."
+        },
+        {
+          "heading": "Safety and consent are not negotiable exercises",
+          "body": "Do not use joint guides where fear, abuse, coercion, violence, or monitoring is present; consider individual local domestic abuse support from a safer device. If any legal or other restrictions affect contact, seek independent local advice rather than assuming a meeting is permitted. Do not record a plan on a device that someone else may inspect; skip or stop."
+        }
+      ],
+      "takeaway": {
+        "question": "Which statement keeps both choice and consent in view?",
+        "options": [
+          "Continuing separation is a legitimate path, and reconnection is optional for everyone involved.",
+          "A promise to meet is required before someone may reflect.",
+          "Reconnection proves success and separation proves failure."
+        ],
+        "answer": 0,
+        "explanation": "Neither path is a measure of worth. Reconnection requires freely given consent that can be withdrawn at any time."
+      },
+      "sources": []
+    },
+    {
+      "id": "ras-ex-boundary-map",
+      "module": "rebuilding-after-separation",
+      "title": "Your boundary and response map",
+      "summary": "Sort contact preferences and actions within your control without needing to communicate them.",
+      "minutes": 10,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "exercise",
+      "intro": "Work alone and choose only what fits. You can think through steps without typing, skip any step, or stop. Responses may be stored on this device and visible to someone with access; do not record details if that could expose you. If fear, abuse, coercion, violence, or monitoring is present, do not test a boundary with the other person or use joint guides. Consider individual help from a local domestic abuse specialist using a safer device. This is educational, not a safety plan.",
+      "steps": [
+        {
+          "id": "situation",
+          "kind": "text",
+          "prompt": "Pick one situation relevant to you, such as a non-urgent call, a family member asking for details, or an unexpected request for a visit. What feels difficult about it?",
+          "help": "Use general words rather than names or identifying details, or answer silently.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "limit",
+          "kind": "text",
+          "prompt": "Name a limit for your own participation. Consider the topic, time, channel, or details you do not wish to share. “I do not want to discuss the relationship during a logistics call” is one example, not a rule.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "response",
+          "kind": "text",
+          "prompt": "If it is safe and feasible, what action of yours could follow if the limit is crossed? For example, end a voluntary call or defer a non-urgent reply. You do not have to announce it.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "control",
+          "kind": "text",
+          "prompt": "Check whether your response depends on controlling another person's feelings or actions. If it does, rewrite it as something you can choose, or note that the situation needs outside help.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "constraints",
+          "kind": "text",
+          "prompt": "Is there an existing arrangement, care need, or possible obligation that makes your response unclear? Identify one question for an independent local professional or service, rather than assuming what the rules require. Leave this blank if it does not apply.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "next",
+          "kind": "choice",
+          "prompt": "What, if anything, would you like to do with this reflection?",
+          "options": [
+            "Keep it to myself and revisit later",
+            "Seek independent information or support",
+            "Consider a self-directed action if safe and feasible",
+            "Nothing for now"
+          ],
+          "alwaysPrivate": true
+        }
+      ],
+      "outro": "A limit may change and does not need to be shared. If setting or mentioning one could increase danger, a specialist can help you consider options individually; the other person's behavior is not your responsibility."
+    },
+    {
+      "id": "ras-ex-support-map",
+      "module": "rebuilding-after-separation",
+      "title": "A practical support map",
+      "summary": "Choose a near-term need, identify an information gap, and consider a bounded request for help.",
+      "minutes": 12,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "exercise",
+      "intro": "Choose a few steps rather than trying to solve everything. This is educational, not legal, financial, housing, parenting, or safety advice. Responses may be stored on this device and seen by someone with access; omit names, locations, account information, and plans if that could expose you. Think silently, skip, or stop whenever you wish. If fear, abuse, coercion, violence, or monitoring is present, avoid joint guides and consider an individual local domestic abuse specialist via a safer device.",
+      "steps": [
+        {
+          "id": "categories",
+          "kind": "multi",
+          "prompt": "Which areas need attention, if any? Choose only those relevant to your circumstances.",
+          "options": [
+            "Food, housing, or transport",
+            "Money, work, or benefits",
+            "Health, medication, or access needs",
+            "Care for a child, adult, or animal",
+            "Documents, services, or practical arrangements",
+            "Community, grief, or emotional support",
+            "Another need or none today"
+          ],
+          "alwaysPrivate": true
+        },
+        {
+          "id": "urgent",
+          "kind": "text",
+          "prompt": "Choose one need affecting the next few days and describe the smallest practical issue to address. For example, “I need a ride to an appointment,” not “solve everything.”",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "question",
+          "kind": "text",
+          "prompt": "Name one unanswered question and a type of independent local service or qualified professional who could answer it. For example, ask a housing service what information you need to understand your options; do not assume an outcome.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "support",
+          "kind": "text",
+          "prompt": "Is there a person or service you would choose to approach? Consider language, accessibility, cost, whether they respect your choices, and what they may share. You may leave this unanswered if no option comes to mind.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "request",
+          "kind": "text",
+          "prompt": "Draft a small optional request, such as “Could you help me find an interpreter?” or “Could you sit with me while I make an appointment?” Include what you do not want shared, while recognizing that others may not be able to promise confidentiality.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "pace",
+          "kind": "choice",
+          "prompt": "Choose a next step that feels possible; waiting or stopping counts.",
+          "options": [
+            "Rest or leave this for another time",
+            "Look for independent information",
+            "Ask for one specific kind of help",
+            "Choose another step of my own"
+          ],
+          "alwaysPrivate": true
+        }
+      ],
+      "outro": "If immediate danger exists, contact local emergency services if safe to do so. Your needs and available resources may change; return only if and when useful."
+    },
+    {
+      "id": "ras-ex-paths",
+      "module": "rebuilding-after-separation",
+      "title": "Comparing two paths without a deadline",
+      "summary": "Explore continued separation and possible reconnection alongside uncertainty, without having to decide.",
+      "minutes": 12,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "exercise",
+      "intro": "This is an individual thought exercise, not a decision tool or a request to contact anyone. Reconnection is optional and would require each person's freely revocable consent; continued separation and not knowing are also valid. Responses may be stored on this device and visible to someone with access. Consider answering silently or using general language; skip or stop at any time. Where fear, abuse, coercion, violence, or monitoring is present, do not use joint guides or test contact; consider individual local domestic abuse support from a safer device instead.",
+      "steps": [
+        {
+          "id": "values",
+          "kind": "list",
+          "prompt": "Name up to three things that matter to you during this transition, such as rest, autonomy, dependable care, belonging, or financial stability. Use your own words and omit any that do not fit.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "apart",
+          "kind": "text",
+          "prompt": "Imagine continuing separation for a period you choose. What might support one of your values? What practical or emotional question would remain? You need not predict the entire future.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "reconnect",
+          "kind": "text",
+          "prompt": "If considering reconnection is relevant to you, what specific conditions would matter to you, and what is uncertain or outside your control? Skip this step if reconnection is unwanted, unsafe to consider, or simply not relevant.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "unknown",
+          "kind": "text",
+          "prompt": "Imagine staying undecided for now. What would give you more room or information? What, if anything, still needs attention regardless of a relationship decision?",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "independent",
+          "kind": "text",
+          "prompt": "Identify one question for an independent professional, community service, or trusted person who will not choose for you. Consider accessibility and whether that person respects your identity and your wish not to share details.",
+          "alwaysPrivate": true
+        },
+        {
+          "id": "choice",
+          "kind": "choice",
+          "prompt": "What would you prefer to do next, if anything?",
+          "options": [
+            "Continue separation and focus on an individual need",
+            "Consider reconnection privately without initiating contact",
+            "Gather information independently or take more time",
+            "Stop this reflection without a next step"
+          ],
+          "alwaysPrivate": true
+        }
+      ],
+      "outro": "This comparison does not forecast outcomes or make a path safe. You may revisit, change your mind, or leave it unfinished without explaining your reasoning to anyone."
+    },
+    {
+      "id": "ras-conv-logistics",
+      "module": "rebuilding-after-separation",
+      "title": "A limited logistics conversation",
+      "summary": "If both freely choose, discuss one practical issue without making it a relationship discussion.",
+      "minutes": 15,
+      "mode": "together",
+      "intensity": "deep",
+      "type": "conversation",
+      "intro": "This guide is only for people who have freely chosen to talk; no one needs to initiate contact to use it. Do not use or recommend this conversation where fear, abuse, coercion, violence, or monitoring is present. Consider individual support from a local domestic abuse specialist via a safer device instead. Respect any applicable contact restrictions and seek independent local professional information if unsure; this is not legal or safety advice. Activity details and responses may be visible to someone with access to this device. Either person may decline or withdraw consent, skip, pause, or end at any time for any reason, without having to explain.",
+      "groundRules": [
+        "Both people must freely consent to this specific conversation, and either may revoke consent at any moment. A previous yes or practical need is not ongoing consent.",
+        "Keep to one mutually chosen practical topic. Do not use the discussion to pressure for intimacy, a relationship decision, or more contact.",
+        "Do not threaten, interrogate, punish a refusal, demand private information, or ask a child or dependent to carry messages.",
+        "If talking is unwanted or not appropriate, stop rather than negotiate consent; an independent service or professional may help with practical questions."
+      ],
+      "phases": [
+        {
+          "id": "consent",
+          "title": "Choose whether and what to discuss",
+          "kind": "prep",
+          "prompts": [
+            "Is each person freely willing to discuss one practical issue now? Either can say no or stop later without explanation; if either does, do not proceed.",
+            "If both agree, choose a topic and a short time limit. Agree on any accessibility or language support both freely choose; do not assume a third party can keep information confidential."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "first-view",
+          "title": "Person A names the practical need",
+          "kind": "turn",
+          "speaker": "A",
+          "prompts": [
+            "What is the one practical issue, what is time-sensitive, and what information would help? Share only what you choose."
+          ],
+          "listenerPrompts": [
+            "Listen without asking for private details. If willing, reflect the practical question rather than interpreting motives."
+          ],
+          "seconds": 120
+        },
+        {
+          "id": "second-view",
+          "title": "Person B names their practical need",
+          "kind": "turn",
+          "speaker": "B",
+          "prompts": [
+            "What do you see as the practical issue or constraint? What can you discuss, and what would you rather not discuss?"
+          ],
+          "listenerPrompts": [
+            "Listen without correction or pressure. A different view is not permission to argue about the relationship."
+          ],
+          "seconds": 120
+        },
+        {
+          "id": "options",
+          "title": "Consider an option only if both wish",
+          "kind": "together",
+          "prompts": [
+            "If both still consent, identify a concrete option, who would choose to do what, and any unanswered question. Either can decline; silence is not agreement.",
+            "If no agreement is reached, name that without blame. You can seek independent information about applicable arrangements rather than forcing a decision here."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "close",
+          "title": "End without extending the scope",
+          "kind": "close",
+          "prompts": [
+            "If both wish, state only what was voluntarily agreed, any unresolved question, and whether either wants a further discussion. No future conversation or relationship decision is owed."
+          ],
+          "listenerPrompts": []
+        }
+      ]
+    },
+    {
+      "id": "ras-conv-reconnection",
+      "module": "rebuilding-after-separation",
+      "title": "Exploring reconnection without a promise",
+      "summary": "If both independently wish, discuss what reconnection might mean without committing to it.",
+      "minutes": 20,
+      "mode": "together",
+      "intensity": "deep",
+      "type": "conversation",
+      "intro": "Reconnection is optional, not the goal of this module. Use this guide only if both people freely choose this specific conversation; nobody needs to initiate contact to use it. Do not use or recommend it where fear, abuse, coercion, violence, or monitoring is present; consider individual local domestic abuse specialist support via a safer device instead. Respect applicable contact restrictions and seek independent local professional information if unsure. This is educational, not therapy, legal advice, or a safety assessment. Activity details and responses may be visible to someone with access to this device. Either person may decline or withdraw consent at any time, for any reason, skip, pause, or end without explaining.",
+      "groundRules": [
+        "Each person must freely consent to this specific discussion; either may revoke consent at any time. Agreeing to talk is not agreement to meet again, resume a relationship, or be intimate.",
+        "Do not pressure, bargain for consent, threaten, punish a refusal, or treat uncertainty as a yes.",
+        "Each person may keep their feelings or decisions private. Continuing separation and ending the discussion remain valid outcomes.",
+        "If a pause or stop is requested, stop rather than demand a reason. This guide cannot establish safety or guarantee change."
+      ],
+      "phases": [
+        {
+          "id": "choose",
+          "title": "Decide whether to talk",
+          "kind": "prep",
+          "prompts": [
+            "Is each person freely willing to discuss the possibility of reconnection now? If either declines, stop. Either can change their mind at any point without explanation.",
+            "If both agree, choose a time limit and what is off limits. Do not assume either person wants physical closeness, another meeting, or a decision today."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "first-perspective",
+          "title": "Person A describes their perspective",
+          "kind": "turn",
+          "speaker": "A",
+          "prompts": [
+            "What does reconnection mean to you, if anything? Which needs, limits, or uncertainties would you choose to name, without asking the other person to promise an outcome?"
+          ],
+          "listenerPrompts": [
+            "Listen without arguing or seeking reassurance. Ask whether a brief reflection of what you heard would be welcome."
+          ],
+          "seconds": 180
+        },
+        {
+          "id": "second-perspective",
+          "title": "Person B describes their perspective",
+          "kind": "turn",
+          "speaker": "B",
+          "prompts": [
+            "What does reconnection mean to you, if anything? Which needs, limits, or uncertainties would you choose to name? It is fine to prefer continued separation or not know."
+          ],
+          "listenerPrompts": [
+            "Listen without rebuttal, persuasion, or interpreting a preference as a commitment."
+          ],
+          "seconds": 180
+        },
+        {
+          "id": "conditions",
+          "title": "Notice differences without resolving them",
+          "kind": "together",
+          "prompts": [
+            "If both still wish, identify one point of overlap and one difference or uncertainty. Neither person needs to change their view or explain a limit.",
+            "If both voluntarily want to consider an activity, describe its scope and limits without assuming it will happen. Either may decline or withdraw consent before or during it."
+          ],
+          "listenerPrompts": []
+        },
+        {
+          "id": "end",
+          "title": "Close without a relationship verdict",
+          "kind": "close",
+          "prompts": [
+            "Choose whether to stop here, take separate time, or make another freely chosen plan. If either prefers continued separation or no further conversation, do not press for another discussion."
+          ],
+          "listenerPrompts": []
+        }
+      ]
+    },
+    {
+      "id": "ras-journal-transition",
+      "module": "rebuilding-after-separation",
+      "title": "Notes to myself in this transition",
+      "summary": "Explore what is changing, what you need, and what you choose to keep to yourself.",
+      "minutes": 8,
+      "mode": "solo",
+      "intensity": "deep",
+      "type": "journal",
+      "intro": "These prompts are for your own reflection; there is no need to show or explain your answers. Drafts may be saved on this device and someone with access could see them. If using this device could expose you, consider reflecting silently or not entering details. Choose one prompt, leave it blank, or stop. This is educational, not therapy or a safety assessment. If fear, abuse, coercion, violence, or monitoring is present, avoid joint guides and consider individual local domestic abuse specialist support using a safer device.",
+      "prompts": [
+        "What has felt different in my daily life since the separation, and which change needs attention first?",
+        "What feelings can I notice without treating them as instructions to contact anyone or decide my future?",
+        "Which part of my identity, culture, faith, chosen family, or community would I like to make room for, on my own terms?",
+        "What expectation from someone else feels supportive, and what expectation would I rather set aside?",
+        "Which boundary or practical need matters to me whether I continue separation, consider reconnection, or remain undecided?",
+        "What would I want an independent supporter to understand, and what am I not ready to share?",
+        "What is one uncertainty I can leave unanswered today, and one small thing that would support me now?"
+      ]
+    },
+    {
+      "id": "ras-ritual-footing",
+      "module": "rebuilding-after-separation",
+      "title": "A three-week footing check",
+      "summary": "Three brief solo check-ins, one week apart, with no required decision or record.",
+      "minutes": 3,
+      "mode": "solo",
+      "intensity": "light",
+      "type": "ritual",
+      "intro": "If useful, take a few minutes on days 1, 8, and 15, or choose a different pace. This is optional; skip, stop, or repeat any check-in. Nothing needs to be written. Activity details or responses may be visible to someone with access to this device, so use discretion. If fear, abuse, coercion, violence, or monitoring is present, avoid joint guides and consider individual local domestic abuse support using a safer device. This ritual does not assess or guarantee safety.",
+      "days": [
+        {
+          "day": 1,
+          "task": "Pause in a way that suits you. Notice one feeling and one immediate need without making a decision or contacting anyone."
+        },
+        {
+          "day": 8,
+          "task": "Ask whether one boundary, support, or practical question needs attention. It is fine if the answer is no or you do not know."
+        },
+        {
+          "day": 15,
+          "task": "Notice what has changed, if anything. Choose rest, independent information, continued separation, private consideration of reconnection, or another self-chosen next step; none is required."
         }
       ]
     },
@@ -11211,7 +14072,7 @@
       "intensity": "light",
       "type": "assessment",
       "kind": "onboarding",
-      "intro": "Think about the past month and answer only what feels appropriate. This draft questionnaire is for reflection, not diagnosis. If a question does not apply, you can skip it rather than give an inaccurate answer. Skipping any question leaves this check incomplete: no overall profile, band or recommendations will be available from it. You can still browse the library for appropriate activities when available, subject to safety and entry requirements. Results are stored on this device without an app lock or encryption; anyone with access may see them. Partner accounts and result sharing are not available yet.",
+      "intro": "Think about the past month and answer only what feels appropriate. This draft questionnaire is for reflection, not diagnosis. If a question does not apply, you can skip it rather than give an inaccurate answer. Skipping any question leaves this check incomplete: no overall profile, band or recommendations will be available from it. You can still browse the library for appropriate activities when available, subject to safety and entry requirements. Results are stored on this device without an app lock or encryption; anyone with access may see them. Assessment results are not sent to a partner.",
       "scale": {
         "min": 0,
         "max": 4,
@@ -11532,7 +14393,7 @@
       "intensity": "light",
       "type": "assessment",
       "kind": "safety",
-      "intro": "Answer only when it is safe to use this device. This early version stores its safety setting unencrypted on the device without an app lock or separate partner accounts; someone with access to the device may see it. Your answers are not sent to a partner. Some activities may be unsafe if you fear a partner. This draft check is not a validated assessment and cannot establish safety.",
+      "intro": "Answer only when it is safe to use this device. This early version stores its safety setting unencrypted on the device without an app lock; someone with access to the device may see it. Your answers are not sent to a partner. Some activities may be unsafe if you fear a partner. This draft check is not a validated assessment and cannot establish safety.",
       "scale": {
         "min": 0,
         "max": 3,

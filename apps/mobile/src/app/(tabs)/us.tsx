@@ -25,9 +25,16 @@ export default function UsScreen() {
         <ThemedText type="smallBold">Your activity on this device</ThemedText>
         <ThemedText type="small" themeColor="textSecondary">
           This prototype saves check-ins and notes unencrypted on this device without an app lock.
-          Someone with access to the device may see them. Accounts, partner syncing, and sharing are not implemented.
+          Someone with access to the device may see them. Your notes and answers are not automatically shared with a partner.
         </ThemedText>
       </Card>
+
+      <Section title="Partner connection">
+        <Card onPress={() => router.push('/couple')}>
+          <ThemedText type="smallBold">Connect or manage a partner</ThemedText>
+          <ThemedText type="small" themeColor="textSecondary">Linking is voluntary. Choose separately whether to share an activity count.</ThemedText>
+        </Card>
+      </Section>
 
       <Section title="Last 7 daily check-ins">
         <Card>

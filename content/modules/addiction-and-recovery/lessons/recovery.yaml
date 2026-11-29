@@ -1,0 +1,41 @@
+id: arrel-lesson-recovery
+module: addiction-and-recovery
+type: lesson
+title: Recovery belongs to the person
+summary: Separate support for a person's choices from trying to manage their substance use.
+minutes: 6
+mode: solo
+intensity: deep
+cards:
+  - heading: People are more than a label
+    body: >-
+      Substance use can affect health, relationships, money and daily responsibilities in different
+      ways. Use the words a person chooses for themself; do not infer a diagnosis from a single
+      incident, a score or a relationship conflict. You can name a concrete impact on you without
+      deciding what label fits someone else.
+  - heading: More than one path
+    body: >-
+      Recovery means different things to different people. Some pursue abstinence; others pursue
+      different changes or support. A person may want professional care, peer support, community or
+      spiritual connection, or a combination. Culture, disability, money, language and stigma can
+      affect what is accessible. No single path or timeline fits everyone.
+  - heading: Offer, then respect the answer
+    body: >-
+      If conversation is freely chosen and appropriate, ask, “Would help finding options be welcome,
+      or would you prefer I listen?” Accept no, and do not demand proof of appointments, a treatment
+      history or a disclosure. Support can also mean letting someone seek help without involving you.
+  - heading: Your needs also matter
+    body: >-
+      Respecting another person's autonomy does not require accepting harm or taking on every task.
+      You may set limits, seek your own support, live separately, or reconsider the relationship.
+      Severe withdrawal or overdose can be a medical emergency; seek urgent local medical care
+      rather than using this lesson to assess the situation.
+takeaway:
+  question: Which offer best respects someone's autonomy?
+  options:
+    - Demand a detailed treatment history before offering care.
+    - Ask whether a specific kind of help is wanted and accept the answer.
+    - Decide which recovery path everyone must follow.
+  answer: 1
+  explanation: An offer can be declined; the person offering it may still make choices about their own limits.
+sources: []

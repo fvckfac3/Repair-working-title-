@@ -45,6 +45,9 @@ psql -Xq -v ON_ERROR_STOP=1 -f tests/legacy_fixture.sql
 for f in migrations/*.sql; do
   [[ "$f" == migrations/20261109000000_init.sql ]] && continue
   psql -Xq -v ON_ERROR_STOP=1 -f "$f"
+  if [[ "$f" == migrations/20261123000000_privacy_pairing_hardening.sql ]]; then
+    psql -Xq -v ON_ERROR_STOP=1 -f tests/full_share_upgrade_fixture.sql
+  fi
 done
 psql -Xq -v ON_ERROR_STOP=1 -f tests/rls_test.sql
 bash tests/concurrency.sh

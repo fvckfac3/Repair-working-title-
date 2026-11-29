@@ -1,0 +1,49 @@
+id: nlt-ex-support-request
+module: navigating-life-transitions
+type: exercise
+title: Make a support request, your way
+summary: Identify a need, possible support, access barriers, and an optional request or alternative.
+minutes: 10
+mode: solo
+intensity: deep
+intro: >-
+  Do this alone whether or not you have a partner. You are not required to contact anyone, disclose
+  a diagnosis, or justify your needs. Skip any step or stop. Responses and drafts are stored on
+  this device as you work and may be visible to someone with access; think through the steps without
+  typing or use a safer method if recording is a concern. Services and eligibility vary locally.
+steps:
+  - id: need
+    kind: text
+    prompt: What is one need you want to address, such as a meal, time to rest, a listening ear, care information, or employment advice?
+    help: Choose something specific enough to act on; it does not need to be the biggest problem.
+    alwaysPrivate: true
+  - id: options
+    kind: list
+    prompt: List possible sources, if any, such as a trusted person, community group, professional, local service, or mutual aid group.
+    help: Include chosen family if relevant. You can write types of support rather than names; it is also okay not to know anyone yet.
+    alwaysPrivate: true
+  - id: fit
+    kind: text
+    prompt: For one option, what might make it usable or hard to use, including cost, language, accessibility, transport, hours, or unwanted disclosure?
+    help: A local information service, librarian, or relevant organization may know other options, but availability varies.
+    alwaysPrivate: true
+  - id: request
+    kind: text
+    prompt: If you want to ask, draft a short request that lets the other person freely decline. What details would you choose not to share?
+    help: >-
+      Example: “Would you be available to bring groceries on Thursday? It is okay if not.” Ask
+      permission before sharing another person's personal or health information.
+    alwaysPrivate: true
+  - id: alternative
+    kind: text
+    prompt: If the answer is no, the service is inaccessible, or you prefer not to ask, what other option or pause could you choose?
+    help: You might try a different source, ask for a smaller task, seek individual professional information, or take no action for now.
+    alwaysPrivate: true
+  - id: follow-up
+    kind: text
+    prompt: What, if anything, will you do next, and when might you revisit the need?
+    help: A support request is not a test of your worth, and someone else's refusal need not be interpreted as a judgment of you.
+    alwaysPrivate: true
+outro: >-
+  Support can be practical, emotional, professional, spiritual, or none of these. Choose what fits
+  your circumstances, and remember that choosing not to ask is also an option.

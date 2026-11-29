@@ -1,0 +1,44 @@
+id: arrel-ex-support-map
+module: addiction-and-recovery
+type: exercise
+title: Map support that fits my life
+summary: Identify a need, possible support, access questions, and a self-chosen first step.
+minutes: 10
+mode: solo
+intensity: deep
+intro: >-
+  Work on your own behalf; you do not need a diagnosis or anyone else's consent to seek information.
+  Skip or stop at any time. Responses and drafts are stored unencrypted on this device without an
+  app lock and may be seen by anyone with access. If it may be monitored, consider thinking through
+  the steps without recording details and using a safer device to seek support. If fear, abuse,
+  coercion, violence or monitoring is present, an individual domestic abuse specialist may help.
+steps:
+  - id: need
+    kind: choice
+    prompt: What kind of support would be most useful today, if any?
+    options:
+      - Help with my own health or substance use
+      - Someone to listen without taking over
+      - Practical help with a task or resource
+      - Individual support around fear, control, or abuse
+      - I am unsure or do not want support now
+    alwaysPrivate: true
+  - id: possibilities
+    kind: list
+    prompt: List one or two possible sources, such as a qualified health professional, peer group, trusted person, or local service.
+    help: Use a general label rather than a name if identifying details would be sensitive. No particular type is required.
+    alwaysPrivate: true
+  - id: fit
+    kind: text
+    prompt: What would help a source fit you—language, cost, accessibility, cultural understanding, confidentiality limits, or another condition?
+    alwaysPrivate: true
+  - id: questions
+    kind: text
+    prompt: What could you ask before sharing personal details, and how could you contact them using a device or method you consider safer?
+    help: For example, ask about fees, interpretation, wait times, and what information they must disclose under local rules.
+    alwaysPrivate: true
+  - id: step
+    kind: text
+    prompt: Choose one optional next step, such as asking a general question, seeking another option, or waiting. What could you do if your first option is unavailable?
+    alwaysPrivate: true
+outro: You may change providers or decide not to proceed. A support source should respect your choices; availability and confidentiality limits vary.

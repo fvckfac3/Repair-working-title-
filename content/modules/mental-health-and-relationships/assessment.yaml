@@ -1,0 +1,126 @@
+id: mhr-assessment
+module: mental-health-and-relationships
+type: assessment
+title: My support and capacity reflection
+summary: Notice possible obstacles to caring for yourself and navigating daily life, without labeling a condition.
+minutes: 6
+mode: solo
+intensity: deep
+kind: standard
+intro: >-
+  Think about the last two weeks, or a recent relevant period. These original educational questions
+  are not a validated measure, diagnosis, safety screen, or test of your relationship. Scores and
+  cutoffs are only rough prompts for reflection; a low score does not rule out a need for help.
+  You may skip any item or stop; skipping an item means no overall band or recommendations. Results
+  are stored on this device when you select Done or a suggestion; anyone with access may see them.
+  Do not answer if that creates concern about monitoring. Nothing here requires telling a partner
+  your answers. If you fear abuse, coercion, violence, or monitoring, skip joint work and consider
+  individual support from a local abuse specialist using a safer device if possible. If you may
+  immediately harm yourself or are in immediate danger, contact local emergency services or go to
+  an emergency department if you can; a local crisis service can also help in urgent distress.
+scale:
+  min: 0
+  max: 4
+  labels:
+    - Never
+    - Rarely
+    - Sometimes
+    - Often
+    - Almost always
+subscales:
+  - id: capacity
+    label: Everyday capacity
+    description: How hard it has been to make room for basic needs and ordinary tasks.
+    threshold: 50
+    sensitive: true
+    recommend:
+      - mhr-lesson-notice
+      - mhr-ex-capacity
+  - id: requests
+    label: Making room for a request
+    description: How difficult it feels to identify or express a voluntary practical request.
+    threshold: 50
+    sensitive: true
+    recommend:
+      - mhr-lesson-privacy
+      - mhr-ex-request
+  - id: support-access
+    label: Access to individual support
+    description: Obstacles to identifying or reaching support beyond a partner.
+    threshold: 50
+    sensitive: true
+    recommend:
+      - mhr-lesson-care
+      - mhr-ex-support
+  - id: boundaries
+    label: Boundaries around support
+    description: How hard it feels to distinguish support from responsibilities you do not wish to take on.
+    threshold: 50
+    sensitive: true
+    recommend:
+      - mhr-lesson-roles
+      - mhr-ex-request
+items:
+  - id: capacity-1
+    subscale: capacity
+    text: Ordinary tasks have felt harder to start or finish than I would like.
+  - id: capacity-2
+    subscale: capacity
+    text: I have been able to notice a basic need, such as rest, food, connection, or quiet, and respond in some way.
+    reverse: true
+  - id: capacity-3
+    subscale: capacity
+    text: I have had trouble finding a manageable next step when my energy or attention is limited.
+  - id: requests-1
+    subscale: requests
+    text: I have found it difficult to identify a specific kind of practical help that would be useful.
+  - id: requests-2
+    subscale: requests
+    text: I can imagine asking for help while allowing the other person to say no.
+    reverse: true
+  - id: requests-3
+    subscale: requests
+    text: Worry about how a request might be received has kept me from considering my options.
+  - id: support-1
+    subscale: support-access
+    text: Cost, time, accessibility, language, or another obstacle has made finding individual support difficult.
+  - id: support-2
+    subscale: support-access
+    text: I know at least one individual support option I could explore if I chose to.
+    reverse: true
+  - id: support-3
+    subscale: support-access
+    text: I have wanted more support than I currently have outside a partner relationship.
+  - id: boundaries-1
+    subscale: boundaries
+    text: I have felt uncertain about what support I can offer without taking on more than I can sustain.
+  - id: boundaries-2
+    subscale: boundaries
+    text: I can name something I want to keep private or a limit I want respected.
+    reverse: true
+  - id: boundaries-3
+    subscale: boundaries
+    text: I have found it difficult to separate my own choices from another person's choices.
+bands:
+  - id: fewer-obstacles
+    label: Fewer obstacles reported here
+    min: 0
+    narrative: >-
+      On these questions you reported fewer obstacles overall. This is not evidence that you are
+      well, that the relationship is safe, or that support is unnecessary. Choose any activity or
+      seek individual help whenever it would be useful.
+  - id: some-obstacles
+    label: Some obstacles worth exploring
+    min: 35
+    narrative: >-
+      Some daily needs or support options may be hard to navigate. You can choose a solo activity,
+      seek qualified individual support, or stop; the score does not tell you what to disclose.
+  - id: more-obstacles
+    label: More obstacles reported here
+    min: 65
+    narrative: >-
+      Your answers suggest several areas feel difficult right now, not a diagnosis or a judgment.
+      Consider a qualified individual clinician or other appropriate support that fits your needs;
+      you do not need a partner's participation. For immediate danger, use local emergency services
+      or an emergency department if possible; for urgent distress consider a local crisis service.
+gapThreshold: 25

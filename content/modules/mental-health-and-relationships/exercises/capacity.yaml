@@ -1,0 +1,50 @@
+id: mhr-ex-capacity
+module: mental-health-and-relationships
+type: exercise
+title: A capacity map for one ordinary day
+summary: Compare essential tasks with available energy and choose one manageable adjustment.
+minutes: 10
+mode: solo
+intensity: deep
+intro: >-
+  Work alone with a recent or upcoming ordinary day; no diagnosis or partner participation is
+  needed. This is educational, not a care plan. Skip any step, stop, or think through the prompts
+  without typing. Responses and progress are stored on this device as you work and may be seen by
+  anyone with access. If the device may be monitored, consider whether to use it at all.
+steps:
+  - id: choose-day
+    kind: text
+    prompt: Pick one day and name two or three things it asks of you, such as paid work, meals, transport, or care.
+    help: Use broad labels rather than identifying details if you prefer.
+    alwaysPrivate: true
+  - id: notice-pattern
+    kind: text
+    prompt: When did energy or attention feel more available, and when did an ordinary task feel harder? What else was happening around that time?
+    help: Notice a pattern without deciding that it proves a diagnosis or cause.
+    alwaysPrivate: true
+  - id: essentials
+    kind: list
+    prompt: List one or two essential needs or obligations for that day, including any care that dependents cannot safely miss.
+    help: Include your own basic needs as well as responsibilities; avoid treating everything as equally urgent.
+    alwaysPrivate: true
+  - id: adjust
+    kind: text
+    prompt: Choose one task to simplify, reschedule, get optional help with, or leave as it is. What would a smaller version look like?
+    help: For example, a simple meal instead of a complicated one, or one message instead of completing every call.
+    alwaysPrivate: true
+  - id: alternative
+    kind: text
+    prompt: If the adjustment depends on someone else's help and they decline, what feasible alternative could you consider? If none is available, what support or information might you seek?
+    help: Do not assume an essential care responsibility can be left unmet. It is okay not to have an answer yet.
+    alwaysPrivate: true
+  - id: review
+    kind: choice
+    prompt: What feels most useful after this reflection?
+    options:
+      - Try one small adjustment when I choose.
+      - Explore individual support for ongoing difficulty.
+      - Pause and revisit later, or do nothing now.
+    alwaysPrivate: true
+outro: >-
+  A day map is a snapshot, not a measure of worth or a diagnosis. If difficulties persist or concern
+  you, a qualified individual professional can help you explore them without requiring partner disclosure.

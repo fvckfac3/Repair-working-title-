@@ -1,0 +1,41 @@
+id: arrel-lesson-boundaries
+module: addiction-and-recovery
+type: lesson
+title: Boundaries are actions I can choose
+summary: Make a specific, feasible limit without policing another person or treating it as a cure.
+minutes: 6
+mode: solo
+intensity: deep
+cards:
+  - heading: Start with an impact, not a verdict
+    body: >-
+      Identify what affects you in observable terms: “When plans for a ride change at the last
+      minute, I miss work.” You need not prove what caused the change. If discussing it risks
+      retaliation, you do not have to explain a boundary to the other person.
+  - heading: Name an action that is yours
+    body: >-
+      Try “I will arrange another ride when our plan is no longer available” rather than “You must
+      show me your phone so I can check on you.” Boundaries concern what you will do, not forced
+      treatment, threats, searches, tracking or testing. You do not need to announce a limit that
+      would expose you to danger.
+  - heading: Check the practical constraints
+    body: >-
+      A boundary must fit your resources and obligations. Consider cost, transport, disability,
+      children or other dependents, housing and cultural or family ties. A trusted individual
+      advocate or qualified professional can help explore options; if the first idea is not
+      feasible, choose a smaller action or seek assistance rather than blame yourself.
+  - heading: Plan for immediate needs without confrontation
+    body: >-
+      If an essential task cannot be done safely, consider an appropriate backup or local urgent
+      support. If fear, abuse, coercion, violence or monitoring is present, do not negotiate
+      boundaries together; an individual domestic abuse specialist can help you consider options
+      using a safer device. A boundary is not a guarantee of another person's behavior or safety.
+takeaway:
+  question: Which is a self-directed boundary rather than surveillance?
+  options:
+    - Require access to another person's messages.
+    - Arrange my own backup transport when a shared ride is unavailable, if feasible.
+    - Promise I can make someone stop using substances.
+  answer: 1
+  explanation: The action addresses a practical need without controlling another person's decisions.
+sources: []

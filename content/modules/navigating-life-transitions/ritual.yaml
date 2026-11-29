@@ -1,0 +1,20 @@
+id: nlt-ritual-three-pauses
+module: navigating-life-transitions
+type: ritual
+title: A three-pause transition check
+summary: Three optional moments over a week to notice needs and adjust one small demand.
+minutes: 3
+mode: solo
+intensity: light
+intro: >-
+  These are three optional pauses on days 1, 4, and 7, not a daily obligation. Choose another pace,
+  skip any pause, stop, or simply think without recording. Activity progress may be visible to
+  someone with access to this device; avoid using it if monitoring is a concern. This practice is
+  not treatment or a substitute for individual support, and it need not involve a partner.
+days:
+  - day: 1
+    task: Notice one thing that changed and one need you have today. You need not name a feeling or solve anything.
+  - day: 4
+    task: Notice one demand you could simplify, leave for later, or ask a willing person or service about. Choose none if that fits better.
+  - day: 7
+    task: Ask whether your needs or capacity have changed and whether you want to keep, change, or end any plan. Individual support or rest may also be an option.

@@ -1,0 +1,21 @@
+id: arrel-ritual
+module: addiction-and-recovery
+type: ritual
+title: A three-day personal pause
+summary: Take a brief optional moment to notice a need, a resource, and a choice.
+minutes: 2
+mode: solo
+intensity: light
+intro: >-
+  If you wish, try one brief pause on each of three days, or adapt the timing. You can think rather
+  than write, skip a day, or stop entirely. Progress may be stored on this device and visible to
+  someone with access; if it may be monitored, consider not using the ritual here. No disclosure,
+  partner participation, or outcome is required. This is not medical care; individualized support
+  may be useful.
+days:
+  - day: 1
+    task: Notice one need you have today, such as rest, food, space, or practical help; no action is required.
+  - day: 2
+    task: Consider one person, service, or ordinary resource that could support you, if accessible. You do not have to contact them.
+  - day: 3
+    task: Ask whether one small action, another pause, or a change of plan fits today. You may choose none and revisit whenever you wish.

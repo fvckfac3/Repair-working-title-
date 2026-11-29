@@ -1,0 +1,55 @@
+id: mhr-conv-sharing-need
+module: mental-health-and-relationships
+type: conversation
+title: Sharing a need without sharing a diagnosis
+summary: If both freely choose, discuss a practical preference without seeking personal health details.
+minutes: 15
+mode: together
+intensity: deep
+intro: >-
+  This conversation is optional and requires each person's freely given, revocable consent: either
+  may decline, pass, pause, or end at any point without explaining. Do not use this guide where fear,
+  abuse, coercion, violence, or monitoring exists. Consider individual support from a local abuse
+  specialist using a safer device if possible. You need not disclose a diagnosis, treatment, notes,
+  or assessment results. The guide saves its place on this device; someone with access may see that
+  it was used. Educational guidance cannot guarantee confidentiality or how someone will respond.
+groundRules:
+  - Ask permission before beginning; a yes can be withdrawn at any time. Do not proceed if either person cannot freely decline or stop.
+  - No interrogation, pressure to disclose, recording, threats, or use of someone's words as leverage.
+  - A request may be declined; neither person is responsible for treating or monitoring the other.
+phases:
+  - id: prep
+    title: Agree on a narrow topic
+    kind: prep
+    prompts:
+      - Ask separately, “Would you freely like to discuss one everyday need now?” If either says no, is unsure, or cannot freely choose, stop. Either may change their mind later.
+      - If both want to continue, agree on a topic such as quiet time or an errand. Decide who will speak first; no one needs to explain why they chose the topic.
+  - id: a
+    title: Partner A offers only what they choose
+    kind: turn
+    speaker: A
+    prompts:
+      - If you wish, name a practical preference and one specific request, such as a quiet evening. You may pass or keep the reason private.
+    listenerPrompts:
+      - Reflect the request in your own words and ask if you understood. Do not ask for diagnosis, treatment, or private notes.
+    seconds: 180
+  - id: b
+    title: Partner B names their own capacity
+    kind: turn
+    speaker: B
+    prompts:
+      - If you wish, say whether the request fits your capacity, suggest a different version, or decline. You may also name a practical need of your own or pass.
+    listenerPrompts:
+      - Listen without treating a no as proof of lack of care. Ask before offering a new idea.
+    seconds: 180
+  - id: together
+    title: Make an optional next step specific
+    kind: together
+    prompts:
+      - If both want a change, name the action and its time frame. If not, leave it undecided or consider a separate alternative; neither owes an agreement.
+      - Ask what, if anything, each is comfortable having repeated to anyone else. Do not assume agreement to share.
+  - id: close
+    title: Close or stop
+    kind: close
+    prompts:
+      - Each person may stop here. If both want another discussion later, decide when; either can change their mind and no explanation is required.

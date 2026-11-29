@@ -1,0 +1,31 @@
+slug: addiction-and-recovery
+title: Addiction & Recovery in Relationships
+tier: D
+order: 16
+tagline: Care for yourself while respecting each person's choices.
+description: Explore the effects of substance use and recovery on daily life, support and boundaries
+  without diagnosing anyone or making sobriety a condition of worth. Use solo or, where appropriate,
+  choose a conversation together. This educational material is not medical or mental health advice;
+  individualized support from qualified professionals can help. Severe withdrawal or overdose can be
+  a medical emergency. If fear, abuse, coercion, violence or monitoring is present, avoid joint work
+  and consider individual specialist support using a safer device.
+status: in_review
+intensity: deep
+gating:
+  therapistRecommended: false
+outline:
+  assessment: My support and boundaries check-in
+  lessons:
+    - Recovery belongs to the person
+    - Boundaries are actions I can choose
+    - Repairing trust without surveillance
+    - Support beyond the relationship
+  exercises:
+    - A boundary with a workable next step
+    - Map support that fits my life
+    - Plan for a disrupted day
+  conversations:
+    - Asking what support is wanted
+    - Negotiating one practical responsibility
+  journal: What care and limits mean to me
+  ritual: A three-day personal pause

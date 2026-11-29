@@ -1,0 +1,47 @@
+id: ras-lesson-boundaries
+module: rebuilding-after-separation
+type: lesson
+title: Boundaries that belong to you
+summary: Identify limits and responses you control without using boundaries to control someone else.
+minutes: 6
+mode: solo
+intensity: deep
+cards:
+  - heading: A limit is information about your participation
+    body: >-
+      A boundary describes what you are willing to do and, where possible, what you will do if a
+      limit is crossed. “I will end a non-urgent call if we start debating the relationship”
+      describes your action. “You must never feel upset” tries to control someone else. You do not
+      have to announce every boundary or give a reason.
+  - heading: Choose a narrow setting
+    body: >-
+      Consider topic, channel, time, and level of detail separately. For example, you might choose
+      one channel for essential household logistics and decline relationship discussion. Your
+      preference is not an agreement until the other person freely agrees; existing obligations
+      may complicate choices, so seek appropriate independent information where relevant.
+  - heading: Plan a response, not a punishment
+    body: >-
+      If a conversation is voluntary and safe, a response might be “I am stopping for today,”
+      followed by ending the call. It is not a threat to withhold necessities or use children,
+      money, or access to punish. You can adjust a boundary as circumstances change; someone else's
+      disappointment does not automatically make your limit wrong.
+  - heading: Boundaries cannot make abuse safe
+    body: >-
+      A boundary statement can increase risk when someone is controlling or threatening. If there
+      is fear, abuse, coercion, violence, or monitoring, do not use joint conversation guides or
+      test a boundary with the other person. Consider an individual local domestic abuse specialist
+      via a safer device; immediate danger may call for emergency services if safe to contact them.
+  - heading: Privacy is a practical question
+    body: >-
+      Consider who can access your device or account before recording contact preferences or
+      plans. You may reflect without typing, use only general words, or skip this activity. There
+      is no obligation to show a list, justify a choice, or make a plan in the app.
+takeaway:
+  question: Which statement is a boundary rather than an attempt to control another person's feelings?
+  options:
+    - You are not allowed to be sad about this.
+    - If our voluntary call turns to relationship debate, I will stop the call for now.
+    - You must answer immediately whenever I want reassurance.
+  answer: 1
+  explanation: It names your own action. It is not a safety plan, and even stating it may be risky in a controlling situation.
+sources: []

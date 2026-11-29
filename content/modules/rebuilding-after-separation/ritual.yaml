@@ -1,0 +1,21 @@
+id: ras-ritual-footing
+module: rebuilding-after-separation
+type: ritual
+title: A three-week footing check
+summary: Three brief solo check-ins, one week apart, with no required decision or record.
+minutes: 3
+mode: solo
+intensity: light
+intro: >-
+  If useful, take a few minutes on days 1, 8, and 15, or choose a different pace. This is optional;
+  skip, stop, or repeat any check-in. Nothing needs to be written. Activity details or responses
+  may be visible to someone with access to this device, so use discretion. If fear, abuse, coercion,
+  violence, or monitoring is present, avoid joint guides and consider individual local domestic
+  abuse support using a safer device. This ritual does not assess or guarantee safety.
+days:
+  - day: 1
+    task: Pause in a way that suits you. Notice one feeling and one immediate need without making a decision or contacting anyone.
+  - day: 8
+    task: Ask whether one boundary, support, or practical question needs attention. It is fine if the answer is no or you do not know.
+  - day: 15
+    task: Notice what has changed, if anything. Choose rest, independent information, continued separation, private consideration of reconnection, or another self-chosen next step; none is required.

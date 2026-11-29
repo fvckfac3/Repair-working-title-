@@ -1,0 +1,20 @@
+id: mhr-ritual
+module: mental-health-and-relationships
+type: ritual
+title: A three-day capacity pause
+summary: Spend a minute or two noticing one need over three days, without sharing or making a commitment.
+minutes: 2
+mode: solo
+intensity: light
+intro: >-
+  This is an optional solo pause, not a treatment or a promise of improvement. Try the prompts on
+  three days at your own pace, skip any, or stop; nothing needs to be written or reported. If you mark
+  a day, progress is stored on this device and may be seen by someone with access. If the device may
+  be monitored, consider leaving it unmarked or not using the activity.
+days:
+  - day: 1
+    task: Notice one basic need, such as food, rest, quiet, or connection. You do not need to explain why it matters.
+  - day: 2
+    task: Consider one manageable adjustment to your day, or decide that pausing is enough for now.
+  - day: 3
+    task: Think of one possible source of individual support or one access question; reaching out is optional. Notice whether you want to continue, change, or stop this practice.

@@ -1,0 +1,51 @@
+id: mhr-lesson-care
+module: mental-health-and-relationships
+type: lesson
+title: Finding individual care that fits your life
+summary: Explore qualified care, practical access barriers, and what to ask before you begin.
+minutes: 7
+mode: solo
+intensity: deep
+cards:
+  - heading: Start with your own purpose
+    body: >-
+      You do not need to know a diagnosis before seeking help. You might want support with sleep,
+      persistent distress, daily functioning, grief, or questions about care. A primary care
+      clinician, licensed mental health professional, or local community health service can help
+      you explore appropriate options individually. This module is education, not treatment or a
+      substitute for a qualified professional's assessment.
+  - heading: Ask about fit and access
+    body: >-
+      Before booking, you can ask about fees or sliding-scale options, insurance, wait times,
+      location or remote access, language or interpretation, disability accommodations, and
+      experience relevant to your background. Ask how records and confidentiality work and what
+      their legal limits are; rules differ by place and service. You may ask these questions
+      without describing your whole history.
+  - heading: Make one barrier smaller
+    body: >-
+      If calling is hard, you might use a written inquiry or ask a trusted person to sit nearby
+      while you contact a service, only if you want that support. If the first provider is not
+      affordable or available, ask a community clinic about alternatives or a waitlist. Lack of
+      access is a real barrier, not a failure of motivation.
+  - heading: Different supports have different roles
+    body: >-
+      A trusted elder, peer, spiritual community, or friend may be meaningful, but may not offer
+      clinical care or confidentiality. Some people combine community practices and professional
+      support; others choose differently. You can ask about a provider's respect for your language,
+      culture, identity, beliefs, or family context, and look elsewhere if the fit is not right.
+  - heading: Plan for the level of urgency
+    body: >-
+      You need not wait for a relationship activity or a score to seek help. If you may immediately
+      harm yourself or are in immediate danger, contact local emergency services or go to an
+      emergency department if possible. If distress is urgent but not an immediate emergency,
+      consider a local crisis service or urgent health service. Availability and confidentiality
+      vary by location. For other concerns, arrange individual care at a pace that fits you.
+takeaway:
+  question: What is a reasonable first question when exploring individual care?
+  options:
+    - What are your fees, language options, and limits of confidentiality?
+    - Will you guarantee that I will improve by a specific date?
+    - Can my partner decide what I disclose to you?
+  answer: 0
+  explanation: Access, fit, and confidentiality questions help you make an informed choice without promising a result.
+sources: []

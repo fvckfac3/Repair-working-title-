@@ -1,35 +1,72 @@
-# Repair (working title)
+<p align="center">
+  <img src="docs/assets/repair-readme-banner.jpg" alt="Repair: two paths moving alongside each other" width="100%" />
+</p>
 
-Repair is an early, local-first Expo prototype for people navigating relationship difficulties. Its content library is organized into problem-focused modules with assessments, short lessons, exercises, conversation guides, journals and rituals. The app is an educational tool, not therapy, a crisis service, or a validated diagnostic instrument.
+<h1 align="center">Repair <sub>working title</sub></h1>
 
-> **Internal development only.** The content and safety screen require independent clinical and domestic-violence-specialist review. This prototype must not be publicly released or used to collect real sensitive information in its present form. See [release readiness](docs/release-readiness.md).
+<p align="center"><strong>A little more room to listen, reflect, and choose what comes next.</strong></p>
 
-## Current capabilities and limitations
+<p align="center">
+  <img alt="Project status: internal prototype" src="https://img.shields.io/badge/status-internal%20prototype-D97869?style=flat-square" />
+  <img alt="Content status: in review" src="https://img.shields.io/badge/content-in%20review-5D8F8B?style=flat-square" />
+  <img alt="Expo SDK 58" src="https://img.shields.io/badge/Expo-SDK%2058-182335?style=flat-square&logo=expo" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/built%20with-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+</p>
 
-The development build includes a local safety check, a relationship check-in, a browsable content library, activity players, a journal and safety resources. Activities and assessments are drafts for review, not approved care. Safety mode takes a conservative approach to restricting relationship activities. The app cannot establish that someone is safe; someone may seek support whether or not a screen is completed.
+<p align="center">
+  <a href="#what-is-repair">The idea</a> &nbsp;·&nbsp;
+  <a href="#explore-the-content">Explore the content</a> &nbsp;·&nbsp;
+  <a href="#run-it-locally">Run locally</a> &nbsp;·&nbsp;
+  <a href="#privacy--safety">Privacy &amp; safety</a> &nbsp;·&nbsp;
+  <a href="docs/content-review.md">Review guide</a>
+</p>
 
-Release builds currently provide the support screen only: draft activities and the safety check are disabled. Existing device data is not automatically deleted, but it cannot be viewed in the release-build UI. You can request deletion of the local snapshot from Safety & Support; backups and other copies may remain.
+> [!CAUTION]
+> **Internal development only.** Repair is not therapy, an emergency service, a validated assessment, or a way to determine whether a relationship is safe. All authored content and the safety screen need independent clinical and domestic-violence-specialist review. Do not use real sensitive information or publicly release this prototype. See [release readiness](docs/release-readiness.md).
 
-The app currently keeps data on the device using AsyncStorage. It has **no application lock or application-level encryption**, and anyone with device access may be able to see stored information or settings. It does not implement accounts, partner pairing, private partner verification, in-app sharing, server sync, or notifications. Opening another app or website does not erase traces or prevent device monitoring. Use only test information while developing.
+## What is Repair?
 
-The Supabase schema is a proposed backend and is not connected to the mobile app. Database policies and tests are development safeguards, not proof that a deployed service or pairing system is ready for use. Do not enable sync without the security, consent, clinical and operational work in the release-readiness checklist.
+Relationships are rarely one problem with one answer. Repair is an early educational app for people who want a little structure around difficult conversations, individual reflection, and practical next steps—without assuming that staying together is always the right outcome.
 
-## Repository layout
+The experience is organized around a simple arc: **notice → understand → practice → reflect**. Someone can explore on their own. A partner connection is optional, and participation can be declined or stopped. If fear, coercion, abuse, or violence is present, joint exercises should not be assumed safe; individual specialist support may be more appropriate.
 
-```text
-apps/mobile/               Expo SDK 58, React Native and Expo Router
-packages/content-schema/   Zod schemas and content types
-packages/scoring/          Pure assessment scoring and module ranking
-content/                   Module activities and global resources in YAML
-scripts/build-content.ts   Validates and compiles content for the app
-supabase/                  Proposed Postgres schema, migrations and RLS tests
-docs/                      Product map, architecture and release checklist
-```
+## Explore the content
 
-## Getting started
+The library contains **18 draft modules and 244 authored activities**, including original assessments, bite-size lessons, guided exercises, conversation prompts, journals, and optional rituals. The material is authored and structurally validated, but every module is marked `in_review`—not clinically approved.
 
-Use Node.js **22.13 or newer** and pnpm 10.28.0 (specified in `package.json`).
-See the [Expo SDK 58 reference](https://docs.expo.dev/versions/v58.0.0/) for supported runtimes and platforms.
+| Find your starting point | Topics |
+| --- | --- |
+| **Stabilize** | Calming conflict · communication · managing disagreements |
+| **Repair** | Trust · infidelity · forgiveness and resentment |
+| **Reconnect** | Emotional connection · physical intimacy · friendship and fun · shared meaning |
+| **Navigate change** | Money · parenting and household load · family boundaries · decisions about the relationship |
+| **Meet life's harder seasons** | Major transitions · addiction and recovery · mental health · rebuilding after separation |
+
+**Want to review the writing?** Start with the [content review guide](docs/content-review.md). It links directly to every module and the global safety, onboarding, check-in, and resource files. The editable source lives in [`content/`](content/); the app's generated bundle is built from that source. The [content map](docs/content-map.md) preserves the original product outline, including ideas that are not necessarily implemented.
+
+## What is here today
+
+| Area | Current prototype |
+| --- | --- |
+| **Guided library** | Text-based activities and local check-ins; relationship content is available only in development builds. |
+| **Personal progress** | A device-local view of activity and reflection counts, with a recent-activity view. Counts are not evidence of improvement, outcomes, or safety. |
+| **Accounts** | Optional Supabase email/password account flows when a project is configured. Auth sessions use secure storage on native devices; activity snapshots do not. |
+| **Partner connection** | Invite-code pairing and unlinking with an explicitly chosen, narrowly scoped completion-count share. No automatic sharing of journal entries, private answers, or safety information. Backend deployment and real-device verification are still required. |
+| **Support** | Safety resources remain available even when saved data cannot be read. The draft screening and safety mode require specialist review. |
+
+This is not a finished or secure two-person service. Account deletion is **disabled by default**, and there is no automatic private-content sync, app lock, encrypted local snapshot, two-device conversation sync, or verified partner comparison. A release build intentionally does not expose the unreviewed relationship library. See [the release checklist](docs/release-readiness.md) and [database notes](supabase/README.md) for the full limitations.
+
+## Privacy & safety
+
+- **Local-first is not the same as encrypted.** Activity data is stored in unencrypted device storage. Someone with access to the device may be able to see it, and the app has no lock. Secure storage of an Auth session does not encrypt your journal or activity snapshot.
+- **Separate snapshots, not automatic migration.** Signed-in accounts use separate local snapshots. Earlier data remains in a shared signed-out guest snapshot; signing in does not import or upload it. Anyone using guest mode on the same device can access that guest data.
+- **Sharing is voluntary and limited.** The prototype sends a completion count only after an explicit sharing action. A missing partner count means it is unavailable or not shared—not that someone has done nothing. Unlinking stops server-side access, but cannot recall copies already downloaded.
+- **Deletion has boundaries.** Safety & Support can delete the current local snapshot after confirmation. When signed out, that means the shared guest snapshot, which may include earlier data; other account snapshots are separate. Device traces, backups, and outside copies may remain. Server account deletion is not enabled or verified.
+- **Safety comes before engagement.** The app cannot verify consent, prevent monitoring, guarantee a discreet exit, or establish that a situation is safe. Support is available without completing a check.
+
+## Run it locally
+
+**Prerequisites:** Node.js 22.13 or newer, pnpm 10.28.0, and a compatible Expo development client or simulator. Use test information only.
 
 ```bash
 corepack enable
@@ -41,22 +78,37 @@ pnpm --filter mobile lint
 pnpm mobile
 ```
 
-Expo starts in development mode. Use a compatible development client or simulator to inspect the app. A production web bundle can be checked with `pnpm --filter mobile exec expo export --platform web`; it is not a substitute for native-device testing or release approval.
+Without a configured Supabase project, the app can run in local guest mode. Account and partner features require a separately configured project with all migrations and a reviewed Auth setup. Use only the project's **public** URL and publishable key in client configuration; never put a service-role or secret key in an Expo bundle or commit. See [Supabase setup and limitations](supabase/README.md).
 
-## Authoring and review
+To configure a development build, copy [`apps/mobile/.env.example`](apps/mobile/.env.example) to `apps/mobile/.env.local` and fill in `EXPO_PUBLIC_SUPABASE_URL` and `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. The local file is ignored by Git. Email confirmation and password-recovery codes require suitable Supabase email templates; this app does not handle email-link callbacks. On the web, Auth sessions are memory-only and end on reload.
 
-Content lives in `content/modules/<slug>/` and `content/global/`. Each activity is an original YAML file validated against `packages/content-schema`. Follow an existing module's structure; keep IDs unique, references accurate, modes honest, and activities consistent with the module outline. Do not describe a feature as present if the app does not implement it.
+A web export can be checked with `pnpm --filter mobile exec expo export --platform web`. It does not replace testing on real iOS and Android devices.
 
-Run `pnpm content:build` after edits and commit both the YAML and `apps/mobile/src/content/content.generated.json`. `pnpm content:check` verifies that the bundle is current. `draft` and `in_review` mean the material is unfinished or awaiting review; **neither means a clinician has approved it**. Only mark content `published` after documented specialist review and completion of the relevant release requirements.
+### Database regression tests
 
-## Database tests
-
-Install the PostgreSQL 16 server binaries (`initdb`, `pg_ctl`, `createdb`, and `psql`) and run the tests as a non-root user:
+With PostgreSQL 16 server binaries installed, run these as a non-root user:
 
 ```bash
 bash supabase/tests/run.sh
+bash supabase/tests/run_account_count.sh
 ```
 
-The runner starts a disposable socket-only PostgreSQL cluster, ignores existing connection settings, and removes it on exit. It does not connect to an existing server. CI also runs content validation, unit tests, typechecking, mobile lint, a web bundle and the SQL/RLS suite.
+Both scripts create isolated temporary PostgreSQL clusters and ignore existing database connection settings. They do not test a live Supabase project. CI also checks content, unit tests, types, mobile lint, the web bundle, and database regressions.
 
-See [the content map](docs/content-map.md), [build plan](docs/build-plan.md), and [release-readiness checklist](docs/release-readiness.md) for more context. The older build plan describes planned features as well as delivered work; the running app and this README are authoritative for current functionality.
+## Under the hood
+
+```text
+apps/mobile/               Expo + React Native app and local state
+content/                   Human-reviewable YAML: modules and global content
+packages/content-schema/   Shared schemas and content types
+packages/scoring/          Assessment logic and regression tests
+scripts/build-content.ts   Validates and compiles the content bundle
+supabase/                  Proposed migrations, RLS tests and server functions
+docs/                      Review guide, product map and release checklist
+```
+
+Content is versioned like code: edit the YAML, run `pnpm content:build`, and include the updated generated bundle. `pnpm content:check` verifies that the committed bundle matches the sources. Structural checks do not substitute for specialist review.
+
+---
+
+<p align="center"><strong>Built for thoughtful choices, not prescribed outcomes.</strong></p>

@@ -1,0 +1,43 @@
+id: arrel-ex-boundary
+module: addiction-and-recovery
+type: exercise
+title: A boundary with a workable next step
+summary: Turn one impact into a self-directed action and a feasible fallback.
+minutes: 10
+mode: solo
+intensity: deep
+intro: >-
+  Use this alone, whether the concern involves your own substance use, someone else's, or uncertainty.
+  Skip steps or stop anytime.
+  Responses and drafts are stored unencrypted on this device without an app lock; someone with
+  access may see them. If the device may be monitored, consider not recording anything and use a
+  safer device for support. If fear, abuse, coercion, violence or monitoring is present, do not
+  negotiate together; consider an individual domestic abuse specialist. You do not need to announce
+  or share a boundary.
+steps:
+  - id: impact
+    kind: text
+    prompt: What one practical impact would you like to address? Describe the event and its effect on you, without guessing its cause.
+    help: For example, a ride is unavailable and I cannot get to work on time. Use broad terms or leave blank.
+    alwaysPrivate: true
+  - id: control
+    kind: text
+    prompt: What could you choose to do in response, without requiring another person to change, report, test, or give access to private information?
+    help: For example, if feasible, arrange another ride or ask a supervisor about an alternative schedule.
+    alwaysPrivate: true
+  - id: feasibility
+    kind: text
+    prompt: What might make that action difficult, such as cost, access, caring responsibilities, housing, or possible retaliation?
+    alwaysPrivate: true
+  - id: backup
+    kind: text
+    prompt: What smaller action or individual support could you consider if your first choice is not possible?
+    help: You may seek options without recording a name, disclosing the plan, or making an immediate decision.
+    alwaysPrivate: true
+  - id: statement
+    kind: text
+    prompt: >-
+      If useful, finish for yourself: “When this impact occurs, I may choose to ___. If that is not
+      possible, I could ___.” Does this avoid threats, surveillance and promises about the other person?
+    alwaysPrivate: true
+outro: This plan is yours to revise, keep unspoken, or set aside. A boundary cannot guarantee another person's behavior or your safety.
