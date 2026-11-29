@@ -1,0 +1,47 @@
+id: mhr-lesson-privacy
+module: mental-health-and-relationships
+type: lesson
+title: Privacy, requests, and everyday boundaries
+summary: Choose what to share and make a request without demanding agreement or personal health details.
+minutes: 6
+mode: solo
+intensity: deep
+cards:
+  - heading: A need is not a medical disclosure
+    body: >-
+      You can ask for a practical change without naming a diagnosis, medication, therapy, or reason:
+      “Could we make tonight quieter?” You can also decide not to ask. A partner may need to know
+      how a shared plan changes, but does not have a claim to private health information.
+  - heading: A request leaves a real choice
+    body: >-
+      Offer one concrete action and a time frame, then leave space for no or a different proposal.
+      For example, “Would you take the school pickup today? If not, I will look for another
+      arrangement.” Do not make refusal proof of indifference. If a task affects children or other
+      dependents, identify a workable alternative rather than assuming it can be dropped.
+  - heading: Share at your chosen level
+    body: >-
+      Consider three possible levels: a practical preference only, a broad description such as
+      “I am having a difficult week,” or more detail you genuinely want to share. None is required.
+      If you do share, you may set a limit: “Please do not ask for the details or repeat this to
+      others.” Another person's response cannot be guaranteed.
+  - heading: Responding to someone else's limit
+    body: >-
+      If someone declines to explain, accept that answer rather than interrogating them. You may
+      still name your own practical needs: “I will arrange my own transport if I don't hear by
+      noon.” Both privacy and the effects of a shared plan can matter; neither requires access to
+      the other person's notes or care information.
+  - heading: A conversation is optional
+    body: >-
+      Only use a joint guide when both people freely consent, can decline or stop at any point,
+      and want to participate. Do not use joint conversations where fear, abuse, coercion, violence,
+      or monitoring exists. Consider individual support from a local abuse specialist instead,
+      using a safer device if possible. You can practice a request alone without sending it.
+takeaway:
+  question: Which request preserves a choice about disclosure?
+  options:
+    - Tell me your diagnosis before I will consider any change.
+    - Could we postpone the errand? I would rather not explain more, and you can say no.
+    - Give me your private journal so I can decide what you need.
+  answer: 1
+  explanation: A practical request can be considered without requiring a personal health explanation.
+sources: []

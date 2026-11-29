@@ -1,0 +1,31 @@
+slug: mental-health-and-relationships
+title: Mental Health in the Relationship
+tier: D
+order: 17
+tagline: Make room for individual wellbeing without making a partner the treatment.
+description: >-
+  Explore how changes in mental health can affect everyday connection, how to seek individual
+  support, and how to make voluntary requests without surrendering privacy or responsibility.
+  This educational content is not diagnosis, treatment, or crisis care. You may work alone,
+  skip anything, and choose what to disclose. If you fear abuse, coercion, violence, or monitoring,
+  do not use the conversation guides; consider individual specialist support using a safer device.
+status: in_review
+intensity: deep
+gating:
+  therapistRecommended: false
+outline:
+  assessment: My support and capacity reflection
+  lessons:
+    - Notice changes without making a diagnosis
+    - Support is not treatment or surveillance
+    - Privacy, requests, and everyday boundaries
+    - Finding individual care that fits your life
+  exercises:
+    - A capacity map for one ordinary day
+    - Build an individual support access plan
+    - Rehearse a request with a real choice
+  conversations:
+    - Sharing a need without sharing a diagnosis
+    - Renegotiating one practical responsibility
+  journal: A note to myself about support
+  ritual: A three-day capacity pause

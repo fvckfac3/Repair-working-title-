@@ -1,0 +1,46 @@
+id: nlt-lesson-capacity
+module: navigating-life-transitions
+type: lesson
+title: Plan for changing capacity
+summary: Use small, adaptable plans when health, energy, time, or resources fluctuate.
+minutes: 6
+mode: solo
+intensity: deep
+cards:
+  - heading: Plan for variation rather than a return date
+    body: >-
+      Fatigue during illness, recovery after birth, a caregiving schedule, or uncertainty after job
+      loss can make a routine unpredictable. Some changes are temporary; others are ongoing. Do
+      not assume a person's capacity, recovery timeline, disability, or employment prospects.
+      Ask what they choose to share, and let them revise a plan.
+  - heading: Sort by consequence, not by guilt
+    body: >-
+      List what truly needs attention in the next few days, what could be simplified, and what
+      can wait. For example, a necessary medication question belongs with a clinician or pharmacist;
+      a nonessential chore may be deferred. This sorting exercise is not a substitute for medical
+      advice or an instruction to stop essential care.
+  - heading: Give a plan a smaller version
+    body: >-
+      Try a version for a more demanding day: “If the appointment runs late, I will order a simple
+      meal if affordable, or use food already available.” Include an alternative that does not
+      depend on money or a helper when possible. A plan involving another person needs their
+      explicit agreement, not an assumption of availability.
+  - heading: Specify the limit and the review
+    body: >-
+      A useful plan says who has agreed to do what, by when, and what happens if they cannot.
+      If help is not available, identify a local service or professional who might know of options.
+      Review after a few days if you wish; adjusting or ending the plan is information, not failure.
+  - heading: Keep autonomy in the plan
+    body: >-
+      Support a person's choices about their body, care, and disclosures; caring for someone does
+      not grant authority over them. People providing care also have limits. For situation-specific
+      health, benefits, workplace, or caregiving questions, consider qualified local advice.
+takeaway:
+  question: What is a realistic way to make a plan more adaptable?
+  options:
+    - Promise a fixed routine will work no matter what changes.
+    - Choose a smaller fallback and a time to reconsider, without assuming someone else has agreed.
+    - Cancel essential care so every task can be completed.
+  answer: 1
+  explanation: A fallback and an optional review allow for changing capacity while preserving consent and essential care.
+sources: []

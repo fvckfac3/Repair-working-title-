@@ -26,9 +26,9 @@ export function rootNavigationAccess(development: boolean, state: AppState, stat
   };
 }
 
-/** Support may render immediately; every other screen must wait for the read. */
+/** Support and account management remain available while activity data is unreadable. */
 export function deferRootScreen(awaitingRead: boolean, routeName: string): boolean {
-  return awaitingRead && routeName !== 'safety';
+  return awaitingRead && routeName !== 'safety' && !routeName.startsWith('auth/');
 }
 
 export function canOpenActivity(

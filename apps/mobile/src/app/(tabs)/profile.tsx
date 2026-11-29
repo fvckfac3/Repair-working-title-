@@ -38,6 +38,17 @@ export default function ProfileScreen() {
         </ThemedText>
       </Card>
 
+      <Section title="My account & progress">
+        <Card onPress={() => router.push('/auth')}>
+          <ThemedText type="smallBold">Account</ThemedText>
+          <ThemedText type="small" themeColor="textSecondary">Sign in, manage your session, or review account options.</ThemedText>
+        </Card>
+        <Card onPress={() => router.push('/insights')}>
+          <ThemedText type="smallBold">My progress</ThemedText>
+          <ThemedText type="small" themeColor="textSecondary">See a personal summary of activity on this device.</ThemedText>
+        </Card>
+      </Section>
+
       <Section title="My journal">
         {state.journal.length === 0 ? (
           <Card>
@@ -78,8 +89,8 @@ export default function ProfileScreen() {
       <Section title="Privacy">
         <ThemedText type="small" themeColor="textSecondary">
           This prototype stores what you enter unencrypted on this device, without an app lock.
-          Someone with device access may be able to see it. Accounts, partner syncing, and sharing
-          are not implemented. Repair is an educational tool, not therapy or a crisis service.
+          Someone with device access may be able to see it. Journal entries and answers are not
+          automatically sent to a partner. Repair is an educational tool, not therapy or a crisis service.
         </ThemedText>
         <Button label="Review deletion in Safety & Support" variant="secondary" onPress={() => router.push('/safety')} />
       </Section>

@@ -5,11 +5,11 @@ Each module's authored content lives in `content/modules/<slug>/` and is validat
 the topic descriptions below are an original product outline and may include ideas
 or functionality that is not implemented.
 
-**Status:** All 14 modules contain draft assessments, lessons, exercises, conversations,
-journals and rituals and are marked `in_review`. No module has clinical approval.
+**Status:** All 18 modules contain draft assessments, lessons, exercises,
+conversations, journals and rituals, all marked `in_review`. No module has clinical approval.
 The global onboarding check and safety questions are original, unvalidated drafts.
-See [release readiness](release-readiness.md) before any public use. Partner accounts,
-sharing, mutual matching, encryption, app lock, reminders and sync are not implemented.
+See the [review guide](content-review.md) for the current source files, including the
+additional roadmap modules, and [release readiness](release-readiness.md) before any public use.
 
 ### Rationale for module selection
 
@@ -22,19 +22,23 @@ Every module is assembled from the same building blocks:
 
 | Type | Description | Solo / Together |
 |---|---|---|
-| **Assessment** | 8–15 Likert or multiple-choice items with a scored profile, a result narrative and recommended activities. Can be retaken to show change over time. | Each partner takes it alone; results are compared side by side only if both opt in |
-| **Lesson** | 3–6 swipeable cards (text, illustration, optional audio), about 3–5 min, ending in a one-question "takeaway" check | Solo |
-| **Exercise** | A guided step-by-step task: worksheets, lists, rankings, timers | Solo or together |
-| **Conversation Guide** | Structured speaker/listener turns with a timer, prompts on screen, a mid-conversation "pause/flooding" button, and a closing appreciation | Together, on one phone or both phones synced in realtime |
-| **Reflection / Journal** | Prompted writing. **Private by default**; sharing is explicit, per entry | Solo |
-| **Check-in** | A 30-second daily mood and connection pulse, plus a weekly 10-minute "State of Us" conversation | Both |
-| **Ritual / Challenge** | A 7- or 14-day micro-habit with daily nudges | Both |
+| **Assessment** | Original educational prompts with illustrative scores and suggested activities; not a diagnosis or validated measure. | Individual; partner comparison is not implemented |
+| **Lesson** | Short text cards and an optional takeaway question. | Solo |
+| **Exercise** | Guided prompts, worksheets and other step-based activities. | Solo or together, as described |
+| **Conversation guide** | Structured prompts and turns on one device. | Together only when freely chosen; two-device realtime sync is not implemented |
+| **Reflection / journal** | Prompted writing kept in the local snapshot. | Solo; in-app journal sharing is not implemented |
+| **Check-in** | Local daily prompts and a weekly State of Us guide. | Local to the current snapshot |
+| **Ritual / challenge** | Optional repeated practices. | Solo or together, as described; automatic reminders are not implemented |
 
 Each module follows the same arc: **Assess → Understand (lessons) → Practice (exercises) → Talk (conversation guides) → Reflect → Re-assess**. A module has about 1 assessment, 5 lessons, 5 exercises, 3 conversation guides, 1 journal set and 1 ritual.
 
 ---
 
-## Part 2: Module library (14 modules)
+## Part 2: Original module outline
+
+The descriptions below are historical design ideas, not a checklist of guaranteed
+features or clinically endorsed claims. For the current authored material and the
+additional modules, use the [content review guide](content-review.md).
 
 ### Tier A: Start here (stabilize)
 **1. Calming the Storm (De-escalation & Safety First)**: the default first module for high-distress couples
@@ -133,11 +137,16 @@ Each module follows the same arc: **Assess → Understand (lessons) → Practice
 - Conversation guides: Sharing where I am, honestly · Agreeing on a path and a timeframe
 - Off-ramps: amicable separation resources and therapist referral. The app never pushes a couple to stay together.
 
-**Optional v2 modules:** Navigating Big Life Transitions (new baby, illness, job loss, grief); Addiction & Recovery in Relationships; Mental Health in the Relationship (supporting a partner with depression or anxiety); Rebuilding After Separation.
+**Additional drafted roadmap topics:** Navigating Big Life Transitions (new baby, illness, job loss, grief); Addiction & Recovery in Relationships; Mental Health in the Relationship; and Rebuilding After Separation. See the [review guide](content-review.md) for their draft source folders and review status.
 
 ---
 
 ## Part 3: Global (non-module) content
+
+This section records the original product outline, not current feature availability.
+The onboarding and safety screens are original, unvalidated drafts and do not use or
+adapt proprietary screening instruments. Live partner comparisons, trend charts,
+and an outcome-oriented "Us Score" are not implemented.
 - **Onboarding Relationship Health Check.** About 40 items: a short screen for each module domain plus a satisfaction measure. Use original items, or the free **CSI-4/CSI-16 Couples Satisfaction Index**, after confirming its licence. Do not copy the Gottman, DAS or PREPARE/ENRICH instruments. The result is a ranked **recommended path**, for example Calming the Storm → Communicating → Repairing Trust.
 - **Private safety screen.** Each partner answers alone. It uses validated-style items covering fear, coercive control, emotional abuse, and physical or sexual violence (adapted from HITS/WAST or the Danger Assessment, with permission). The result is **never shared** with the partner and does not appear in the partner's view in any form.
 - **Daily pulse** and **weekly State of Us** check-ins, with trend charts.
@@ -146,6 +155,10 @@ Each module follows the same arc: **Assess → Understand (lessons) → Practice
 - **Help & Resources.** Therapist finder links, crisis lines (US: 988; National Domestic Violence Hotline 1-800-799-7233 / text START to 88788), and an "Is the app enough?" guidance page.
 
 ## Part 4: Safety & privacy system (cross-cutting, required before launch)
+
+The following is a historical roadmap, not a description of a complete safety system.
+In particular, there is no app lock, encrypted local snapshot, discreet icon, crisis
+keyword detection, guaranteed disguise, or complete account-deletion service today.
 1. A **safety screen positive** result triggers a *safety mode* for that user. It hides together-activities and conflict-raising content, shows safety-planning resources and a quick-exit button, and makes the app look normal to the partner. It never notifies the partner.
 2. **Privacy levels per item:** `private` (default for journals and safety), `shared_summary`, `shared_full`. Assessment comparisons need both partners to opt in.
 3. **Quick exit plus app lock** (Face ID or PIN) and a discreet app icon option.

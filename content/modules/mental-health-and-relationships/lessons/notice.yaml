@@ -1,0 +1,50 @@
+id: mhr-lesson-notice
+module: mental-health-and-relationships
+type: lesson
+title: Notice changes without making a diagnosis
+summary: Describe changes in daily life and relationship impact without turning observations into labels.
+minutes: 6
+mode: solo
+intensity: deep
+cards:
+  - heading: Begin with what you can notice
+    body: >-
+      Mental health can affect energy, attention, sleep, appetite, connection, or the capacity to
+      do ordinary tasks. These changes can have many causes, including stress, physical illness,
+      disability, grief, and circumstances outside the relationship. Neither a partner nor this
+      lesson can identify a diagnosis from a behavior.
+  - heading: Separate an observation from its story
+    body: >-
+      Compare “I have cancelled two plans this week and miss connection” with “I am a bad partner.”
+      The first gives you something concrete to explore; the second adds a harsh conclusion. You can
+      describe what you observed, what impact it had on you, and what remains unknown without
+      speculating about another person's mind.
+  - heading: Let context count
+    body: >-
+      Work schedules, caregiving, discrimination, money worries, migration, disability access,
+      cultural expectations, and loss can all affect capacity. People also express distress and
+      seek care differently. Do not compare your experience to a single ideal of productivity,
+      family life, or emotional expression.
+  - heading: Impact still matters
+    body: >-
+      A difficult period can help explain an action without erasing its effect or excusing harm.
+      If you choose, acknowledge a specific impact and ask what repair is wanted; the other person
+      may decline. You can set limits on behavior that hurts you without deciding why it happened.
+      Abuse is never made acceptable by a mental health explanation.
+  - heading: Choose support by need, not score
+    body: >-
+      If changes persist, interfere with life, or concern you, consider an individual appointment
+      with a qualified health or mental health professional. You can ask about accessibility,
+      language, cost, and confidentiality before sharing details. If you may immediately harm
+      yourself or are in immediate danger, contact local emergency services or go to an emergency
+      department if possible; for urgent distress, a local crisis service may help. This lesson is
+      educational, not a substitute for individualized care or crisis support.
+takeaway:
+  question: Which statement leaves room for both impact and uncertainty?
+  options:
+    - I missed two plans and feel disconnected; I do not yet know all the reasons.
+    - Missing plans proves that I have a particular diagnosis.
+    - If someone is struggling, their actions cannot affect others.
+  answer: 0
+  explanation: A concrete observation can guide a next step without diagnosing or dismissing the impact.
+sources: []

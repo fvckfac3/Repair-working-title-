@@ -1,0 +1,55 @@
+id: nlt-ex-flex-plan
+module: navigating-life-transitions
+type: exercise
+title: Make a flexible next-few-days plan
+summary: Create a small plan and fallback for a changeable situation without promising a particular outcome.
+minutes: 10
+mode: solo
+intensity: deep
+intro: >-
+  This optional planning exercise is for one person and one short period, not a recovery schedule
+  or emergency plan. Skip steps, think without typing, or stop. Responses and drafts are stored
+  on this device as you work and could be seen by someone with access; use broad terms or a safer
+  method if needed. Consult a qualified local professional for health, care, benefit, or work
+  decisions. If fear, abuse, coercion, violence, or monitoring exists, avoid joint planning and
+  consider individual specialist support from a safer device if possible.
+steps:
+  - id: horizon
+    kind: text
+    prompt: Choose a short horizon, such as the next two days, and name what is uncertain for you.
+    help: Examples include an appointment time, energy level, sleep, income, or access to care. No diagnosis or identifying details are needed.
+    alwaysPrivate: true
+  - id: essentials
+    kind: text
+    prompt: What one or two needs require attention in that period, and what might be simplified or left until later?
+    help: >-
+      Consider food, rest, necessary care, dependent care, and urgent deadlines as relevant.
+      When uncertain whether care or a deadline can wait, consult an appropriate professional.
+    alwaysPrivate: true
+  - id: ordinary-plan
+    kind: text
+    prompt: What is a manageable first version of a plan for one need, based on your current time and resources?
+    help: >-
+      Example: “If I can, prepare a simple meal using what is already available.” Include costs
+      and accessibility.
+    alwaysPrivate: true
+  - id: fallback
+    kind: text
+    prompt: If a specific change makes that plan unworkable, what is a smaller or alternative next step?
+    help: >-
+      For example, if the appointment runs late, use a simple available meal or contact a service
+      about meal options. A helper's availability must be confirmed; do not assume it.
+    alwaysPrivate: true
+  - id: help-or-limit
+    kind: text
+    prompt: What help, permission, or information does the plan need, and what will you do if it is unavailable?
+    help: Respect each person's decisions about their own care and disclosure. You may choose not to ask anyone or seek individual advice.
+    alwaysPrivate: true
+  - id: revisit
+    kind: text
+    prompt: When, if at all, would you like to check whether this plan still fits? What sign would make you adjust it sooner?
+    help: You can change or abandon the plan without treating it as a failure.
+    alwaysPrivate: true
+outro: >-
+  This plan cannot guarantee that needs will be met. If a situation becomes urgent, use appropriate
+  local professional or emergency help where available and safe rather than relying on this exercise.

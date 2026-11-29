@@ -16,13 +16,13 @@ export function JournalPlayer({ journal }: { journal: Journal }) {
   });
   // These exact authored disclosures already cover storage and access. If the
   // wording changes, fall back to the complete notice rather than omitting it.
-  const fullNotice = journal.intro.includes('Entries stay on this device. There is no app lock or encryption, so anyone with access to it may be able to read them. In-app sharing is not available.');
+  const fullNotice = journal.intro.includes('Entries stay on this device. There is no app lock or encryption, so anyone with access to it may be able to read them. Journal entries are not sent to a partner.');
   const storageNotice = journal.intro.includes('Information is stored unencrypted on this device and may be visible to anyone with access.');
   const privacy = fullNotice
-    ? 'Drafts save automatically and have the same storage and access limitations as entries. There are no separate partner accounts.'
+    ? 'Drafts save automatically and have the same storage and access limitations as entries.'
     : storageNotice
-      ? 'Drafts save automatically and have the same storage and access limitations as entries. There is no app lock or separate partner accounts; partner sharing is not available.'
-      : 'Drafts save automatically. Drafts and entries are stored unencrypted on this device without an app lock; anyone with access may read them. There are no separate partner accounts or partner sharing.';
+      ? 'Drafts save automatically and have the same storage and access limitations as entries. There is no app lock. Journal entries are not sent to a partner.'
+      : 'Drafts save automatically. Drafts and entries are stored unencrypted on this device without an app lock; anyone with access may read them. Journal entries are not sent to a partner.';
   return (
     <View style={styles.gap}>
       <ThemedText type="title">{journal.title}</ThemedText>

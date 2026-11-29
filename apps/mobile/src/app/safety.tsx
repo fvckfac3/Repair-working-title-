@@ -30,12 +30,13 @@ export default function SafetyScreen() {
       <Card tone="safety">
         <ThemedText type="smallBold">Use this app only when it feels safe to do so</ThemedText>
         <ThemedText type="small">
-          This build stores information on this device using unencrypted storage, without an app lock or separate partner accounts. Someone with access to this device may see it. It does not send your answers to a partner.
+          This build stores activity information on this device using unencrypted storage, without an app lock. Someone with access to this device may see it. It does not send your answers to a partner.
         </ThemedText>
         <ThemedText type="small">Earlier versions may have stored safety results on this device. This update does not automatically delete existing data.</ThemedText>
         <ThemedText type="small">
           The app cannot verify another person's screening or consent. Consent must be freely given and can be withdrawn. A check cannot establish that a relationship or activity is safe.
         </ThemedText>
+        <Button label="Account options" variant="secondary" onPress={() => router.push('/auth')} />
       </Card>
 
       {!__DEV__ ? (
@@ -67,7 +68,7 @@ export default function SafetyScreen() {
 
       <Section title="Delete local app data">
         <Card>
-          <ThemedText type="small">You can delete this app's saved snapshot even if its data cannot be read. This includes journal entries, check-ins, results, progress, and settings, including safety mode.</ThemedText>
+          <ThemedText type="small">You can delete the current local snapshot even if its data cannot be read. This includes its journal entries, check-ins, results, progress, and settings, including safety mode. Other account snapshots are not deleted. When signed out, the current snapshot is shared guest data and may include data from earlier versions.</ThemedText>
           <ThemedText type="small">Deletion is not secure erasure. Device or browser traces, backups, and copies outside the app may remain or be restored.</ThemedText>
           {storageStatus === 'read-error' && <ThemedText type="small">Saved data could not be read. It will not be replaced unless you confirm deletion. You can also retry reading it.</ThemedText>}
           {storageStatus === 'read-error' && <Button label="Retry reading saved data" variant="secondary" disabled={deleting} onPress={retryStorage} />}

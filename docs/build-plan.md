@@ -1,7 +1,7 @@
 # Repair: Build Plan
 
 > This is a product roadmap, not a statement of shipped capabilities. The current
-> app is an internal, local-only prototype; see the root README and
+> app is an internal prototype; see the root README and
 > [release readiness](release-readiness.md) for current limitations and blockers.
 
 ## Part 5: Technical architecture
@@ -108,14 +108,14 @@ docs/content-map.md       # Part 2 of this plan, kept as the source of truth
 
 ## Progress
 
-- [x] Phase 0: monorepo, Expo app, CI, Supabase migration, content map
+- [x] Monorepo, Expo app, CI, proposed Supabase migrations, and content map
 - [x] Content-as-code pipeline: Zod schema (`packages/content-schema`), validator/compiler (`scripts/build-content.ts`)
 - [x] Scoring engine with unit tests (`packages/scoring`)
 - [x] Supabase schema with RLS + regression tests (`supabase/tests`)
 - [x] Activity players: assessment, lesson, exercise, conversation (single device), journal, ritual
-- [x] Safety system v1: private screen, safety mode, quick exit, crisis resources, module gating
-- [x] Draft content authored for all 14 modules; all await independent clinical and safety review
-- [ ] Auth + Supabase sync + partner pairing UI (schema and RPCs are ready)
+- [ ] Complete and independently review the safety system; the current screen, safety mode, resources, and gating are unvalidated drafts, and opening another website does not erase traces
+- [x] Draft content authored for 18 modules; all await independent clinical and safety review
+- [ ] Deploy and independently verify Auth, partner pairing and consented count sharing; automatic private-content sync is not implemented
 - [ ] Two-device realtime conversation guides
 - [ ] Partner result comparison UI (`compareResults` is implemented and tested)
 - [ ] App lock, encrypted journal at rest, crisis keyword detection

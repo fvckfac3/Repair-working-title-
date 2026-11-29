@@ -1,0 +1,23 @@
+id: nlt-journal-change
+module: navigating-life-transitions
+type: journal
+title: What has changed for me
+summary: A personal prompt set for noticing burdens, losses, preferences, and support without sharing them.
+minutes: 8
+mode: solo
+intensity: deep
+intro: >-
+  Choose one prompt or none; you do not owe anyone your answers. Drafts save automatically on this
+  device and could be seen by someone with access. Avoid names or details you do not want recorded,
+  consider a safer device or method, or reflect without writing. If fear, abuse, coercion, violence,
+  or monitoring exists, do not use joint activities; consider individual support from a local
+  domestic abuse specialist using a safer device if possible. This is educational reflection, not
+  diagnosis or treatment, and you may stop whenever you wish.
+prompts:
+  - What changed for me directly, and what has changed around me? Which parts do I not want others to define for me?
+  - What work, waiting, recovery, or coordination am I carrying that might not be visible? What can remain undone for now?
+  - Is there something I miss, welcome, or feel more than one way about? I do not have to call it grief or find a lesson in it.
+  - What cultural, family, spiritual, or personal practice feels meaningful to me, if any? What expectation would I rather set aside?
+  - What do I want others to know, and what do I prefer not to share? Those choices can change.
+  - What kind of individual support, practical help, or rest would fit my circumstances? What barrier might I need help navigating?
+  - What is one small choice available to me now, including waiting or doing nothing further?

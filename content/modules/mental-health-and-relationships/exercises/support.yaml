@@ -1,0 +1,53 @@
+id: mhr-ex-support
+module: mental-health-and-relationships
+type: exercise
+title: Build an individual support access plan
+summary: Identify a qualified support option and reduce one practical barrier to reaching it.
+minutes: 12
+mode: solo
+intensity: deep
+intro: >-
+  This is an optional way to explore support for yourself, not treatment or a crisis plan. Choose
+  any step, stop, or think through it without writing. Responses and progress are stored on this
+  device as you work and may be visible to anyone with access; avoid entering details if the device
+  may be monitored. You need not tell a partner. If you may immediately harm yourself or are in
+  immediate danger, contact local emergency services or go to an emergency department if possible;
+  for urgent distress, consider a local crisis service rather than relying on this exercise.
+steps:
+  - id: purpose
+    kind: text
+    prompt: What would you like help with in your own words, without needing to name a diagnosis?
+    help: For example, finding it harder to rest or manage ordinary activities. You may keep the description broad.
+    alwaysPrivate: true
+  - id: options
+    kind: list
+    prompt: List one or two possible individual support options, such as a qualified clinician, a community health service, or a trusted peer alongside professional care.
+    help: These roles differ; ask about qualifications and the kind of help each can provide. You do not need to contact anyone today.
+    alwaysPrivate: true
+  - id: barrier
+    kind: text
+    prompt: What is one practical barrier, such as cost, language, disability access, transport, time, or privacy? What question could you ask to explore it?
+    help: For example, “Do you offer interpretation, reduced fees, or appointments outside work hours?”
+    alwaysPrivate: true
+  - id: inquiry
+    kind: text
+    prompt: Draft a brief inquiry you could use if you choose, including a question about fees, availability, or confidentiality and its limits.
+    help: >-
+      Example: “I am looking for individual support. What are the costs and how do you handle confidentiality?” You can ask before sharing personal details.
+    alwaysPrivate: true
+  - id: fallback
+    kind: text
+    prompt: If that option is unavailable or not a good fit, what is another possible source of information or support, or a time to look again?
+    help: A community clinic, primary care office, or local health service may know alternatives. It is also okay to pause.
+    alwaysPrivate: true
+  - id: next-step
+    kind: choice
+    prompt: Choose a next step that you control, or choose not to act now.
+    options:
+      - Ask one access question.
+      - Look for another option later.
+      - Pause without contacting anyone.
+    alwaysPrivate: true
+outro: >-
+  You choose whether and when to reach out. A service can explain its own qualifications,
+  confidentiality limits, costs, and availability; no result or appointment is guaranteed.

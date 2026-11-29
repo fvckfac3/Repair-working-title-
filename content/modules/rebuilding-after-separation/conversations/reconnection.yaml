@@ -1,0 +1,58 @@
+id: ras-conv-reconnection
+module: rebuilding-after-separation
+type: conversation
+title: Exploring reconnection without a promise
+summary: If both independently wish, discuss what reconnection might mean without committing to it.
+minutes: 20
+mode: together
+intensity: deep
+intro: >-
+  Reconnection is optional, not the goal of this module. Use this guide only if both people freely
+  choose this specific conversation; nobody needs to initiate contact to use it. Do not use or
+  recommend it where fear, abuse, coercion, violence, or monitoring is present; consider individual
+  local domestic abuse specialist support via a safer device instead. Respect applicable contact
+  restrictions and seek independent local professional information if unsure. This is educational,
+  not therapy, legal advice, or a safety assessment. Activity details and responses may be visible
+  to someone with access to this device. Either person may decline or withdraw consent at any time,
+  for any reason, skip, pause, or end without explaining.
+groundRules:
+  - Each person must freely consent to this specific discussion; either may revoke consent at any time. Agreeing to talk is not agreement to meet again, resume a relationship, or be intimate.
+  - Do not pressure, bargain for consent, threaten, punish a refusal, or treat uncertainty as a yes.
+  - Each person may keep their feelings or decisions private. Continuing separation and ending the discussion remain valid outcomes.
+  - If a pause or stop is requested, stop rather than demand a reason. This guide cannot establish safety or guarantee change.
+phases:
+  - id: choose
+    title: Decide whether to talk
+    kind: prep
+    prompts:
+      - Is each person freely willing to discuss the possibility of reconnection now? If either declines, stop. Either can change their mind at any point without explanation.
+      - If both agree, choose a time limit and what is off limits. Do not assume either person wants physical closeness, another meeting, or a decision today.
+  - id: first-perspective
+    title: Person A describes their perspective
+    kind: turn
+    speaker: A
+    prompts:
+      - What does reconnection mean to you, if anything? Which needs, limits, or uncertainties would you choose to name, without asking the other person to promise an outcome?
+    listenerPrompts:
+      - Listen without arguing or seeking reassurance. Ask whether a brief reflection of what you heard would be welcome.
+    seconds: 180
+  - id: second-perspective
+    title: Person B describes their perspective
+    kind: turn
+    speaker: B
+    prompts:
+      - What does reconnection mean to you, if anything? Which needs, limits, or uncertainties would you choose to name? It is fine to prefer continued separation or not know.
+    listenerPrompts:
+      - Listen without rebuttal, persuasion, or interpreting a preference as a commitment.
+    seconds: 180
+  - id: conditions
+    title: Notice differences without resolving them
+    kind: together
+    prompts:
+      - If both still wish, identify one point of overlap and one difference or uncertainty. Neither person needs to change their view or explain a limit.
+      - If both voluntarily want to consider an activity, describe its scope and limits without assuming it will happen. Either may decline or withdraw consent before or during it.
+  - id: end
+    title: Close without a relationship verdict
+    kind: close
+    prompts:
+      - Choose whether to stop here, take separate time, or make another freely chosen plan. If either prefers continued separation or no further conversation, do not press for another discussion.

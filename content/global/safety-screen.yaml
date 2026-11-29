@@ -12,8 +12,8 @@ mode: solo
 intensity: light
 intro: >-
   Answer only when it is safe to use this device. This early version stores
-  its safety setting unencrypted on the device without an app lock or separate
-  partner accounts; someone with access to the device may see it. Your answers are
+  its safety setting unencrypted on the device without an app lock; someone
+  with access to the device may see it. Your answers are
   not sent to a partner. Some activities may be unsafe if you fear a partner.
   This draft check is not a validated assessment and cannot establish safety.
 scale:

@@ -1,0 +1,57 @@
+id: mhr-ex-request
+module: mental-health-and-relationships
+type: exercise
+title: Rehearse a request with a real choice
+summary: Draft a specific optional request and a response to no without disclosing health details.
+minutes: 9
+mode: solo
+intensity: deep
+intro: >-
+  Practice privately on your own; there is no requirement to send or say what you draft. Skip any
+  step, stop, or think instead of typing. Responses and progress are stored on this device as you
+  work and may be visible to anyone with access, including someone monitoring it. If fear, abuse,
+  coercion, violence, or monitoring exists, do not initiate a joint conversation using this exercise;
+  consider individual support from a local abuse specialist using a safer device if possible.
+steps:
+  - id: situation
+    kind: text
+    prompt: Choose one ordinary situation in which a specific practical change might help you, without describing another person's health.
+    help: For example, needing quiet while completing a task, or wanting help with one errand.
+    alwaysPrivate: true
+  - id: disclosure
+    kind: choice
+    prompt: What would you choose to share about yourself, if anything?
+    options:
+      - Only the practical request.
+      - A broad description of my situation.
+      - More detail that I freely choose to share.
+      - Nothing; I do not want to make a request now.
+    alwaysPrivate: true
+  - id: request
+    kind: text
+    prompt: Draft one bounded request with an action and time frame, making clear that the other person may decline.
+    help: For example, “Would you be willing to handle dinner tonight? It's okay if you can't.” No health explanation is required.
+    alwaysPrivate: true
+  - id: no
+    kind: text
+    prompt: If the answer is no, how could you acknowledge it without arguing, punishing, or assuming the person does not care?
+    help: You might say, “Thanks for considering it; I'll look at another option.”
+    alwaysPrivate: true
+  - id: alternative
+    kind: text
+    prompt: Name a realistic alternative you can choose, or note that you need more information and can wait.
+    help: Consider simplifying a task, asking another willing person, or making a different arrangement. Essential dependent care needs a workable plan.
+    alwaysPrivate: true
+  - id: choice
+    kind: choice
+    prompt: What would you like to do with this rehearsal?
+    options:
+      - Keep it as a solo reflection.
+      - Revise it later.
+      - Consider asking, only if everyone can freely choose and stop.
+      - Set it aside.
+    alwaysPrivate: true
+outro: >-
+  A request is not a test of love, and either person may say no. Where there is fear, abuse,
+  coercion, violence, or monitoring, do not use a conversation guide; individual specialist support
+  may be a better option.
