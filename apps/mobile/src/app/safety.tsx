@@ -7,6 +7,10 @@ import { Button, Card, Screen, Section } from '@/components/ui';
 import { resources, safetyScreen } from '@/content';
 import { useStore } from '@/state/store';
 
+// Unreviewed drafts show in development and in internal test builds (eas.json `preview`
+// sets EXPO_PUBLIC_INTERNAL_DRAFTS). Store builds never set it, so they show support only.
+const draftsVisible = () => __DEV__ || (typeof process !== 'undefined' && process.env.EXPO_PUBLIC_INTERNAL_DRAFTS === 'true');
+
 export default function SafetyScreen() {
   const { state, dispatch, storageStatus, retryStorage, deleteLocalSnapshot, clearDeletionResult, deleting, deletionResult } = useStore();
   const [confirmRestore, setConfirmRestore] = useState(false);
@@ -39,7 +43,7 @@ export default function SafetyScreen() {
         <Button label="Account options" variant="secondary" onPress={() => router.push('/auth')} />
       </Card>
 
-      {!__DEV__ ? (
+      {!draftsVisible() ? (
         <Card>
           <ThemedText type="smallBold">Activities are not available in this release</ThemedText>
           <ThemedText type="small">The safety check and relationship content are drafts awaiting clinical review. This release does not automatically delete existing device data. Help is available below without a check.</ThemedText>
@@ -117,7 +121,7 @@ export default function SafetyScreen() {
         <ThemedText type="small">Opening a website does not close this app, erase history or hide activity on a shared device.</ThemedText>
         <Button label="Open weather website" variant="secondary" onPress={() => open('https://weather.com')} />
       </Section>
-      {__DEV__ && state.hydrated && state.safetyMode && (
+      {draftsVisible() && state.hydrated && state.safetyMode && (
         <Section title="Safety mode">
           {!confirmRestore ? <Button label="Review paused activities setting" variant="secondary" disabled={deleting} onPress={() => setConfirmRestore(true)} /> : (
             <Card>

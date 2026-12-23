@@ -10,6 +10,11 @@ import { Button, Screen } from '../components/ui';
 import { deferRootScreen, rootNavigationAccess } from '../state/access';
 import { StoreProvider, useStore } from '../state/store';
 
+// Unreviewed drafts show in development and in internal test builds (eas.json `preview`
+// sets EXPO_PUBLIC_INTERNAL_DRAFTS). Store builds never set it, so they show support only.
+const draftsVisible = () => __DEV__ || internalTestBuild();
+const internalTestBuild = () => typeof process !== 'undefined' && process.env.EXPO_PUBLIC_INTERNAL_DRAFTS === 'true';
+
 void SplashScreen.preventAutoHideAsync().catch(() => {});
 
 function RootStack() {
@@ -18,7 +23,7 @@ function RootStack() {
   // Support remains available even if storage is slow or unreadable.
   useEffect(() => { void SplashScreen.hideAsync().catch(() => {}); }, []);
 
-  const access = rootNavigationAccess(__DEV__, state, storageStatus);
+  const access = rootNavigationAccess(draftsVisible(), state, storageStatus);
 
   return (
     <View style={styles.root}>
@@ -40,6 +45,11 @@ function RootStack() {
           <Pressable accessibilityRole="button" onPress={retryStorage} style={styles.retry}>
             <Text style={styles.warningText}>Retry</Text>
           </Pressable>
+        </View>
+      )}
+      {!__DEV__ && internalTestBuild() && (
+        <View style={styles.testBuild}>
+          <Text style={styles.warningText}>Internal test build. Activities are unreviewed drafts; use test information only.</Text>
         </View>
       )}
       <Stack
@@ -86,5 +96,6 @@ const styles = StyleSheet.create({
   root: { flex: 1 },
   warning: { backgroundColor: '#ffe5ce', padding: 12, gap: 6 },
   warningText: { color: '#512a12' },
+  testBuild: { backgroundColor: '#f3e3a6', paddingHorizontal: 12, paddingVertical: 6 },
   retry: { alignSelf: 'flex-start', padding: 4 },
 });

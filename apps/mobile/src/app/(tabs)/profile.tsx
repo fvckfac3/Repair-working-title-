@@ -6,7 +6,7 @@ import { ThemedText } from '@/components/themed-text';
 import { Button, Card, Screen, Section } from '@/components/ui';
 import { onboardingAssessment } from '@/content';
 import { useAppLock, type LockChangeResult } from '@/lock/app-lock';
-import { useStore } from '@/state/store';
+import { localEncryptionPending, useStore } from '@/state/store';
 
 export default function ProfileScreen() {
   const { state, dispatch } = useStore();
@@ -117,7 +117,9 @@ export default function ProfileScreen() {
         <ThemedText type="small" themeColor="textSecondary">
           {Platform.OS === 'web'
             ? 'In this web preview, what you enter is stored unencrypted in the browser, without an app lock.'
-            : 'What you enter is encrypted on this device with a key kept in its secure storage. While Repair is open, or for anyone who can unlock this phone, it is readable.'}
+            : localEncryptionPending()
+              ? 'Some data saved before encryption was added is not encrypted yet. Repair keeps trying, and it is encrypted the next time you make a change.'
+              : 'What you enter is encrypted on this device with a key kept in its secure storage. While Repair is open, or for anyone who can unlock this phone, it is readable.'}
           {' '}Someone with device access may be able to see it. Journal entries and answers are not
           automatically sent to a partner. Repair is an educational tool, not therapy or a crisis service.
         </ThemedText>
