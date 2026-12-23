@@ -118,7 +118,8 @@ docs/content-map.md       # Part 2 of this plan, kept as the source of truth
 - [ ] Deploy and independently verify Auth, partner pairing and consented count sharing; automatic private-content sync is not implemented
 - [ ] Two-device realtime conversation guides
 - [ ] Partner result comparison UI (`compareResults` is implemented and tested)
-- [ ] App lock, encrypted journal at rest, crisis keyword detection
+- [x] Optional app lock and encrypted local snapshots on native builds (not yet independently reviewed)
+- [ ] Crisis keyword detection
 - [ ] Independently review all modules, the safety screen and scoring → document sign-off → publish only when release requirements are met
 - [ ] Notifications, RevenueCat, PostHog, Sentry
 - [ ] Beta

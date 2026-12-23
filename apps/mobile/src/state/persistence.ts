@@ -215,7 +215,8 @@ export function createLocalSnapshotStore(storage: {
  * sign out (or use an unconfigured build) on the same device and use guest mode;
  * first make a safe device backup if needed. Guest deletion is a separate,
  * explicit confirmation and does not delete account snapshots. There is no
- * automatic account import. All snapshots remain unencrypted local storage.
+ * automatic account import. Native builds seal snapshots through
+ * encrypted-storage.ts before they reach AsyncStorage; web snapshots are plaintext.
  */
 export const GUEST_SNAPSHOT_KEY = 'repair/state/v1';
 const ACCOUNT_KEY_PREFIX = 'repair/state/v2/account/';

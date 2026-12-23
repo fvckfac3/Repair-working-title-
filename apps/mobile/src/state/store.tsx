@@ -1,9 +1,13 @@
-/** Local state is stored in unencrypted AsyncStorage; this is not an app lock. */
+/** Local state lives in AsyncStorage; native builds seal each snapshot with a device key. */
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import * as Crypto from 'expo-crypto';
+import * as SecureStore from 'expo-secure-store';
 import { createContext, useContext, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
+import { Platform } from 'react-native';
 
 import { useAuth } from '../auth/context';
 import { initialState } from './model';
+import { createDeviceKeyProvider, createEncryptedSnapshotStorage } from './encrypted-storage';
 import { createAccountSnapshotStore, createLocalSnapshotStore, snapshotScopeForAuth } from './persistence';
 
 export { initialState, latestResult, reducer } from './model';
@@ -14,12 +18,25 @@ type StoreContextValue = ReturnType<LocalStore['getSnapshot']> & Pick<LocalStore
 const StoreContext = createContext<StoreContextValue | null>(null);
 const blocked: ReturnType<LocalStore['getSnapshot']> = { state: initialState, storageStatus: 'loading', deleting: false, deletionResult: 'idle' };
 
+// The key stays on this device: it is not backed up or restored to another phone,
+// so a restored snapshot without its key fails closed as unreadable data.
+const keyOptions = { keychainAccessible: SecureStore.WHEN_UNLOCKED_THIS_DEVICE_ONLY };
+// One module-level adapter, so IO barriers keyed on it survive provider remounts.
+// The web prototype has no keystore, so its snapshot stays unencrypted.
+const snapshotStorage = Platform.OS === 'web' ? AsyncStorage : createEncryptedSnapshotStorage(
+  AsyncStorage,
+  createDeviceKeyProvider({
+    getItemAsync: (key) => SecureStore.getItemAsync(key, keyOptions),
+    setItemAsync: (key, value) => SecureStore.setItemAsync(key, value, keyOptions),
+  }, Crypto.getRandomBytes),
+  Crypto.getRandomBytes,
+);
+
 /** AuthProvider must be mounted above this single StoreProvider. */
 export function StoreProvider({ children }: { children: ReactNode }) {
   const auth = useAuth();
   const scope = snapshotScopeForAuth(auth);
-  // Use the stable AsyncStorage adapter itself: IO barriers survive remounts.
-  const [store] = useState(() => createAccountSnapshotStore(AsyncStorage));
+  const [store] = useState(() => createAccountSnapshotStore(snapshotStorage));
   const selected = useSyncExternalStore(store.subscribe, store.getSnapshot, store.getSnapshot);
   // A previously captured callback must not operate after the auth render changed,
   // even before the layout effect selects the new namespace.
