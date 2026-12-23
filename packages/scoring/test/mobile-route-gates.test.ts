@@ -10,7 +10,7 @@ import { initialState, reducer, type AppState } from '../../../apps/mobile/src/s
 interface Node { type: string | ((props: Record<string, unknown>) => unknown); props: Record<string, unknown> }
 
 /** Execute the actual route component with small UI/content stubs; no native navigator is emulated. */
-function routeNodes(route: 'activity/[id]' | 'module/[slug]', state: AppState, development = true, id = 'locked-lesson'): Node[] {
+function routeNodes(route: 'activity/[id]' | 'module/[slug]', state: AppState, development = true, id = 'locked-lesson', env?: Record<string, string>): Node[] {
   const activity = { id, type: 'lesson', module: id === 'safety' ? 'global' : 'locked', title: 'Relationship lesson', summary: 'Summary', minutes: 5, mode: 'solo' };
   const mod = { slug: 'locked', title: 'Locked module', description: 'Description', intensity: 'low', status: 'in_review', outline: {}, gating: { adultsOnly: true, confirmations: ['Confirm'], therapistRecommended: false } };
   const jsx = (type: Node['type'], props: Node['props']) => ({ type, props: props ?? {} });
@@ -43,7 +43,7 @@ function routeNodes(route: 'activity/[id]' | 'module/[slug]', state: AppState, d
   const source = readFileSync(resolve(process.cwd(), `apps/mobile/src/app/${route}.tsx`), 'utf8');
   const javascript = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX } }).outputText;
   const exports: { default?: () => unknown } = {};
-  runInNewContext(javascript, { exports, __DEV__: development, require: (name: string) => {
+  runInNewContext(javascript, { exports, __DEV__: development, ...(env ? { process: { env } } : {}), require: (name: string) => {
     if (!(name in modules)) throw new Error(`Unexpected route import: ${name}`);
     return modules[name];
   } });
@@ -93,5 +93,40 @@ describe('real route gates after hydration', () => {
     expect(needsConfirmation.some((node) => node.props.children === 'Relationship lesson')).toBe(false);
     const unlocked = routeNodes('module/[slug]', accepted);
     expect(unlocked.some((node) => node.props.children === 'Relationship lesson')).toBe(true);
+  });
+});
+
+describe('internal test builds', () => {
+  const internal = { EXPO_PUBLIC_INTERNAL_DRAFTS: 'true' };
+  it('open draft activities in a release build only when the internal flag is set', () => {
+    expect(hasType(routeNodes('activity/[id]', accepted, false), 'LessonPlayer')).toBe(false);
+    expect(hasType(routeNodes('activity/[id]', accepted, false, 'locked-lesson', { EXPO_PUBLIC_INTERNAL_DRAFTS: 'false' }), 'LessonPlayer')).toBe(false);
+    expect(hasType(routeNodes('activity/[id]', accepted, false, 'locked-lesson', internal), 'LessonPlayer')).toBe(true);
+  });
+  it('keep every other gate in internal builds', () => {
+    for (const state of [hydrated, screened, adult, { ...accepted, safetyMode: true }]) {
+      expect(hasType(routeNodes('activity/[id]', state, false, 'locked-lesson', internal), 'LessonPlayer')).toBe(false);
+    }
+  });
+  it('set the flag only in the internal preview profile, never for store builds', () => {
+    const eas = JSON.parse(readFileSync(resolve(process.cwd(), 'apps/mobile/eas.json'), 'utf8')) as { build: Record<string, { env?: Record<string, string> }> };
+    expect(eas.build.preview?.env?.EXPO_PUBLIC_INTERNAL_DRAFTS).toBe('true');
+    for (const [name, profile] of Object.entries(eas.build)) {
+      if (name !== 'preview') expect(profile.env?.EXPO_PUBLIC_INTERNAL_DRAFTS).toBeUndefined();
+    }
+    for (const file of ['.env.development', '.env.production']) {
+      expect(readFileSync(resolve(process.cwd(), 'apps/mobile', file), 'utf8')).not.toContain('EXPO_PUBLIC_INTERNAL_DRAFTS');
+    }
+  });
+  it('use the same switch on every gated screen', () => {
+    const gate = "const draftsVisible = () => __DEV__ || (typeof process !== 'undefined' && process.env.EXPO_PUBLIC_INTERNAL_DRAFTS === 'true');";
+    for (const file of ['app/insights.tsx', 'app/activity/[id].tsx', 'app/safety.tsx', 'app/module/[slug].tsx', 'features/couple/screen.tsx']) {
+      const source = readFileSync(resolve(process.cwd(), 'apps/mobile/src', file), 'utf8');
+      expect(source).toContain(gate);
+      expect(source.replace(gate, '')).not.toMatch(/__DEV__/);
+    }
+    const layout = readFileSync(resolve(process.cwd(), 'apps/mobile/src/app/_layout.tsx'), 'utf8');
+    expect(layout).toContain("process.env.EXPO_PUBLIC_INTERNAL_DRAFTS === 'true'");
+    expect(layout).toContain('rootNavigationAccess(draftsVisible(), state, storageStatus)');
   });
 });

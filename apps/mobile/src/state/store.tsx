@@ -23,7 +23,7 @@ const blocked: ReturnType<LocalStore['getSnapshot']> = { state: initialState, st
 const keyOptions = { keychainAccessible: SecureStore.WHEN_UNLOCKED_THIS_DEVICE_ONLY };
 // One module-level adapter, so IO barriers keyed on it survive provider remounts.
 // The web prototype has no keystore, so its snapshot stays unencrypted.
-const snapshotStorage = Platform.OS === 'web' ? AsyncStorage : createEncryptedSnapshotStorage(
+const encryptedStorage = Platform.OS === 'web' ? null : createEncryptedSnapshotStorage(
   AsyncStorage,
   createDeviceKeyProvider({
     getItemAsync: (key) => SecureStore.getItemAsync(key, keyOptions),
@@ -31,6 +31,10 @@ const snapshotStorage = Platform.OS === 'web' ? AsyncStorage : createEncryptedSn
   }, Crypto.getRandomBytes),
   Crypto.getRandomBytes,
 );
+const snapshotStorage = encryptedStorage ?? AsyncStorage;
+
+/** True while data saved before encryption existed has not yet been rewritten encrypted. */
+export const localEncryptionPending = () => encryptedStorage?.plaintextPending() ?? false;
 
 /** AuthProvider must be mounted above this single StoreProvider. */
 export function StoreProvider({ children }: { children: ReactNode }) {

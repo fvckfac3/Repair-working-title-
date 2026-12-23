@@ -136,11 +136,46 @@ describe('encrypted snapshot storage', () => {
     expect(values.get('scope')).not.toContain('legacy');
     expect(decryptSnapshot(k, 'scope', values.get('scope')!)).toBe('{"legacy":true}');
   });
-  it('still returns plaintext if the sealed rewrite fails', async () => {
-    const { storage } = memoryStorage({ scope: '{"legacy":true}' });
-    vi.mocked(storage.setItem).mockRejectedValueOnce(new Error('disk full'));
-    const sealed = createEncryptedSnapshotStorage(storage, async () => key(), random);
+  it('returns plaintext if the sealed rewrite fails, reports it, and retries until sealed', async () => {
+    const { storage, values } = memoryStorage({ scope: '{"legacy":true}' });
+    vi.mocked(storage.setItem).mockRejectedValueOnce(new Error('disk full')).mockRejectedValueOnce(new Error('disk full'));
+    const timers: (() => void)[] = [];
+    const k = key();
+    const sealed = createEncryptedSnapshotStorage(storage, async () => k, random, { retryDelaysMs: [1, 1, 1], schedule: (run) => { timers.push(run); } });
     expect(await sealed.getItem('scope')).toBe('{"legacy":true}');
+    expect(sealed.plaintextPending()).toBe(true);
+    timers.shift()!();
+    await vi.waitFor(() => expect(timers).toHaveLength(1));
+    expect(sealed.plaintextPending()).toBe(true);
+    timers.shift()!();
+    await vi.waitFor(() => expect(sealed.plaintextPending()).toBe(false));
+    expect(decryptSnapshot(k, 'scope', values.get('scope')!)).toBe('{"legacy":true}');
+  });
+  it('never lets a retry replace a newer save', async () => {
+    const { storage, values } = memoryStorage({ scope: '{"legacy":true}' });
+    vi.mocked(storage.setItem).mockRejectedValueOnce(new Error('disk full'));
+    const timers: (() => void)[] = [];
+    const k = key();
+    const sealed = createEncryptedSnapshotStorage(storage, async () => k, random, { retryDelaysMs: [1], schedule: (run) => { timers.push(run); } });
+    await sealed.getItem('scope');
+    await sealed.setItem('scope', '{"newer":true}');
+    expect(sealed.plaintextPending()).toBe(false);
+    timers.shift()?.();
+    await new Promise((r) => setTimeout(r, 10));
+    expect(decryptSnapshot(k, 'scope', values.get('scope')!)).toBe('{"newer":true}');
+  });
+  it('stops retrying after its last delay', async () => {
+    const { storage } = memoryStorage({ scope: '{"legacy":true}' });
+    vi.mocked(storage.setItem).mockRejectedValue(new Error('disk full'));
+    const timers: (() => void)[] = [];
+    const sealed = createEncryptedSnapshotStorage(storage, async () => key(), random, { retryDelaysMs: [1, 1], schedule: (run) => { timers.push(run); } });
+    expect(await sealed.getItem('scope')).toBe('{"legacy":true}');
+    timers.shift()!();
+    await vi.waitFor(() => expect(timers).toHaveLength(1));
+    timers.shift()!();
+    await new Promise((r) => setTimeout(r, 10));
+    expect(timers).toHaveLength(0);
+    expect(sealed.plaintextPending()).toBe(true);
   });
   it('fails closed without overwriting data it cannot open', async () => {
     const original = encryptSnapshot(key(), GUEST_SNAPSHOT_KEY, '{"adultConfirmed":true}', random);
