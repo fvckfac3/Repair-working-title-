@@ -1,0 +1,53 @@
+id: arrel-conv-responsibility
+module: addiction-and-recovery
+type: conversation
+title: Negotiating one practical responsibility
+summary: Discuss a shared task and backup plan, with room for either person to decline.
+minutes: 15
+mode: together
+intensity: deep
+intro: >-
+  Use only if both people freely consent to this discussion, can participate without fear, and want
+  to address a practical task. Consent is freely revocable at any time, without punishment or
+  explanation. Do not use this guide where fear, abuse, coercion, violence or monitoring exists;
+  consider individual support from a local domestic abuse specialist using a safer device. If
+  either cannot participate freely, postpone or stop. The guide cannot establish safety or diagnose
+  substance use. Progress may be visible on this device to someone with access.
+groundRules:
+  - Either person can refuse the conversation, skip a prompt, pause, or end it at any time, without pressure or retaliation.
+  - Discuss a concrete task rather than demand disclosure, proof of treatment, tests, passwords, tracking, or a promise to change use.
+  - A proposed agreement requires each person's voluntary yes; a no or no agreement is acceptable.
+phases:
+  - id: consent
+    title: Check willingness and choose one task
+    kind: prep
+    prompts:
+      - Are both freely willing to discuss a single practical responsibility now? If not, stop. Either can withdraw consent later without explanation.
+      - Choose a non-abusive, specific task, such as arranging a meal or a ride. Neither person has to explain a medical or recovery history.
+  - id: impact
+    title: Partner A describes the task
+    kind: turn
+    speaker: A
+    prompts:
+      - What needs to happen, by when, and how has a disruption affected you? Describe the task without guessing the other person's condition.
+    listenerPrompts:
+      - Summarize the practical need and ask whether you understood. Do not argue about a diagnosis or demand details.
+  - id: capacity
+    title: Partner B describes capacity
+    kind: turn
+    speaker: B
+    prompts:
+      - What can you realistically offer, if anything? What time, access, cost, disability, or other constraint matters to you?
+    listenerPrompts:
+      - Listen to the limits as well as the offer. Do not treat an offer as a promise to change substance use.
+  - id: plan
+    title: Consider a bounded plan
+    kind: together
+    prompts:
+      - If both want to, name who voluntarily handles which task, the time, and an available backup. Check the backup's availability rather than assuming it.
+      - Discuss what either person can do if the plan changes, without threats or monitoring. If there is no agreement, each may consider individual support or their own alternatives.
+  - id: close
+    title: Choose whether to review
+    kind: close
+    prompts:
+      - Is there an optional time to review the task, or would you rather stop here? Either may change or end participation; no one must disclose a treatment or recovery history.

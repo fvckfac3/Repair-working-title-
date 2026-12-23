@@ -27,7 +27,7 @@ function standardAssessmentIntro(intro: string): string {
   if (!/\bunencrypted\b|\bwithout (?:an app lock or )?encryption\b/i.test(intro)) {
     additions.push('Results are stored unencrypted.');
   }
-  additions.push('There are no separate partner accounts or partner sharing.');
+  additions.push('Assessment results are not sent to a partner.');
   return [intro, ...additions].join('\n\n');
 }
 

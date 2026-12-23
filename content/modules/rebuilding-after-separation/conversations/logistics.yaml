@@ -1,0 +1,57 @@
+id: ras-conv-logistics
+module: rebuilding-after-separation
+type: conversation
+title: A limited logistics conversation
+summary: If both freely choose, discuss one practical issue without making it a relationship discussion.
+minutes: 15
+mode: together
+intensity: deep
+intro: >-
+  This guide is only for people who have freely chosen to talk; no one needs to initiate contact
+  to use it. Do not use or recommend this conversation where fear, abuse, coercion, violence, or
+  monitoring is present. Consider individual support from a local domestic abuse specialist via a
+  safer device instead. Respect any applicable contact restrictions and seek independent local
+  professional information if unsure; this is not legal or safety advice. Activity details and
+  responses may be visible to someone with access to this device. Either person may decline or
+  withdraw consent, skip, pause, or end at any time for any reason, without having to explain.
+groundRules:
+  - Both people must freely consent to this specific conversation, and either may revoke consent at any moment. A previous yes or practical need is not ongoing consent.
+  - Keep to one mutually chosen practical topic. Do not use the discussion to pressure for intimacy, a relationship decision, or more contact.
+  - Do not threaten, interrogate, punish a refusal, demand private information, or ask a child or dependent to carry messages.
+  - If talking is unwanted or not appropriate, stop rather than negotiate consent; an independent service or professional may help with practical questions.
+phases:
+  - id: consent
+    title: Choose whether and what to discuss
+    kind: prep
+    prompts:
+      - Is each person freely willing to discuss one practical issue now? Either can say no or stop later without explanation; if either does, do not proceed.
+      - If both agree, choose a topic and a short time limit. Agree on any accessibility or language support both freely choose; do not assume a third party can keep information confidential.
+  - id: first-view
+    title: Person A names the practical need
+    kind: turn
+    speaker: A
+    prompts:
+      - What is the one practical issue, what is time-sensitive, and what information would help? Share only what you choose.
+    listenerPrompts:
+      - Listen without asking for private details. If willing, reflect the practical question rather than interpreting motives.
+    seconds: 120
+  - id: second-view
+    title: Person B names their practical need
+    kind: turn
+    speaker: B
+    prompts:
+      - What do you see as the practical issue or constraint? What can you discuss, and what would you rather not discuss?
+    listenerPrompts:
+      - Listen without correction or pressure. A different view is not permission to argue about the relationship.
+    seconds: 120
+  - id: options
+    title: Consider an option only if both wish
+    kind: together
+    prompts:
+      - If both still consent, identify a concrete option, who would choose to do what, and any unanswered question. Either can decline; silence is not agreement.
+      - If no agreement is reached, name that without blame. You can seek independent information about applicable arrangements rather than forcing a decision here.
+  - id: close
+    title: End without extending the scope
+    kind: close
+    prompts:
+      - If both wish, state only what was voluntarily agreed, any unresolved question, and whether either wants a further discussion. No future conversation or relationship decision is owed.

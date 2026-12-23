@@ -34,3 +34,5 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y postgresql-16
       - name: Migrations + RLS tests
         run: PATH="/usr/lib/postgresql/16/bin:$PATH" bash supabase/tests/run.sh
+      - name: Account, consent and deletion regressions
+        run: PATH="/usr/lib/postgresql/16/bin:$PATH" bash supabase/tests/run_account_count.sh

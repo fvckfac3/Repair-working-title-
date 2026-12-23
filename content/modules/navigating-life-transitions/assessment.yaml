@@ -1,0 +1,108 @@
+id: nlt-assessment-transition-needs
+module: navigating-life-transitions
+type: assessment
+kind: standard
+title: Transition needs check
+summary: Notice possible pressures around tasks, capacity, support, and making space for change.
+minutes: 6
+mode: solo
+intensity: deep
+intro: >-
+  Think of one change that matters to you, or several if they overlap, during the past two weeks
+  or the nearest relevant two-week period. It need not be a change shared with a partner. These
+  original questions are for education and reflection, not a validated measure, diagnosis, or
+  safety screen. Scores and cutoffs are illustrative; they cannot judge your relationship or tell
+  you what to do. You may skip any question that does not fit or stop at any time. A skipped
+  question means no overall band or activity suggestions. Results may be saved on this device,
+  where someone with access could see them; consider a safer device or skip the check. If fear,
+  abuse, coercion, violence, or monitoring exists, avoid joint activities and consider individual
+  support from a local domestic abuse specialist using a safer device if possible.
+scale:
+  min: 0
+  max: 4
+  labels:
+    - Never
+    - Rarely
+    - Sometimes
+    - Often
+    - Almost always
+subscales:
+  - id: task-load
+    label: Practical load
+    description: Pressure from tasks and coordination during the change.
+    threshold: 50
+    sensitive: true
+    recommend:
+      - nlt-lesson-load
+      - nlt-ex-load-map
+  - id: capacity
+    label: Changing capacity
+    description: Difficulty making plans fit changing time, energy, or circumstances.
+    threshold: 50
+    sensitive: true
+    recommend:
+      - nlt-lesson-capacity
+      - nlt-ex-flex-plan
+  - id: support-access
+    label: Access to support
+    description: Barriers to finding support that fits your situation.
+    threshold: 50
+    sensitive: true
+    recommend:
+      - nlt-lesson-support
+      - nlt-ex-support-request
+  - id: meaning-space
+    label: Space for what changed
+    description: Difficulty finding the space you want for feelings or meaning.
+    threshold: 50
+    sensitive: true
+    recommend:
+      - nlt-lesson-grief
+      - nlt-journal-change
+items:
+  - id: load-1
+    subscale: task-load
+    text: I had more practical tasks than I could reasonably manage.
+  - id: load-2
+    subscale: task-load
+    text: Planning, coordinating, or following up took time or energy I could not spare.
+  - id: capacity-1
+    subscale: capacity
+    text: Unexpected changes made it hard to protect time for basic needs or rest.
+  - id: capacity-2
+    subscale: capacity
+    text: It was difficult to adjust plans when my time, health, energy, or circumstances changed.
+  - id: support-1
+    subscale: support-access
+    text: I wanted support but was unsure whom to ask or where to look.
+  - id: support-2
+    subscale: support-access
+    text: Support I needed was unavailable, inaccessible, unaffordable, or did not fit my needs.
+  - id: meaning-1
+    subscale: meaning-space
+    text: I wanted space for my feelings about the change but could not find it.
+  - id: meaning-2
+    subscale: meaning-space
+    text: I wanted to acknowledge something important that changed or was lost but found that difficult.
+bands:
+  - id: lower
+    label: Fewer pressures reported on these questions
+    min: 0
+    narrative: >-
+      Your answers indicate fewer pressures on these particular questions. That does not mean
+      everything is manageable or that you should avoid asking for support. Choose any material
+      that fits, or stop here.
+  - id: middle
+    label: Some pressures may need attention
+    min: 35
+    narrative: >-
+      Your answers suggest some of these pressures are present. You might choose one practical
+      issue or support option to explore, without needing to address the whole transition at once.
+  - id: higher
+    label: Consider more support or fewer demands
+    min: 65
+    narrative: >-
+      Your answers suggest several pressures on these questions. If useful and accessible, consider
+      individual support from a qualified professional, community service, or trusted person. A
+      score is not a diagnosis or a measure of safety, and no particular action is required.
+gapThreshold: 25

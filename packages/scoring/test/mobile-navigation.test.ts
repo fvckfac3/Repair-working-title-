@@ -11,6 +11,7 @@ import { createLocalSnapshotStore } from '../../../apps/mobile/src/state/persist
 const navigation = vi.hoisted(() => ({
   route: { name: '(tabs)', params: {} as Record<string, string> },
   store: {} as Record<string, unknown>,
+  auth: { recoveryPending: false, deletionResult: null as string | null },
   guard: undefined as boolean | undefined,
   redirect: undefined as string | undefined,
   mounted: [] as string[],
@@ -39,6 +40,11 @@ vi.mock('react-native', async () => {
 vi.mock('../../../apps/mobile/src/state/store', () => ({
   StoreProvider: ({ children }: { children: React.ReactNode }) => children,
   useStore: () => navigation.store,
+}));
+
+vi.mock('../../../apps/mobile/src/auth/context', () => ({
+  AuthProvider: ({ children }: { children: React.ReactNode }) => children,
+  useAuth: () => navigation.auth,
 }));
 
 vi.mock('../../../apps/mobile/src/components/themed-text', async () => {
@@ -113,7 +119,7 @@ function render(route: string, state = initialState, status = 'loading', params:
 }
 
 describe('cold-start root navigation', () => {
-  beforeEach(() => { vi.stubGlobal('__DEV__', true); navigation.push.mockReset(); });
+  beforeEach(() => { vi.stubGlobal('__DEV__', true); navigation.push.mockReset(); navigation.auth = { recoveryPending: false, deletionResult: null }; });
 
   it.each([
     ['module/[slug]', { slug: 'calming-the-storm', from: 'link' }],
@@ -136,6 +142,23 @@ describe('cold-start root navigation', () => {
     for (const status of ['loading', 'read-error']) {
       expect(render('safety', initialState, status)).toContain('Support resources');
       expect(navigation.mounted).toEqual(['safety']);
+    }
+  });
+
+  it('keeps account recovery and deletion notices visible and account routes usable during read errors', () => {
+    for (const auth of [
+      { recoveryPending: true, deletionResult: null },
+      { recoveryPending: false, deletionResult: 'confirmed' },
+    ]) {
+      navigation.auth = auth;
+      const output = render('safety', initialState, 'read-error');
+      expect(output).toContain('An account action needs your attention.');
+      expect(output).toContain('Review account options');
+      expect(output).toContain('Support resources');
+      for (const route of ['auth/index', 'auth/delete']) {
+        expect(render(route, initialState, 'read-error')).toContain(`Content ${route}`);
+        expect(navigation.mounted).toEqual([route]);
+      }
     }
   });
 
@@ -226,12 +249,13 @@ describe('hydration decision policy', () => {
     });
   });
 
-  it('keeps only support renderable during a read, including implicit routes', () => {
-    for (const name of ['(tabs)', 'module/[slug]', 'activity/[id]', '+not-found']) {
+  it('keeps support and account management renderable during a read', () => {
+    for (const name of ['(tabs)', 'module/[slug]', 'activity/[id]', 'insights', 'couple/index', '+not-found']) {
       expect(deferRootScreen(true, name)).toBe(true);
       expect(deferRootScreen(false, name)).toBe(false);
     }
     expect(deferRootScreen(true, 'safety')).toBe(false);
+    expect(deferRootScreen(true, 'auth/index')).toBe(false);
   });
 
   it('continues to route the safety check through the activity screen after a read', () => {

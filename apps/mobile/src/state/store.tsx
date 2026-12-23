@@ -1,33 +1,55 @@
 /** Local state is stored in unencrypted AsyncStorage; this is not an app lock. */
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { createContext, useContext, useEffect, useState, useSyncExternalStore, type ReactNode } from 'react';
+import { createContext, useContext, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 
-import { createLocalSnapshotStore } from './persistence';
+import { useAuth } from '../auth/context';
+import { initialState } from './model';
+import { createAccountSnapshotStore, createLocalSnapshotStore, snapshotScopeForAuth } from './persistence';
 
 export { initialState, latestResult, reducer } from './model';
 export type { AppState, Checkin, JournalEntry, Progress, StoredResult, Visibility } from './model';
 
-const STORAGE_KEY = 'repair/state/v1';
 type LocalStore = ReturnType<typeof createLocalSnapshotStore>;
 type StoreContextValue = ReturnType<LocalStore['getSnapshot']> & Pick<LocalStore, 'dispatch' | 'retryStorage' | 'deleteLocalSnapshot' | 'clearDeletionResult'>;
-
 const StoreContext = createContext<StoreContextValue | null>(null);
+const blocked: ReturnType<LocalStore['getSnapshot']> = { state: initialState, storageStatus: 'loading', deleting: false, deletionResult: 'idle' };
 
+/** AuthProvider must be mounted above this single StoreProvider. */
 export function StoreProvider({ children }: { children: ReactNode }) {
-  const [store] = useState(() => createLocalSnapshotStore({
-    read: () => AsyncStorage.getItem(STORAGE_KEY),
-    write: (snapshot) => AsyncStorage.setItem(STORAGE_KEY, snapshot),
-    remove: () => AsyncStorage.removeItem(STORAGE_KEY),
-  }));
-  const snapshot = useSyncExternalStore(store.subscribe, store.getSnapshot, store.getSnapshot);
+  const auth = useAuth();
+  const scope = snapshotScopeForAuth(auth);
+  // Use the stable AsyncStorage adapter itself: IO barriers survive remounts.
+  const [store] = useState(() => createAccountSnapshotStore(AsyncStorage));
+  const selected = useSyncExternalStore(store.subscribe, store.getSnapshot, store.getSnapshot);
+  // A previously captured callback must not operate after the auth render changed,
+  // even before the layout effect selects the new namespace.
+  const renderedScope = useRef(scope);
+  // An interrupted render can only disable old callbacks, never authorize a new identity.
+  // eslint-disable-next-line react-hooks/refs
+  renderedScope.current = scope;
 
-  useEffect(() => {
-    store.start();
-    return store.stop;
-  }, [store]);
+  useLayoutEffect(() => {
+    store.select(scope);
+    return () => store.deactivate();
+  }, [store, scope]);
 
-  const value = { ...snapshot, dispatch: store.dispatch, retryStorage: store.retryStorage, deleteLocalSnapshot: store.deleteLocalSnapshot, clearDeletionResult: store.clearDeletionResult };
-  return <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;
+  // Never show the prior identity during the render before the effect runs.
+  const matches = scope !== null && selected.scope === scope;
+  const generation = matches ? selected.generation : -1;
+  const allowed = () => scope !== null && renderedScope.current === scope && generation !== -1;
+  const value: StoreContextValue = {
+    ...(matches ? selected.snapshot : blocked),
+    dispatch: (action) => { if (allowed()) store.dispatch(generation, action); },
+    retryStorage: () => { if (allowed()) store.retryStorage(generation); },
+    clearDeletionResult: () => { if (allowed()) store.clearDeletionResult(generation); },
+    deleteLocalSnapshot: () => allowed()
+      ? store.deleteLocalSnapshot(generation)
+      : Promise.reject(new Error('Snapshot identity is not ready')),
+  };
+
+  // Remount screens on identity changes, including support: their component-local
+  // drafts and deletion confirmations must not carry across accounts.
+  return <StoreContext.Provider key={scope ?? 'identity-pending'} value={value}>{children}</StoreContext.Provider>;
 }
 
 export function useStore() {

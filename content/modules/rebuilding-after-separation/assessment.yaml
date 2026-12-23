@@ -1,0 +1,108 @@
+id: ras-assessment-check-in
+module: rebuilding-after-separation
+type: assessment
+title: A personal separation check-in
+summary: Notice where clarity, boundaries, practical questions, or support may need attention.
+minutes: 6
+mode: solo
+intensity: deep
+kind: standard
+intro: >-
+  Think about the last two weeks, or another recent period that fits your situation. This original
+  educational reflection is not a validated assessment, diagnosis, or safety screen; its scores
+  and illustrative cutoffs cannot decide whether you should reconnect or remain separated. Skip
+  any item or stop at any time. If an item is skipped, no overall band or suggestions are shown.
+  Results saved in the app are stored on this device without an app lock and may be seen by someone
+  with access. If using this device could expose you to monitoring, consider not entering answers.
+  If fear, abuse, coercion, violence, or monitoring is present, do not use joint guides; consider
+  individual support from a local domestic abuse specialist using a safer device. If in immediate
+  danger, contact local emergency services if safe to do so.
+scale:
+  min: 0
+  max: 4
+  labels:
+    - Never
+    - Rarely
+    - Sometimes
+    - Often
+    - Almost always
+subscales:
+  - id: inner-footing
+    label: Naming my needs
+    description: How difficult it feels to notice your own needs during the transition.
+    threshold: 50
+    recommend:
+      - ras-lesson-footing
+      - ras-ex-paths
+    sensitive: true
+  - id: boundaries
+    label: Boundaries and choices
+    description: How difficult it feels to identify limits and responses within your control.
+    threshold: 50
+    recommend:
+      - ras-lesson-boundaries
+      - ras-ex-boundary-map
+    sensitive: true
+  - id: practical-load
+    label: Practical questions
+    description: The weight of unanswered practical questions, without judging resources or circumstances.
+    threshold: 50
+    recommend:
+      - ras-lesson-support
+      - ras-ex-support-map
+    sensitive: true
+  - id: support-space
+    label: Space for support
+    description: Difficulty finding chosen, independent support or time to consider options.
+    threshold: 50
+    recommend:
+      - ras-lesson-support
+      - ras-ex-paths
+    sensitive: true
+items:
+  - id: needs-1
+    subscale: inner-footing
+    text: I find it hard to distinguish what I want from what others expect of me.
+  - id: needs-2
+    subscale: inner-footing
+    text: Mixed feelings make it difficult to name even one need for the near future.
+  - id: boundaries-1
+    subscale: boundaries
+    text: I am unsure which kinds of contact or information-sharing I want to limit.
+  - id: boundaries-2
+    subscale: boundaries
+    text: I find it hard to identify a response that is within my control when a limit is crossed.
+  - id: practical-1
+    subscale: practical-load
+    text: Unanswered questions about daily living, money, care, or work feel hard to sort.
+  - id: practical-2
+    subscale: practical-load
+    text: I am unsure where to start looking for information or practical help that fits my situation.
+  - id: support-1
+    subscale: support-space
+    text: It is difficult to find a person or service I would choose for support without pressure to choose a path.
+  - id: support-2
+    subscale: support-space
+    text: I have too little time or space to consider what I need, even without reaching a decision.
+bands:
+  - id: fewer-barriers
+    label: Fewer barriers reported here
+    min: 0
+    narrative: >-
+      Your answers suggest fewer difficulties on these particular prompts. This does not establish
+      safety or indicate that either separation or reconnection is the right choice. You can still
+      seek support or choose any activity.
+  - id: some-barriers
+    label: Some areas may need room
+    min: 35
+    narrative: >-
+      Your answers suggest some parts of this transition feel difficult. A suggested solo activity
+      or independent support may help you sort one need; there is no required outcome or deadline.
+  - id: more-barriers
+    label: More areas may need support
+    min: 65
+    narrative: >-
+      Your answers suggest several difficulties on these prompts. Consider choosing one small area
+      or seeking individual support suited to your circumstances. This score is not a diagnosis or
+      a measure of safety and cannot determine your relationship choices.
+gapThreshold: 25

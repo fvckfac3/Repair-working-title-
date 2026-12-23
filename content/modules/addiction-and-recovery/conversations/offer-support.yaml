@@ -1,0 +1,55 @@
+id: arrel-conv-offer-support
+module: addiction-and-recovery
+type: conversation
+title: Asking what support is wanted
+summary: Explore a specific offer of support without requesting a history or a promise.
+minutes: 15
+mode: together
+intensity: deep
+intro: >-
+  Use this guide only if both people freely consent to talk and can continue to choose whether to
+  participate. Consent is freely revocable at any time, without punishment or explanation. Do not
+  use this guide where fear, abuse, coercion, violence or monitoring exists; consider individual
+  support from a local domestic abuse specialist using a safer device. If either cannot participate
+  freely, postpone or stop. This guide does not assess substance use or replace individualized
+  professional care. Its progress may be visible on this device to someone with access.
+groundRules:
+  - Either person may decline, pass, pause, or end at any time; agreement to start is not agreement to continue or disclose.
+  - Do not demand a diagnosis, treatment history, test results, private notes, access to a device, or a promise of sobriety.
+  - Speak about what you want or can offer; accept no without argument, retaliation, or pressure.
+phases:
+  - id: consent
+    title: Choose whether and what to discuss
+    kind: prep
+    prompts:
+      - Are both freely willing to talk now about one kind of support? A no, silence, pause, or change of mind means stop or skip without pressure.
+      - Choose a time and topic; neither needs to explain their substance use, recovery choices, or reasons for declining.
+  - id: wants
+    title: Partner A names an optional need
+    kind: turn
+    speaker: A
+    prompts:
+      - Would you like listening, practical help, help finding information, or no help on this topic? You may pass or name a different need.
+      - What would make that offer useful or unwelcome, if anything you choose to say?
+    listenerPrompts:
+      - Reflect only what you heard, then ask whether your understanding is right. Do not ask for proof or a history.
+  - id: offer
+    title: Partner B names an optional offer
+    kind: turn
+    speaker: B
+    prompts:
+      - What support, if any, can you realistically offer, and what limit do you need to respect for yourself?
+      - You may decline to offer something or ask for support yourself; do not make a promise you cannot control.
+    listenerPrompts:
+      - Listen without treating an offer as an obligation. You may accept, change, or decline it.
+  - id: specific
+    title: Clarify one offer, if both wish
+    kind: together
+    prompts:
+      - If both agree, specify one small action, who chooses to do it, and when it would be useful. For example, share a public service contact only if requested.
+      - Ask whether either wants a check-in later; either may change their mind or stop the offer. No agreement is also a valid outcome.
+  - id: close
+    title: End without a report
+    kind: close
+    prompts:
+      - Name any action each freely chose, or simply thank each other and stop. Neither owes an update, private information, or another conversation.

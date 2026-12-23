@@ -1,0 +1,52 @@
+id: nlt-ex-load-map
+module: navigating-life-transitions
+type: exercise
+title: Map the load without assigning blame
+summary: Identify one transition's visible and invisible demands and a possible source of relief.
+minutes: 12
+mode: solo
+intensity: deep
+intro: >-
+  Use this alone for a transition affecting you; it does not need to be shared with anyone. You
+  may think through each step without typing, skip any step, or stop. Responses and drafts are
+  stored on this device as you work and may be visible to someone with access. Use broad terms,
+  another safer method, or do not record anything if the device may be monitored. The map does
+  not assess safety or obligate anyone to explain their circumstances.
+steps:
+  - id: choose-change
+    kind: text
+    prompt: What change do you want to consider, and what period is useful to look at, such as the next week?
+    help: >-
+      A broad phrase such as “new care schedule” is enough; do not include names, diagnoses, or
+      other details you do not want on this device.
+    alwaysPrivate: true
+  - id: list-work
+    kind: list
+    prompt: List the recurring tasks and less visible work you notice, including planning, waiting, follow-up, and recovery where relevant.
+    help: >-
+      For example, a clinic visit might involve booking, travel, paperwork, and arranging time off;
+      a job search might include applications and benefits calls.
+    alwaysPrivate: true
+  - id: notice-cost
+    kind: text
+    prompt: For one or two items, note who currently does or coordinates each task, roughly how often, and any time, money, physical, or emotional cost.
+    help: Include work you do yourself and costs that are hard to count. If unknown, write “unknown” rather than guessing about another person.
+    alwaysPrivate: true
+  - id: sort
+    kind: text
+    prompt: Which items must be addressed soon, which could be simplified or postponed, and which need qualified advice before changing?
+    help: Do not postpone necessary care based on this worksheet; ask an appropriate professional when unsure.
+    alwaysPrivate: true
+  - id: possible-relief
+    kind: text
+    prompt: Choose one demand and name a possible reduction, willing helper, or outside service to explore. What barrier might make that option unavailable?
+    help: A helper has not agreed until asked and may decline. You are not obligated to organize everyone else's contribution.
+    alwaysPrivate: true
+  - id: next-step
+    kind: text
+    prompt: If useful, choose one action you control and a time to reconsider it, or choose to wait.
+    help: An action might be checking a local caregiver service, simplifying a meal, or asking a trusted person whether they can listen.
+    alwaysPrivate: true
+outro: >-
+  A map is a snapshot, not proof of fault or a demand for an equal split. You decide whether to
+  use it, keep it to yourself, seek individual support, or do nothing further.

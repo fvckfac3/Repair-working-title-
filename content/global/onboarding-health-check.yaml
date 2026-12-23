@@ -15,8 +15,8 @@ intro: >-
   recommendations will be available from it. You can still browse the library
   for appropriate activities when available, subject to safety and entry
   requirements. Results are stored on this device without an app lock or
-  encryption; anyone with access may see them. Partner accounts and result
-  sharing are not available yet.
+  encryption; anyone with access may see them. Assessment results are not
+  sent to a partner.
 scale:
   min: 0
   max: 4

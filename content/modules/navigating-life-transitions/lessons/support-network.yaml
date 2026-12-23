@@ -1,0 +1,47 @@
+id: nlt-lesson-support
+module: navigating-life-transitions
+type: lesson
+title: Build support beyond the couple
+summary: Identify different sources of support without assuming a partner, family, or services are available.
+minutes: 6
+mode: solo
+intensity: deep
+cards:
+  - heading: Different needs call for different people
+    body: >-
+      A trusted friend might listen, a neighbor might be willing to collect groceries, and a local
+      caregiver organization might explain respite options. Someone facing job loss may want a
+      worker-support or benefits service; someone managing illness may want a clinician or patient
+      advocate. These are possibilities, not promises of availability.
+  - heading: Ask whether support fits
+    body: >-
+      Consider cost, transportation, language or interpretation, accessibility, opening hours,
+      immigration or benefit concerns, cultural fit, and whether a person can receive help without
+      unwanted disclosure. If one source cannot help, that is not evidence that you asked badly.
+      Local rules and resources vary; a qualified local service can explain applicable options.
+  - heading: Make a request small and specific
+    body: >-
+      If you choose to ask, try “Could you pick up groceries on Thursday, or is that not possible?”
+      Offer a genuine way to say no, confirm the details, and avoid sharing someone else's health
+      or personal information without their permission. You can request listening rather than advice.
+  - heading: People giving care need support too
+    body: >-
+      Someone providing care can need rest, practical relief, income advice, or their own counseling.
+      The person receiving care also has their own needs and choices. Individual support is not a
+      verdict on the relationship and does not require a partner to participate or agree.
+  - heading: Choose support with your circumstances in mind
+    body: >-
+      Some people rely on chosen family, neighbors, faith communities, or mutual aid rather than
+      relatives; others prefer confidential professional advice. If fear, abuse, coercion, violence,
+      or monitoring exists, do not use joint activities. Consider a local domestic abuse specialist
+      individually from a safer device if possible; emergency services may be an option for immediate
+      danger where safe and appropriate.
+takeaway:
+  question: What makes a support request more workable and respectful?
+  options:
+    - Assume a relative can help and share another person's diagnosis to persuade them.
+    - Name a specific request, allow a genuine no, and check whether the option is accessible.
+    - Treat the first refusal as proof that no help exists.
+  answer: 1
+  explanation: A clear, voluntary request respects both people's limits and can be adapted to access needs.
+sources: []

@@ -1,0 +1,60 @@
+id: ras-ex-paths
+module: rebuilding-after-separation
+type: exercise
+title: Comparing two paths without a deadline
+summary: Explore continued separation and possible reconnection alongside uncertainty, without having to decide.
+minutes: 12
+mode: solo
+intensity: deep
+intro: >-
+  This is an individual thought exercise, not a decision tool or a request to contact anyone.
+  Reconnection is optional and would require each person's freely revocable consent; continued
+  separation and not knowing are also valid. Responses may be stored on this device and visible to
+  someone with access. Consider answering silently or using general language; skip or stop at any
+  time. Where fear, abuse, coercion, violence, or monitoring is present, do not use joint guides or
+  test contact; consider individual local domestic abuse support from a safer device instead.
+steps:
+  - id: values
+    kind: list
+    prompt: >-
+      Name up to three things that matter to you during this transition, such as rest, autonomy,
+      dependable care, belonging, or financial stability. Use your own words and omit any that do not fit.
+    alwaysPrivate: true
+  - id: apart
+    kind: text
+    prompt: >-
+      Imagine continuing separation for a period you choose. What might support one of your values?
+      What practical or emotional question would remain? You need not predict the entire future.
+    alwaysPrivate: true
+  - id: reconnect
+    kind: text
+    prompt: >-
+      If considering reconnection is relevant to you, what specific conditions would matter to you,
+      and what is uncertain or outside your control? Skip this step if reconnection is unwanted,
+      unsafe to consider, or simply not relevant.
+    alwaysPrivate: true
+  - id: unknown
+    kind: text
+    prompt: >-
+      Imagine staying undecided for now. What would give you more room or information? What, if
+      anything, still needs attention regardless of a relationship decision?
+    alwaysPrivate: true
+  - id: independent
+    kind: text
+    prompt: >-
+      Identify one question for an independent professional, community service, or trusted person
+      who will not choose for you. Consider accessibility and whether that person respects your
+      identity and your wish not to share details.
+    alwaysPrivate: true
+  - id: choice
+    kind: choice
+    prompt: What would you prefer to do next, if anything?
+    options:
+      - Continue separation and focus on an individual need
+      - Consider reconnection privately without initiating contact
+      - Gather information independently or take more time
+      - Stop this reflection without a next step
+    alwaysPrivate: true
+outro: >-
+  This comparison does not forecast outcomes or make a path safe. You may revisit, change your
+  mind, or leave it unfinished without explaining your reasoning to anyone.

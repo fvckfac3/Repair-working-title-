@@ -1,0 +1,61 @@
+id: nlt-conv-practical-task
+module: navigating-life-transitions
+type: conversation
+title: Negotiate one practical task
+summary: If both freely want to, discuss one task's full workload and an optional, revisable arrangement.
+minutes: 15
+mode: together
+intensity: deep
+intro: >-
+  This optional guide is for two people who freely want to discuss one practical demand. The
+  transition may affect only one of you, and neither owes the other private medical or financial
+  details. Do not use this guide together where fear, abuse, coercion, violence, or monitoring
+  exists. Consider individual support from a local domestic abuse specialist using a safer device
+  if possible. Freely given consent must be ongoing and may be revoked at any time: either person
+  can decline, pass, pause, or end without having to explain or resume. This guide cannot determine
+  safety. Its progress may be visible to someone with access to this device.
+groundRules:
+  - Both must freely agree to participate now; either can withdraw consent, skip, pause, or stop at any time without pressure or punishment.
+  - Discuss one task, not a verdict on the relationship. Do not demand private notes, diagnoses, account details, or assessment results.
+  - Recognize hidden coordination and unequal capacity. No one is required to accept a task, share care details, or organize another person's contribution.
+  - Respect the affected person's decisions about their own body, care, and disclosures. Only commit for yourself; outside helpers must agree for themselves.
+phases:
+  - id: consent-and-scope
+    title: Choose the task and check consent
+    kind: prep
+    prompts:
+      - Is each person freely willing to discuss one specific task now? “No,” “not now,” and stopping later are all acceptable; do not proceed unless both freely choose to.
+      - Choose one bounded task and a period, such as arranging transport for one appointment this week. Avoid details the affected person does not want disclosed.
+  - id: first-perspective
+    title: Person A describes the work
+    kind: turn
+    speaker: A
+    prompts:
+      - What does this task involve before, during, and after it? What time, energy, costs, or constraints would you like the other person to know about?
+      - Is there anything you are not willing or able to take on? You may pass.
+    listenerPrompts:
+      - Reflect one part you heard and ask if you understood. Do not interrupt, correct, or ask for private evidence.
+    seconds: 120
+  - id: second-perspective
+    title: Person B describes the work
+    kind: turn
+    speaker: B
+    prompts:
+      - What part of this task or its coordination do you notice, and what capacity or constraints would you like to name?
+      - Is there anything you are not willing or able to take on? You may pass.
+    listenerPrompts:
+      - Reflect one part you heard and ask if you understood. Avoid treating a limit as a failure of care.
+    seconds: 120
+  - id: possible-arrangement
+    title: Explore a limited arrangement
+    kind: together
+    prompts:
+      - If both still want to continue, can the task be simplified, postponed where appropriate, or taken on by someone who freely agrees? Include remembering, coordination, and follow-up, not only the visible task.
+      - If there is agreement, state who volunteers for what, by when, and how they will communicate if they cannot do it. Do not assign an outside helper without asking them.
+      - If no arrangement works, name an individual or local service each may choose to explore; no agreement is a valid outcome.
+  - id: close-and-review
+    title: Close without obligation
+    kind: close
+    prompts:
+      - Would each person like an optional check-in about this one arrangement, and if so when? Either may decline or later change their mind.
+      - Identify any unresolved question without forcing a solution. No one needs to share notes or continue the conversation.

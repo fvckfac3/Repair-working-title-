@@ -1,0 +1,42 @@
+id: arrel-ex-disrupted-day
+module: addiction-and-recovery
+type: exercise
+title: Plan for a disrupted day
+summary: Identify a backup for an essential responsibility without assigning blame or policing use.
+minutes: 10
+mode: solo
+intensity: deep
+intro: >-
+  Unexpected changes can disrupt work, travel, caregiving, or other responsibilities. This solo
+  planning exercise is not a medical, child-protection, or emergency plan. Skip any step or stop.
+  Responses and drafts are stored unencrypted on this device without an app lock; anyone with access
+  may see them. If monitoring is possible, consider not recording details and use a safer device for
+  support. Where fear, abuse, coercion, violence or monitoring exists, avoid joint planning and
+  consider an individual specialist. Severe withdrawal or overdose can be a medical emergency; call
+  your local emergency number for urgent concerns and follow the dispatcher's instructions.
+steps:
+  - id: task
+    kind: text
+    prompt: Pick one essential task that can be disrupted, such as a pickup, meal, shift, or transport. What must happen and by when?
+    help: You do not need to identify another person or decide why a disruption happened.
+    alwaysPrivate: true
+  - id: limits
+    kind: text
+    prompt: What can you realistically do yourself, and what is beyond your resources, access, or capacity?
+    alwaysPrivate: true
+  - id: backup
+    kind: text
+    prompt: Name one backup that could cover the task, if available, and any cost, accessibility, language, or timing barrier.
+    help: Consider a trusted person, service, alternate route, or arranging a different time. Check availability without assuming someone has agreed.
+    alwaysPrivate: true
+  - id: if-unavailable
+    kind: text
+    prompt: If that backup is unavailable, what local service or individual support could help you explore another option?
+    help: For immediate danger or an urgent medical concern, contact local emergency services rather than relying on this worksheet.
+    alwaysPrivate: true
+  - id: review
+    kind: text
+    prompt: What one low-effort action, if any, would make the backup more workable, and when might you review it?
+    help: Examples include checking a bus schedule or asking whether a service accepts new requests; no one must disclose a recovery history.
+    alwaysPrivate: true
+outro: You may revise the plan or choose no next step. Another person's missed responsibility is not proof of a diagnosis, and a backup is not a guarantee.

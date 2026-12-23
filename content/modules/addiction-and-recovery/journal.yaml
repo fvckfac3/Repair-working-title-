@@ -1,0 +1,24 @@
+id: arrel-journal
+module: addiction-and-recovery
+type: journal
+title: What care and limits mean to me
+summary: Reflect on personal needs, support, and uncertainty without needing to share.
+minutes: 7
+mode: solo
+intensity: deep
+intro: >-
+  This is for your own reflection; you do not owe anyone your responses. Choose a prompt, use broad
+  terms, or skip the journal altogether. Drafts save automatically, and drafts and entries are
+  stored unencrypted on this device without an app lock; anyone with access may read them. If the
+  device may be monitored, consider not writing and use a safer device to seek support. If fear,
+  abuse, coercion, violence or monitoring is present, avoid joint work and consider individual
+  domestic abuse specialist support. This journal is educational, not a diagnosis or treatment;
+  qualified, individualized support may help.
+prompts:
+  - What impact on my everyday life do I want to acknowledge, without deciding what label fits anyone?
+  - What kind of support feels welcome to me, and what kind feels like too much or not enough?
+  - What action is within my control, and which responsibility belongs to someone else?
+  - What practical or cultural ties, resources, or barriers shape my available choices?
+  - What am I allowed to keep to myself, and what would help me find support without sharing more than I choose?
+  - If a plan changes, what would I want to remember about my needs, dignity, and options?
+  - What uncertainty can remain unanswered today, and what small step or pause would be kind to me?

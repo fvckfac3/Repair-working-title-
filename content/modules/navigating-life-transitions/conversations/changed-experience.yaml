@@ -1,0 +1,60 @@
+id: nlt-conv-changed-experience
+module: navigating-life-transitions
+type: conversation
+title: Make room for a changed experience
+summary: Invite each person's chosen perspective on a change without comparing grief or requiring disclosure.
+minutes: 15
+mode: together
+intensity: deep
+intro: >-
+  This optional conversation is about listening, not solving a task or agreeing on a shared story.
+  A transition may affect one person more directly, and only that person decides what to disclose.
+  Do not use this guide together where fear, abuse, coercion, violence, or monitoring exists.
+  Consider individual support from a local domestic abuse specialist using a safer device if
+  possible. Both must freely consent, and either may revoke consent at any time, pass, pause, or end
+  without pressure to explain or resume. The guide cannot determine safety; progress on this device
+  may be visible to someone with access.
+groundRules:
+  - Consent must be freely given by both and remains revocable throughout; no one must disclose, continue, or comfort the listener.
+  - Listen without comparing losses, prescribing a timeline, requiring gratitude, or treating silence as agreement.
+  - Ask before offering advice, touch, a ritual, or sharing the story with anyone else. Accept no and do not assume a request for help.
+  - A difficult transition does not excuse threats, control, or harm. Either person may seek individual support regardless of the other's choice.
+phases:
+  - id: choose-to-listen
+    title: Ask whether now is wanted
+    kind: prep
+    prompts:
+      - Are both people freely willing to listen and share only what they choose? If either declines, stop; consent can also be withdrawn after starting.
+      - Choose a broad topic or pass. Agree whether each person wants listening, a practical response, or no response; do not assume this is the same for both.
+  - id: a-speaks
+    title: Person A chooses what to share
+    kind: turn
+    speaker: A
+    prompts:
+      - What has changed for you, if anything, and what feeling or part of your former routine would you like acknowledged? You may share nothing or choose an ordinary detail.
+      - Is there a response you would welcome now, or would you rather have quiet?
+    listenerPrompts:
+      - Listen without explaining away, comparing, or asking for more detail. Reflect a few words and check whether you heard them correctly.
+    seconds: 120
+  - id: b-speaks
+    title: Person B chooses what to share
+    kind: turn
+    speaker: B
+    prompts:
+      - What has changed for you, if anything? Your experience may be different or less directly affected; you do not have to match the other person's account.
+      - Is there a response you would welcome now, or would you rather have quiet?
+    listenerPrompts:
+      - Reflect without correcting or making a promise on someone else's behalf. A pass is enough.
+    seconds: 120
+  - id: ask-and-respond
+    title: Offer only what is invited
+    kind: together
+    prompts:
+      - If both still want to continue, ask “Would listening, practical help, a meaningful practice, or space be welcome?” Accept the answer without persuasion.
+      - If a request is made, the other person may agree, suggest a different action, or decline. No one has to make the experiences equal or resolve grief.
+  - id: close
+    title: End without a conclusion
+    kind: close
+    prompts:
+      - Each may name one thing they want to carry forward, or simply stop. There is no required summary, embrace, ritual, or future conversation.
+      - Do not repeat another person's story to others without their permission. Separate individual support remains an option.

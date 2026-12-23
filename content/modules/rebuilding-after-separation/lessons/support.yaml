@@ -1,0 +1,48 @@
+id: ras-lesson-support
+module: rebuilding-after-separation
+type: lesson
+title: Making practical support less overwhelming
+summary: Sort pressing needs, information gaps, and support without prescribing a legal or financial outcome.
+minutes: 7
+mode: solo
+intensity: deep
+cards:
+  - heading: Make a small triage list
+    body: >-
+      Separation may affect housing, transport, food, work, health care, pets, money, caregiving,
+      or access to documents. You may have only some of these concerns. Pick one issue affecting
+      the next few days and one question that can wait; you do not need a complete plan today.
+  - heading: Distinguish a need from an answer
+    body: >-
+      “I need to understand my housing options” is a question, not a conclusion about a lease or
+      who must leave. Write a question you could ask an independent local housing, legal, benefits,
+      financial, or other relevant professional. Rules and resources differ; this module does not
+      give legal, financial, housing, or parenting advice.
+  - heading: Ask for a bounded kind of help
+    body: >-
+      If you have a trustworthy person, you might ask for a meal, a ride, company while making an
+      appointment, an interpreter, or help finding a service. Specify what you do not want shared
+      and ask whether they can respect that; they may not be able to promise confidentiality.
+      If informal support is not available, a local community service may be another place to ask.
+  - heading: Care responsibilities need tailored information
+    body: >-
+      If children, older relatives, disabled family members, or animals depend on you, list the
+      next concrete care need separately from relationship decisions. Avoid asking dependants to
+      carry messages or take sides. Existing arrangements and obligations vary; consult a relevant
+      independent local professional or service instead of assuming what either person may do.
+  - heading: Use discretion and individual support
+    body: >-
+      Consider whether the device or your contacts are accessible to someone else before recording
+      names, locations, finances, or plans. You can use general categories or stop. If fear, abuse,
+      coercion, violence, or monitoring is present, do not use joint guides; consider a local
+      domestic abuse specialist individually from a safer device. The specialist can help adapt
+      options to your circumstances; no app can guarantee safety.
+takeaway:
+  question: What is a useful first move when many practical questions compete for attention?
+  options:
+    - Decide every housing and financial issue before asking for help.
+    - Identify one near-term need and one question for an appropriate independent local service.
+    - Ask a child to carry an urgent message between adults.
+  answer: 1
+  explanation: A limited question can make a complex situation more manageable without presuming an answer or burdening dependants.
+sources: []

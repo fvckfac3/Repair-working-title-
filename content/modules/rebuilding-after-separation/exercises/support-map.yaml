@@ -1,0 +1,67 @@
+id: ras-ex-support-map
+module: rebuilding-after-separation
+type: exercise
+title: A practical support map
+summary: Choose a near-term need, identify an information gap, and consider a bounded request for help.
+minutes: 12
+mode: solo
+intensity: deep
+intro: >-
+  Choose a few steps rather than trying to solve everything. This is educational, not legal,
+  financial, housing, parenting, or safety advice. Responses may be stored on this device and seen
+  by someone with access; omit names, locations, account information, and plans if that could expose
+  you. Think silently, skip, or stop whenever you wish. If fear, abuse, coercion, violence, or
+  monitoring is present, avoid joint guides and consider an individual local domestic abuse
+  specialist via a safer device.
+steps:
+  - id: categories
+    kind: multi
+    prompt: Which areas need attention, if any? Choose only those relevant to your circumstances.
+    options:
+      - Food, housing, or transport
+      - Money, work, or benefits
+      - Health, medication, or access needs
+      - Care for a child, adult, or animal
+      - Documents, services, or practical arrangements
+      - Community, grief, or emotional support
+      - Another need or none today
+    alwaysPrivate: true
+  - id: urgent
+    kind: text
+    prompt: >-
+      Choose one need affecting the next few days and describe the smallest practical issue to
+      address. For example, “I need a ride to an appointment,” not “solve everything.”
+    alwaysPrivate: true
+  - id: question
+    kind: text
+    prompt: >-
+      Name one unanswered question and a type of independent local service or qualified professional
+      who could answer it. For example, ask a housing service what information you need to understand
+      your options; do not assume an outcome.
+    alwaysPrivate: true
+  - id: support
+    kind: text
+    prompt: >-
+      Is there a person or service you would choose to approach? Consider language, accessibility,
+      cost, whether they respect your choices, and what they may share. You may leave this unanswered
+      if no option comes to mind.
+    alwaysPrivate: true
+  - id: request
+    kind: text
+    prompt: >-
+      Draft a small optional request, such as “Could you help me find an interpreter?” or “Could you
+      sit with me while I make an appointment?” Include what you do not want shared, while recognizing
+      that others may not be able to promise confidentiality.
+    alwaysPrivate: true
+  - id: pace
+    kind: choice
+    prompt: Choose a next step that feels possible; waiting or stopping counts.
+    options:
+      - Rest or leave this for another time
+      - Look for independent information
+      - Ask for one specific kind of help
+      - Choose another step of my own
+    alwaysPrivate: true
+outro: >-
+  If immediate danger exists, contact local emergency services if safe to do so. Your needs and
+  available resources may change; return only if and when useful.

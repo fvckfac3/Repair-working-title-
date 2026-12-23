@@ -1,0 +1,103 @@
+id: arrel-assessment
+module: addiction-and-recovery
+type: assessment
+title: My support and boundaries check-in
+summary: Notice where boundaries, daily responsibilities, or support feel difficult for you.
+minutes: 5
+mode: solo
+intensity: deep
+kind: standard
+intro: >-
+  For the past month, think about your own life in relation to substance use or recovery, whether
+  it is your own, someone else's, or uncertain. These original educational questions are not a
+  validated measure, diagnostic screen, safety assessment, or way to judge anyone's substance use.
+  The score bands and suggestion thresholds are illustrative, not clinical. Skip any question or
+  stop; skipped answers mean no overall band or activity suggestions. Results are saved on this
+  device when you select Done or a suggestion; anyone with access may see them. If the device may be
+  monitored, consider not using it for this check. If fear, abuse, coercion, violence or monitoring
+  is present, avoid conversations together and consider individual specialist support using a safer
+  device. Severe withdrawal or overdose can be a medical emergency; seek urgent local medical help,
+  not an assessment score. Qualified, individualized support may help at any score.
+scale:
+  min: 0
+  max: 4
+  labels:
+    - Never
+    - Rarely
+    - Sometimes
+    - Often
+    - Almost always
+subscales:
+  - id: limits
+    label: Difficulty with my limits
+    description: Difficulty identifying and acting on your own boundaries.
+    threshold: 50
+    sensitive: true
+    recommend:
+      - arrel-lesson-boundaries
+      - arrel-ex-boundary
+  - id: daily-load
+    label: Disruption to daily life
+    description: Strain around practical responsibilities and backup choices.
+    threshold: 50
+    sensitive: true
+    recommend:
+      - arrel-ex-disrupted-day
+      - arrel-lesson-trust
+  - id: support
+    label: Difficulty finding support
+    description: Barriers to finding support that respects your choices.
+    threshold: 50
+    sensitive: true
+    recommend:
+      - arrel-lesson-support
+      - arrel-ex-support-map
+items:
+  - id: limits-1
+    subscale: limits
+    text: I find it hard to identify a limit that would support my own well-being.
+  - id: limits-2
+    subscale: limits
+    text: I feel unsure what action is actually within my control when a limit is crossed.
+  - id: limits-3
+    subscale: limits
+    text: It is difficult to tell the difference between offering help and taking responsibility for another person's choices.
+  - id: daily-1
+    subscale: daily-load
+    text: I am unsure how essential tasks will be covered when plans change unexpectedly.
+  - id: daily-2
+    subscale: daily-load
+    text: I am carrying more practical responsibilities than I can comfortably manage.
+  - id: daily-3
+    subscale: daily-load
+    text: I find it hard to identify a backup for a task that matters to me.
+  - id: support-1
+    subscale: support
+    text: I find it hard to identify someone I could approach for support on my own terms.
+  - id: support-2
+    subscale: support
+    text: Cost, access, language, stigma, or other barriers make it difficult to find support that fits me.
+  - id: support-3
+    subscale: support
+    text: I have trouble making room for my own needs alongside concerns about substance use or recovery.
+bands:
+  - id: fewer
+    label: Fewer difficulties reported on these questions
+    min: 0
+    narrative: >-
+      These answers suggest fewer difficulties on these particular prompts; they cannot establish
+      safety, diagnose anyone, or rule out a need for support. Choose any solo activity or none.
+  - id: some
+    label: Some areas may need attention
+    min: 35
+    narrative: >-
+      You identified difficulties in some areas. Suggested activities are optional starting points,
+      not treatment; consider individualized support that fits your circumstances.
+  - id: more
+    label: More areas may need attention
+    min: 65
+    narrative: >-
+      Your answers suggest several current difficulties. You can seek individual support from a
+      qualified professional or trusted service, regardless of anyone else's choices. No score
+      determines your next step or whether to stay in a relationship.
+gapThreshold: 25

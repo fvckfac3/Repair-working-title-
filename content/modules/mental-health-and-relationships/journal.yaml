@@ -1,0 +1,24 @@
+id: mhr-journal
+module: mental-health-and-relationships
+type: journal
+title: A note to myself about support
+summary: Choose a prompt about capacity, privacy, cultural context, or individual support.
+minutes: 7
+mode: solo
+intensity: deep
+intro: >-
+  Choose any prompt, think without writing, skip it, or stop. No partner needs to see your answer.
+  Drafts save automatically and entries are stored on this device without an app lock; anyone with
+  access may read them. If someone may monitor this device, consider not writing here and seek
+  individual support using a safer device if possible. This is educational reflection, not diagnosis,
+  treatment, or crisis care. If you may immediately harm yourself or are in immediate danger, contact
+  local emergency services or go to an emergency department if possible; for urgent distress consider
+  a local crisis service.
+prompts:
+  - What has felt different in my ordinary day lately, and which parts of the story am I unsure about?
+  - What basic need gets overlooked when my capacity is limited? What is one smaller way to respond to it?
+  - Which cultural, family, spiritual, identity, or community expectations shape how I think about asking for help? Which feel supportive, and which do not fit me?
+  - What would I choose to share, keep to myself, or leave undecided? A practical need need not become a health disclosure.
+  - Where am I taking on more than I can sustain, or expecting more from someone else than they have offered? What limit could I consider?
+  - What is one qualified individual support option I could explore, and what question about cost, access, or confidentiality would matter to me?
+  - If I do not want to act or talk today, what would respecting that choice look like?

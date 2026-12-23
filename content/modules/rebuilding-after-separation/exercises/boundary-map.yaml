@@ -1,0 +1,61 @@
+id: ras-ex-boundary-map
+module: rebuilding-after-separation
+type: exercise
+title: Your boundary and response map
+summary: Sort contact preferences and actions within your control without needing to communicate them.
+minutes: 10
+mode: solo
+intensity: deep
+intro: >-
+  Work alone and choose only what fits. You can think through steps without typing, skip any step,
+  or stop. Responses may be stored on this device and visible to someone with access; do not record
+  details if that could expose you. If fear, abuse, coercion, violence, or monitoring is present,
+  do not test a boundary with the other person or use joint guides. Consider individual help from
+  a local domestic abuse specialist using a safer device. This is educational, not a safety plan.
+steps:
+  - id: situation
+    kind: text
+    prompt: >-
+      Pick one situation relevant to you, such as a non-urgent call, a family member asking for
+      details, or an unexpected request for a visit. What feels difficult about it?
+    help: Use general words rather than names or identifying details, or answer silently.
+    alwaysPrivate: true
+  - id: limit
+    kind: text
+    prompt: >-
+      Name a limit for your own participation. Consider the topic, time, channel, or details you
+      do not wish to share. “I do not want to discuss the relationship during a logistics call” is
+      one example, not a rule.
+    alwaysPrivate: true
+  - id: response
+    kind: text
+    prompt: >-
+      If it is safe and feasible, what action of yours could follow if the limit is crossed? For
+      example, end a voluntary call or defer a non-urgent reply. You do not have to announce it.
+    alwaysPrivate: true
+  - id: control
+    kind: text
+    prompt: >-
+      Check whether your response depends on controlling another person's feelings or actions. If
+      it does, rewrite it as something you can choose, or note that the situation needs outside help.
+    alwaysPrivate: true
+  - id: constraints
+    kind: text
+    prompt: >-
+      Is there an existing arrangement, care need, or possible obligation that makes your response
+      unclear? Identify one question for an independent local professional or service, rather than
+      assuming what the rules require. Leave this blank if it does not apply.
+    alwaysPrivate: true
+  - id: next
+    kind: choice
+    prompt: What, if anything, would you like to do with this reflection?
+    options:
+      - Keep it to myself and revisit later
+      - Seek independent information or support
+      - Consider a self-directed action if safe and feasible
+      - Nothing for now
+    alwaysPrivate: true
+outro: >-
+  A limit may change and does not need to be shared. If setting or mentioning one could increase
+  danger, a specialist can help you consider options individually; the other person's behavior is
+  not your responsibility.

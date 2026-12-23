@@ -3,6 +3,7 @@ import * as SplashScreen from 'expo-splash-screen';
 import { useEffect } from 'react';
 import { Pressable, StyleSheet, Text, View, useColorScheme } from 'react-native';
 
+import { AuthProvider, useAuth } from '../auth/context';
 import { ThemedText } from '../components/themed-text';
 import { Button, Screen } from '../components/ui';
 import { deferRootScreen, rootNavigationAccess } from '../state/access';
@@ -12,6 +13,7 @@ void SplashScreen.preventAutoHideAsync().catch(() => {});
 
 function RootStack() {
   const { state, storageStatus, retryStorage } = useStore();
+  const { recoveryPending, deletionResult } = useAuth();
   // Support remains available even if storage is slow or unreadable.
   useEffect(() => { void SplashScreen.hideAsync().catch(() => {}); }, []);
 
@@ -19,6 +21,14 @@ function RootStack() {
 
   return (
     <View style={styles.root}>
+      {(recoveryPending || deletionResult) && (
+        <View style={styles.warning} accessibilityRole="alert">
+          <Text style={styles.warningText}>An account action needs your attention.</Text>
+          <Pressable accessibilityRole="button" onPress={() => router.push('/auth')} style={styles.retry}>
+            <Text style={styles.warningText}>Review account options</Text>
+          </Pressable>
+        </View>
+      )}
       {(storageStatus === 'read-error' || storageStatus === 'write-error') && (
         <View style={styles.warning} accessibilityRole="alert">
           <Text style={styles.warningText}>
@@ -48,10 +58,14 @@ function RootStack() {
         <Stack.Protected guard={access.normalRouteRegistered} redirectTo="/safety">
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
           <Stack.Screen name="module/[slug]" options={{ title: '' }} />
+          <Stack.Screen name="insights" options={{ title: 'My progress' }} />
+          <Stack.Screen name="couple/index" options={{ title: 'Partner connection' }} />
         </Stack.Protected>
         <Stack.Protected guard={access.activityRouteRegistered} redirectTo="/safety">
           <Stack.Screen name="activity/[id]" options={{ title: '', presentation: 'fullScreenModal' }} />
         </Stack.Protected>
+        <Stack.Screen name="auth/index" options={{ title: 'Account' }} />
+        <Stack.Screen name="auth/delete" options={{ title: 'Delete account' }} />
         <Stack.Screen name="safety" options={{ title: 'Safety & Support' }} />
       </Stack>
     </View>
@@ -62,7 +76,7 @@ export default function RootLayout() {
   const colorScheme = useColorScheme();
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <StoreProvider><RootStack /></StoreProvider>
+      <AuthProvider><StoreProvider><RootStack /></StoreProvider></AuthProvider>
     </ThemeProvider>
   );
 }

@@ -1,0 +1,42 @@
+id: arrel-lesson-trust
+module: addiction-and-recovery
+type: lesson
+title: Repairing trust without surveillance
+summary: Address specific impacts and voluntary commitments without demanding proof of recovery.
+minutes: 6
+mode: solo
+intensity: deep
+cards:
+  - heading: Name the specific rupture
+    body: >-
+      Trust may be strained by a missed pickup, an unkept financial agreement or a hurtful
+      interaction. Describe the event and its impact rather than inferring a person's condition or
+      making a blanket accusation. Substance use never excuses abuse, and a person harmed is not
+      responsible for preventing another person's harmful behavior.
+  - heading: Accountability is not an open file
+    body: >-
+      If both people freely want to discuss a non-abusive incident, the person responsible can
+      acknowledge its effect and offer a concrete action they choose, such as arranging a backup for
+      a pickup. An apology can be accepted or declined. No one must provide tests, location data,
+      private journal entries or treatment records to prove they are trustworthy.
+  - heading: Respond to uncertainty without predicting an outcome
+    body: >-
+      Some people experience setbacks or changes in their goals. A setback does not erase a person's
+      dignity or make a particular future inevitable. You may respond to an immediate practical
+      impact and review your own limits without interrogation, a forced confession or a promise of
+      sobriety. Qualified care can be tailored to the person who wants it.
+  - heading: Repair can be incomplete
+    body: >-
+      A specific agreement may be kept, changed or declined; one action does not prove future
+      behavior. Someone can choose more time, independent support, a different living arrangement or
+      separation. Do not attempt joint repair where fear, abuse, coercion, violence or monitoring is
+      present; seek individual specialist support if possible.
+takeaway:
+  question: What is a proportionate response to a missed pickup?
+  options:
+    - Demand access to private medical records.
+    - Address the pickup's impact and consider a feasible backup, without assuming its cause.
+    - Decide that an apology guarantees it will never happen again.
+  answer: 1
+  explanation: A practical response can address the impact without making a diagnosis or requiring surveillance.
+sources: []

@@ -1,0 +1,48 @@
+id: mhr-lesson-roles
+module: mental-health-and-relationships
+type: lesson
+title: Support is not treatment or surveillance
+summary: Distinguish a freely offered practical kindness from taking responsibility for another person's care.
+minutes: 6
+mode: solo
+intensity: deep
+cards:
+  - heading: An offer, not a role assignment
+    body: >-
+      Support can be ordinary and specific: “Would you like me to make dinner tonight?” The person
+      asked can say no, and the person offering can name their own limits. Neither person has to
+      become a therapist, case manager, or sole source of support for the other.
+  - heading: Care decisions belong to the individual
+    body: >-
+      Each person chooses whether to seek help and what to share, subject to the laws and care
+      options relevant to them. A partner should not demand medical records, track symptoms or
+      appointments, administer treatment, or make decisions for someone as a condition of being
+      loved. A qualified professional can discuss treatment and side effects with the person
+      receiving care; do not make medication changes based on this module.
+  - heading: Consider what you can actually offer
+    body: >-
+      Before offering help, check your time, finances, capacity, and willingness. “I can cook on
+      Tuesday, but I cannot take over every evening” is more useful than an open-ended promise you
+      may resent. The recipient can suggest another option or decline. If no one can do the task,
+      consider reducing it, paying for help if feasible, or asking another willing person.
+  - heading: Boundaries apply to both people
+    body: >-
+      You may protect time for rest, say no to a request, and seek your own support. A boundary
+      names what you will do, not a rule controlling someone else: “I will pause this discussion
+      and return later if we both want to” rather than “You must calm down.” A boundary is not a
+      substitute for addressing threatening or abusive behavior.
+  - heading: A wider circle can ease isolation
+    body: >-
+      Depending on preference and access, individual support might include a qualified clinician,
+      a trusted friend, a community or faith leader, or a peer group. These roles are different and
+      not every option is safe or confidential. Ask what each offers and what privacy limits apply.
+      No partner needs to monitor or manage another person's health.
+takeaway:
+  question: Which offer respects both people's choices and capacity?
+  options:
+    - I will track your appointments and decide whether you are improving.
+    - I can bring dinner tonight if you want; it is also okay to decline.
+    - I promise to be your only source of support from now on.
+  answer: 1
+  explanation: A specific offer can be accepted or declined without making either person responsible for treatment.
+sources: []

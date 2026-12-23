@@ -80,7 +80,7 @@ describe('authored assessment guidance', () => {
       expect(activity.intro).toMatch(/\bnot\b[^.]*\bdiagnos/i);
       expect(activity.intro).toMatch(/unvalidated|\bnot\b[^.]*\bvalidated/i);
       expect(activity.intro).toMatch(/unencrypted|without an app lock or encryption/i);
-      expect(activity.intro).toContain('no separate partner accounts or partner sharing');
+      expect(activity.intro).toContain('Assessment results are not sent to a partner');
       if (/unencrypted|without an app lock or encryption/i.test(original.intro)) {
         expect(activity.intro).not.toContain('Results are stored unencrypted.');
       }
@@ -116,7 +116,7 @@ describe('authored player guidance', () => {
     expect(text.join(' ')).toContain('Avoid recording passwords, account numbers');
     expect(text.join(' ')).toContain('unencrypted');
     expect(text.join(' ')).toContain('without an app lock');
-    expect(text.join(' ')).toContain('no separate partner accounts or partner sharing');
+    expect(text.join(' ')).toContain('Journal entries are not sent to a partner');
     const all = nodes(tree);
     expect(all.findIndex((node) => node.type === 'ThemedText' && node.props.children === journal.intro)).toBeLessThan(all.findIndex((node) => node.type === 'Input'));
   });
@@ -128,14 +128,12 @@ describe('authored player guidance', () => {
       expect(text.filter((value) => value === journal.intro)).toHaveLength(1);
       const notice = text.find((value) => value.startsWith('Drafts save automatically'));
       expect(notice).toContain('same storage and access limitations as entries');
-      expect(notice).toContain('separate partner accounts');
       expect(notice).not.toContain('stored unencrypted');
       if (id === 'cts-journal-after-the-storm') {
         expect(notice).not.toContain('app lock');
-        expect(notice).not.toContain('partner sharing');
       } else {
         expect(notice).toContain('no app lock');
-        expect(notice).toContain('partner sharing is not available');
+        expect(notice).toContain('Journal entries are not sent to a partner');
       }
     }
   });

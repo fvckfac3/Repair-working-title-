@@ -1,0 +1,56 @@
+id: mhr-conv-responsibility
+module: mental-health-and-relationships
+type: conversation
+title: Renegotiating one practical responsibility
+summary: Explore a limited change to a shared task without turning either person into the other's caregiver.
+minutes: 18
+mode: together
+intensity: deep
+intro: >-
+  Use this only if both people freely consent to participate and can revoke consent at any time;
+  either may decline, pass, pause, or end without explanation. Do not use it where fear, abuse,
+  coercion, violence, or monitoring exists. Consider individual support from a local abuse specialist
+  using a safer device if possible. This is not treatment, crisis planning, or a requirement to share
+  health information. The guide saves its place on this device; someone with access may see that it
+  was used. The guide cannot guarantee how another person will respond.
+groundRules:
+  - Each person can say no to the conversation or to any proposed arrangement; do not proceed without freely given, ongoing consent.
+  - Discuss a task, not diagnoses, blame, access to records, or another person's treatment.
+  - Make no assumption that either person can absorb an unlimited share of work; be honest about capacity and essential dependent care.
+phases:
+  - id: prep
+    title: Consent and choose one task
+    kind: prep
+    prompts:
+      - Ask, “Do we both freely want to talk about one shared task now?” If either declines, is unsure, or cannot freely stop, do not proceed. Recheck consent before any later discussion.
+      - Choose one concrete task, such as groceries, transport, or laundry. Avoid using this guide to plan or monitor anyone's health care.
+  - id: a
+    title: Partner A describes the current load
+    kind: turn
+    speaker: A
+    prompts:
+      - If you wish, describe what you currently do for this task, one constraint, and one change you would consider. You may pass or omit personal reasons.
+    listenerPrompts:
+      - Reflect the task and constraint without interpreting the speaker's mental health. Ask whether you understood.
+    seconds: 180
+  - id: b
+    title: Partner B describes their capacity
+    kind: turn
+    speaker: B
+    prompts:
+      - If you wish, describe your own commitments, what you can offer for a limited period, and what you cannot take on. You may pass or decline the proposed change.
+    listenerPrompts:
+      - Acknowledge the limit without pressuring an explanation. Consider whether the task itself can be simplified.
+    seconds: 180
+  - id: together
+    title: Design an optional small trial
+    kind: together
+    prompts:
+      - If both genuinely agree, specify who will do what and for how long, such as one week. A trial is optional and either may withdraw; it is not a treatment plan.
+      - If the task is essential for a child or dependent, consider a workable alternative if either person cannot do it. Explore another willing helper or available service without assuming access or agreement.
+      - If no arrangement is acceptable to both, leave it unresolved and consider individual options; do not force a compromise.
+  - id: close
+    title: Decide whether to revisit
+    kind: close
+    prompts:
+      - If both wish, choose a time to ask whether the arrangement still works. Either person can decline the review or end the arrangement; no one must justify their limit.

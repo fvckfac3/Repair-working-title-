@@ -1,0 +1,44 @@
+id: arrel-lesson-support
+module: addiction-and-recovery
+type: lesson
+title: Support beyond the relationship
+summary: Find support that fits your needs and recognize when urgent medical help is needed.
+minutes: 7
+mode: solo
+intensity: deep
+cards:
+  - heading: Your own support counts
+    body: >-
+      Whether the concern involves your substance use or someone else's, you can seek support for
+      yourself without obtaining a partner's permission or disclosing their private information.
+      Depending on what you want, a qualified health professional, counselor, peer group, cultural
+      or faith community, or trusted friend may be useful. You may ask about confidentiality and
+      its limits before deciding what to share.
+  - heading: Fit matters
+    body: >-
+      Options differ in cost, wait times, language, accessibility, cultural approach, and whether
+      they welcome your identity or family structure. Consider asking “What will this cost? Is an
+      interpreter available? What are your privacy practices? Can I leave or change providers?” A
+      free, culturally relevant or remote option may exist locally, but availability varies.
+  - heading: Urgent medical concerns are different
+    body: >-
+      Severe withdrawal or overdose can be a medical emergency. If someone is unresponsive, has
+      slow or absent breathing, has a seizure, or there is concern about overdose or severe
+      withdrawal, call your local emergency number immediately and follow the dispatcher's
+      instructions. If you are unsure but concerned, seek urgent medical advice. This module cannot
+      assess severity or tell you how to manage withdrawal; individualized qualified care matters.
+  - heading: Make contact on your terms
+    body: >-
+      You can ask for general information before giving details, and you may stop or choose another
+      provider. If fear, abuse, coercion, violence or monitoring is present, avoid joint work and
+      consider an individual domestic abuse specialist using a safer device. Support options and
+      confidentiality rules vary by location; ask a provider what applies to you.
+takeaway:
+  question: What is an appropriate response if someone is unresponsive and overdose is possible?
+  options:
+    - Wait for a relationship exercise to determine what happened.
+    - Call the local emergency number immediately and follow the dispatcher's instructions.
+    - Demand a promise about future substance use first.
+  answer: 1
+  explanation: Possible overdose or severe withdrawal can be an emergency; this module is not medical care.
+sources: []
