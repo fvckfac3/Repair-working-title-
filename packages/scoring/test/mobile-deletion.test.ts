@@ -339,6 +339,7 @@ describe('profile deletion entry point', () => {
         '@/components/ui': { Button: 'Button', Card: 'Card', Screen: 'Screen', Section: 'Section' },
         '@/content': { onboardingAssessment: { id: 'assessment', title: 'Assessment' } },
         '@/state/store': { useStore: () => ({ state: store.getSnapshot().state, dispatch: vi.fn(), deleteLocalSnapshot: remove }) },
+        '@/lock/app-lock': { useAppLock: () => ({ supported: platform !== 'web', status: 'off', enable: vi.fn(), disable: vi.fn() }) },
       };
       const factory = vm.runInNewContext(`(function(require, module, exports, React) { ${compiled}\n})`, { confirm }) as (...args: unknown[]) => void;
       factory((name: string) => imports[name], mod, mod.exports, react);

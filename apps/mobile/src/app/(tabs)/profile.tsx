@@ -5,11 +5,26 @@ import { Alert, Platform } from 'react-native';
 import { ThemedText } from '@/components/themed-text';
 import { Button, Card, Screen, Section } from '@/components/ui';
 import { onboardingAssessment } from '@/content';
+import { useAppLock, type LockChangeResult } from '@/lock/app-lock';
 import { useStore } from '@/state/store';
 
 export default function ProfileScreen() {
   const { state, dispatch } = useStore();
   const [showAllJournal, setShowAllJournal] = useState(false);
+  const lock = useAppLock();
+  const [lockBusy, setLockBusy] = useState(false);
+  const [lockMessage, setLockMessage] = useState<string | null>(null);
+  const lockOn = lock.status === 'unlocked';
+
+  const changeLock = async () => {
+    setLockBusy(true);
+    setLockMessage(null);
+    const result: LockChangeResult = lockOn ? await lock.disable() : await lock.enable();
+    setLockBusy(false);
+    if (result === 'done') setLockMessage(lockOn ? 'App lock is off.' : 'App lock is on. Repair will ask for your fingerprint, face or PIN each time you open it.');
+    else if (result === 'no-screen-lock') setLockMessage('Set a screen lock (PIN, pattern, fingerprint or face) in your phone settings first.');
+    else if (result === 'failed') setLockMessage('The app lock setting could not be changed. You can try again.');
+  };
   const assessmentCount = state.results[onboardingAssessment.id]?.length ?? 0;
 
   const deleteEntry = (id: string) => {
@@ -87,9 +102,23 @@ export default function ProfileScreen() {
       </Section>
 
       <Section title="Privacy">
+        {lock.supported && (
+          <Card>
+            <ThemedText type="smallBold">App lock: {lockOn ? 'on' : 'off'}</ThemedText>
+            <ThemedText type="small" themeColor="textSecondary">
+              Ask for your fingerprint, face or phone PIN whenever Repair opens or comes back to the screen.
+              It uses your phone's own screen lock, so anyone who knows your phone PIN can still open it.
+            </ThemedText>
+            <Button label={lockBusy ? 'Waiting…' : lockOn ? 'Turn off app lock' : 'Turn on app lock'}
+              variant="secondary" disabled={lockBusy} onPress={() => { void changeLock(); }} />
+            {lockMessage && <ThemedText type="small" accessibilityRole="alert" accessibilityLiveRegion="polite">{lockMessage}</ThemedText>}
+          </Card>
+        )}
         <ThemedText type="small" themeColor="textSecondary">
-          This prototype stores what you enter unencrypted on this device, without an app lock.
-          Someone with device access may be able to see it. Journal entries and answers are not
+          {Platform.OS === 'web'
+            ? 'In this web preview, what you enter is stored unencrypted in the browser, without an app lock.'
+            : 'What you enter is encrypted on this device with a key kept in its secure storage. While Repair is open, or for anyone who can unlock this phone, it is readable.'}
+          {' '}Someone with device access may be able to see it. Journal entries and answers are not
           automatically sent to a partner. Repair is an educational tool, not therapy or a crisis service.
         </ThemedText>
         <Button label="Review deletion in Safety & Support" variant="secondary" onPress={() => router.push('/safety')} />

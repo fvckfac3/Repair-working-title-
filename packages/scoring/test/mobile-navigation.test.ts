@@ -42,6 +42,9 @@ vi.mock('../../../apps/mobile/src/state/store', () => ({
   useStore: () => navigation.store,
 }));
 
+vi.mock('../../../apps/mobile/src/lock/app-lock', () => ({
+  AppLockProvider: ({ children }: { children: unknown }) => children,
+}));
 vi.mock('../../../apps/mobile/src/auth/context', () => ({
   AuthProvider: ({ children }: { children: React.ReactNode }) => children,
   useAuth: () => navigation.auth,

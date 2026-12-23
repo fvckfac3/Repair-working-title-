@@ -34,7 +34,13 @@
           "imageWidth": 76
         }
       ],
-      "expo-secure-store"
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Repair uses Face ID to unlock the app when app lock is on."
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,

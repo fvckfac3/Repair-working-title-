@@ -5,6 +5,7 @@ import { Pressable, StyleSheet, Text, View, useColorScheme } from 'react-native'
 
 import { AuthProvider, useAuth } from '../auth/context';
 import { ThemedText } from '../components/themed-text';
+import { AppLockProvider } from '../lock/app-lock';
 import { Button, Screen } from '../components/ui';
 import { deferRootScreen, rootNavigationAccess } from '../state/access';
 import { StoreProvider, useStore } from '../state/store';
@@ -76,7 +77,7 @@ export default function RootLayout() {
   const colorScheme = useColorScheme();
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <AuthProvider><StoreProvider><RootStack /></StoreProvider></AuthProvider>
+      <AuthProvider><StoreProvider><AppLockProvider><RootStack /></AppLockProvider></StoreProvider></AuthProvider>
     </ThemeProvider>
   );
 }

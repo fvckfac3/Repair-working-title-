@@ -5,6 +5,7 @@ import ts from 'typescript';
 import { describe, expect, it, vi } from 'vitest';
 import * as persistence from '../../../apps/mobile/src/state/persistence';
 import * as model from '../../../apps/mobile/src/state/model';
+import * as encryptedStorage from '../../../apps/mobile/src/state/encrypted-storage';
 import { deferRootScreen, rootNavigationAccess } from '../../../apps/mobile/src/state/access';
 
 const { createAccountSnapshotStore, GUEST_SNAPSHOT_KEY, snapshotScopeForAuth } = persistence;
@@ -287,6 +288,11 @@ function providerHarness() {
     react,
     'react/jsx-runtime': { jsx, jsxs: jsx },
     '@react-native-async-storage/async-storage': { __esModule: true, default: storage },
+    // Web keeps the plain adapter, so these provider checks see the raw storage.
+    'expo-crypto': { getRandomBytes: () => { throw new Error('not used on web'); } },
+    'expo-secure-store': { WHEN_UNLOCKED_THIS_DEVICE_ONLY: 0 },
+    'react-native': { Platform: { OS: 'web' } },
+    './encrypted-storage': encryptedStorage,
     '../auth/context': { useAuth: () => auth },
     './model': model,
     './persistence': persistence,
