@@ -33,8 +33,13 @@ const encryptedStorage = Platform.OS === 'web' ? null : createEncryptedSnapshotS
 );
 const snapshotStorage = encryptedStorage ?? AsyncStorage;
 
-/** True while data saved before encryption existed has not yet been rewritten encrypted. */
-export const localEncryptionPending = () => encryptedStorage?.plaintextPending() ?? false;
+const pendingSnapshot = () => encryptedStorage?.plaintextPending() ?? false;
+const subscribePending = (listener: () => void) => encryptedStorage?.subscribePending(listener) ?? (() => {});
+
+/** True while data saved before encryption existed has not yet been rewritten encrypted; rerenders when that changes. */
+export function useLocalEncryptionPending(): boolean {
+  return useSyncExternalStore(subscribePending, pendingSnapshot, pendingSnapshot);
+}
 
 /** AuthProvider must be mounted above this single StoreProvider. */
 export function StoreProvider({ children }: { children: ReactNode }) {

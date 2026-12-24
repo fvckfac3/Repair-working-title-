@@ -151,6 +151,32 @@ describe('encrypted snapshot storage', () => {
     await vi.waitFor(() => expect(sealed.plaintextPending()).toBe(false));
     expect(decryptSnapshot(k, 'scope', values.get('scope')!)).toBe('{"legacy":true}');
   });
+  it('notifies subscribers when a retry seals the snapshot, so the notice refreshes', async () => {
+    const { storage } = memoryStorage({ scope: '{"legacy":true}' });
+    vi.mocked(storage.setItem).mockRejectedValueOnce(new Error('disk full'));
+    const timers: (() => void)[] = [];
+    const sealed = createEncryptedSnapshotStorage(storage, async () => key(), random, { retryDelaysMs: [1], schedule: (run) => { timers.push(run); } });
+    const seen: boolean[] = [];
+    const unsubscribe = sealed.subscribePending(() => { seen.push(sealed.plaintextPending()); });
+    await sealed.getItem('scope');
+    expect(seen).toEqual([true]);
+    timers.shift()!();
+    await vi.waitFor(() => expect(seen).toEqual([true, false]));
+    unsubscribe();
+    await sealed.setItem('scope', '{}');
+    expect(seen).toEqual([true, false]);
+  });
+  it('does not notify when nothing changes', async () => {
+    const { storage } = memoryStorage();
+    const k = key();
+    const sealed = createEncryptedSnapshotStorage(storage, async () => k, random);
+    const listener = vi.fn();
+    sealed.subscribePending(listener);
+    await sealed.setItem('scope', '{}');
+    await sealed.getItem('scope');
+    await sealed.removeItem('scope');
+    expect(listener).not.toHaveBeenCalled();
+  });
   it('never lets a retry replace a newer save', async () => {
     const { storage, values } = memoryStorage({ scope: '{"legacy":true}' });
     vi.mocked(storage.setItem).mockRejectedValueOnce(new Error('disk full'));

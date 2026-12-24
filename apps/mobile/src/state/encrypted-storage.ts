@@ -140,6 +140,8 @@ export function createDeviceKeyProvider(backend: KeyBackend, randomBytes: Random
 export type EncryptedSnapshotStorage = KeyedSnapshotStorage & {
   /** True while a snapshot read in plaintext has not yet been rewritten sealed. */
   plaintextPending(): boolean;
+  /** Called whenever plaintextPending() may have changed, so screens can refresh. */
+  subscribePending(listener: () => void): () => void;
 };
 
 const DEFAULT_RETRY_DELAYS_MS = [2_000, 10_000, 30_000, 120_000, 600_000];
@@ -162,6 +164,12 @@ export function createEncryptedSnapshotStorage(
   const schedule = options.schedule ?? ((run, ms) => { setTimeout(run, ms); });
   const chains = new Map<string, Promise<unknown>>();
   const pending = new Set<string>();
+  const listeners = new Set<() => void>();
+  const markPending = (scope: string, on: boolean) => {
+    const changed = on ? !pending.has(scope) : pending.has(scope);
+    if (on) pending.add(scope); else pending.delete(scope);
+    if (changed) listeners.forEach((listener) => listener());
+  };
 
   const serial = <T,>(scope: string, operation: () => Promise<T>): Promise<T> => {
     const previous = chains.get(scope) ?? Promise.resolve();
@@ -183,7 +191,7 @@ export function createEncryptedSnapshotStorage(
     schedule(() => {
       if (!pending.has(scope)) return;
       sealIfUnchanged(scope, plaintext)
-        .then(() => { pending.delete(scope); })
+        .then(() => { markPending(scope, false); })
         .catch(() => retry(scope, plaintext, attempt + 1));
     }, retryDelays[attempt]!);
   };
@@ -194,10 +202,10 @@ export function createEncryptedSnapshotStorage(
       if (stored === null) return null;
       const key = await getKey();
       if (isEncryptedSnapshot(stored)) return decryptSnapshot(key, scope, stored);
-      pending.add(scope);
+      markPending(scope, true);
       try {
         await sealIfUnchanged(scope, stored);
-        pending.delete(scope);
+        markPending(scope, false);
       } catch {
         // Keep the readable plaintext and keep trying to seal it.
         retry(scope, stored, 0);
@@ -209,12 +217,16 @@ export function createEncryptedSnapshotStorage(
         const key = await getKey();
         await base.setItem(scope, encryptSnapshot(key, scope, value, randomBytes));
       });
-      pending.delete(scope);
+      markPending(scope, false);
     },
     async removeItem(scope) {
       await serial(scope, () => base.removeItem(scope));
-      pending.delete(scope);
+      markPending(scope, false);
     },
     plaintextPending: () => pending.size > 0,
+    subscribePending(listener) {
+      listeners.add(listener);
+      return () => { listeners.delete(listener); };
+    },
   };
 }
