@@ -8,6 +8,10 @@ import { canAccessNormalContent } from '@/state/access';
 import { useStore } from '@/state/store';
 import { completedProgressCount, createCoupleController, MAX_SHARED_COUNT, type CoupleRpc } from './controller';
 
+// Unreviewed drafts show in development and in internal test builds (eas.json `preview`
+// sets EXPO_PUBLIC_INTERNAL_DRAFTS). Store builds never set it, so they show support only.
+const draftsVisible = () => __DEV__ || (typeof process !== 'undefined' && process.env.EXPO_PUBLIC_INTERNAL_DRAFTS === 'true');
+
 type Controller = ReturnType<typeof createCoupleController>;
 function SupportButton() {
   return <Button label="Safety & Support" variant="secondary" onPress={() => router.push('/safety')} />;
@@ -20,7 +24,7 @@ function Notice({ children }: { children: string }) {
 export function CoupleScreen() {
   const { state, storageStatus } = useStore();
   const { status, user, client } = useAuth();
-  if (!canAccessNormalContent(__DEV__, state) || storageStatus === 'loading' || storageStatus === 'read-error') {
+  if (!canAccessNormalContent(draftsVisible(), state) || storageStatus === 'loading' || storageStatus === 'read-error') {
     return <Screen><ThemedText type="title">Couple</ThemedText><Card>
       <ThemedText>Couple features are not available in this preview right now. Support is available without using them.</ThemedText>
       <SupportButton />

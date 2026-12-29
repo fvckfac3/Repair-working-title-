@@ -6,10 +6,14 @@ import { InsightsScreen } from '@/features/insights/screen';
 import { rootNavigationAccess } from '@/state/access';
 import { useStore } from '@/state/store';
 
+// Unreviewed drafts show in development and in internal test builds (eas.json `preview`
+// sets EXPO_PUBLIC_INTERNAL_DRAFTS). Store builds never set it, so they show support only.
+const draftsVisible = () => __DEV__ || (typeof process !== 'undefined' && process.env.EXPO_PUBLIC_INTERNAL_DRAFTS === 'true');
+
 /** A direct link must obey the same policy as other normal-content routes. */
 export default function InsightsRoute() {
   const { state, storageStatus, retryStorage } = useStore();
-  const access = rootNavigationAccess(__DEV__, state, storageStatus);
+  const access = rootNavigationAccess(draftsVisible(), state, storageStatus);
 
   if (access.awaitingRead) {
     return (

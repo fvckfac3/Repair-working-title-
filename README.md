@@ -48,13 +48,13 @@ The library contains **18 draft modules and 244 authored activities**, including
 
 | Area | Current prototype |
 | --- | --- |
-| **Guided library** | Text-based activities and local check-ins; relationship content is available only in development builds. |
+| **Guided library** | Text-based activities and local check-ins; relationship content is available only in development builds and internal test builds (the `preview` profile in `apps/mobile/eas.json`). |
 | **Personal progress** | A device-local view of activity and reflection counts, with a recent-activity view. Counts are not evidence of improvement, outcomes, or safety. |
 | **Accounts** | Optional Supabase email/password account flows when a project is configured. Auth sessions use secure storage on native devices. Activity snapshots are encrypted on native devices (not on web). |
 | **Partner connection** | Invite-code pairing and unlinking with an explicitly chosen, narrowly scoped completion-count share. No automatic sharing of journal entries, private answers, or safety information. Backend deployment and real-device verification are still required. |
 | **Support** | Safety resources remain available even when saved data cannot be read. The draft screening and safety mode require specialist review. |
 
-This is not a finished or secure two-person service. Account deletion is **disabled by default**, and there is no automatic private-content sync, two-device conversation sync, or verified partner comparison. The optional app lock and native snapshot encryption have not had an independent security review. A release build intentionally does not expose the unreviewed relationship library. See [the release checklist](docs/release-readiness.md) and [database notes](supabase/README.md) for the full limitations.
+This is not a finished or secure two-person service. Account deletion is **disabled by default**, and there is no automatic private-content sync, two-device conversation sync, or verified partner comparison. The optional app lock and native snapshot encryption have not had an independent security review. A store (`production`) build intentionally does not expose the unreviewed relationship library; internal `preview` builds do, with a banner, for the owner and chosen testers only. See [the release checklist](docs/release-readiness.md) and [database notes](supabase/README.md) for the full limitations.
 
 ## Privacy & safety
 

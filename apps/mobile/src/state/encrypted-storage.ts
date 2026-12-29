@@ -137,31 +137,96 @@ export function createDeviceKeyProvider(backend: KeyBackend, randomBytes: Random
   };
 }
 
+export type EncryptedSnapshotStorage = KeyedSnapshotStorage & {
+  /** True while a snapshot read in plaintext has not yet been rewritten sealed. */
+  plaintextPending(): boolean;
+  /** Called whenever plaintextPending() may have changed, so screens can refresh. */
+  subscribePending(listener: () => void): () => void;
+};
+
+const DEFAULT_RETRY_DELAYS_MS = [2_000, 10_000, 30_000, 120_000, 600_000];
+
 /**
  * Wraps the snapshot storage so values are sealed before they reach it.
- * An existing plaintext snapshot is read once, then rewritten sealed; if that
- * rewrite fails, the plaintext is still returned and the next save seals it.
+ * An existing plaintext snapshot is read, returned, and rewritten sealed. If
+ * that rewrite fails, it is retried with backoff for the rest of the session,
+ * and plaintextPending() reports it, until a retry or the next save seals it.
+ * Every write for one namespace runs in order, so a retry can never replace a
+ * newer save.
  */
-export function createEncryptedSnapshotStorage(base: KeyedSnapshotStorage, getKey: KeyProvider, randomBytes: RandomBytes): KeyedSnapshotStorage {
+export function createEncryptedSnapshotStorage(
+  base: KeyedSnapshotStorage,
+  getKey: KeyProvider,
+  randomBytes: RandomBytes,
+  options: { retryDelaysMs?: number[]; schedule?: (run: () => void, ms: number) => void } = {},
+): EncryptedSnapshotStorage {
+  const retryDelays = options.retryDelaysMs ?? DEFAULT_RETRY_DELAYS_MS;
+  const schedule = options.schedule ?? ((run, ms) => { setTimeout(run, ms); });
+  const chains = new Map<string, Promise<unknown>>();
+  const pending = new Set<string>();
+  const listeners = new Set<() => void>();
+  const markPending = (scope: string, on: boolean) => {
+    const changed = on ? !pending.has(scope) : pending.has(scope);
+    if (on) pending.add(scope); else pending.delete(scope);
+    if (changed) listeners.forEach((listener) => listener());
+  };
+
+  const serial = <T,>(scope: string, operation: () => Promise<T>): Promise<T> => {
+    const previous = chains.get(scope) ?? Promise.resolve();
+    const current = previous.catch(() => {}).then(operation);
+    chains.set(scope, current);
+    void current.finally(() => { if (chains.get(scope) === current) chains.delete(scope); }).catch(() => {});
+    return current;
+  };
+
+  /** Seal the plaintext only if it is still exactly what is stored. */
+  const sealIfUnchanged = (scope: string, plaintext: string) => serial(scope, async () => {
+    if (await base.getItem(scope) !== plaintext) return;
+    const key = await getKey();
+    await base.setItem(scope, encryptSnapshot(key, scope, plaintext, randomBytes));
+  });
+
+  const retry = (scope: string, plaintext: string, attempt: number) => {
+    if (attempt >= retryDelays.length) return;
+    schedule(() => {
+      if (!pending.has(scope)) return;
+      sealIfUnchanged(scope, plaintext)
+        .then(() => { markPending(scope, false); })
+        .catch(() => retry(scope, plaintext, attempt + 1));
+    }, retryDelays[attempt]!);
+  };
+
   return {
     async getItem(scope) {
-      const stored = await base.getItem(scope);
+      const stored = await serial(scope, () => base.getItem(scope));
       if (stored === null) return null;
       const key = await getKey();
       if (isEncryptedSnapshot(stored)) return decryptSnapshot(key, scope, stored);
+      markPending(scope, true);
       try {
-        await base.setItem(scope, encryptSnapshot(key, scope, stored, randomBytes));
+        await sealIfUnchanged(scope, stored);
+        markPending(scope, false);
       } catch {
-        // Keep the readable plaintext; the next successful save replaces it.
+        // Keep the readable plaintext and keep trying to seal it.
+        retry(scope, stored, 0);
       }
       return stored;
     },
     async setItem(scope, value) {
-      const key = await getKey();
-      await base.setItem(scope, encryptSnapshot(key, scope, value, randomBytes));
+      await serial(scope, async () => {
+        const key = await getKey();
+        await base.setItem(scope, encryptSnapshot(key, scope, value, randomBytes));
+      });
+      markPending(scope, false);
     },
-    removeItem(scope) {
-      return base.removeItem(scope);
+    async removeItem(scope) {
+      await serial(scope, () => base.removeItem(scope));
+      markPending(scope, false);
+    },
+    plaintextPending: () => pending.size > 0,
+    subscribePending(listener) {
+      listeners.add(listener);
+      return () => { listeners.delete(listener); };
     },
   };
 }

@@ -14,7 +14,7 @@ Expo SDK 58 and Expo Router power this local-first development prototype. See th
 
 The development preview uses unreviewed draft content. It must not be publicly released or used for sensitive data. Account-scoped local snapshots reduce accidental mixing. On native builds snapshots are encrypted with a keystore-held device key and an optional app lock is available; neither has had an independent security review, and the web preview is unencrypted. Optional account and pairing flows require a configured Supabase project; only an explicitly shared activity count is sent to a partner. Account deletion is disabled by default. Device access or monitoring can expose local information; navigation away from the app does not erase traces.
 
-Supabase settings for the Repair project are in `.env.development` (dev server) and `.env.production` (release and EAS builds). They hold only the project URL and its publishable key, which is meant to ship in apps; never add a secret or service-role key. `eas.json` defines `development` (dev client APK), `preview` (internal APK) and `production` builds.
+Supabase settings for the Repair project are in `.env.development` (dev server) and `.env.production` (release and EAS builds). They hold only the project URL and its publishable key, which is meant to ship in apps; never add a secret or service-role key. `eas.json` defines `development` (dev client APK), `preview` (internal APK) and `production` builds. Only `preview` sets `EXPO_PUBLIC_INTERNAL_DRAFTS=true`, which shows the unreviewed draft content outside development with an "Internal test build" banner; never set it for a store build or in the `.env` files.
 
 ```bash
 pnpm start       # from this folder; or run `pnpm mobile` at the root

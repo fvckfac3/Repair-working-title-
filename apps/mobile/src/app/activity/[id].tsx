@@ -13,6 +13,10 @@ import { RitualPlayer } from '@/features/players/ritual';
 import { canOpenActivity } from '@/state/access';
 import { latestResult, useStore } from '@/state/store';
 
+// Unreviewed drafts show in development and in internal test builds (eas.json `preview`
+// sets EXPO_PUBLIC_INTERNAL_DRAFTS). Store builds never set it, so they show support only.
+const draftsVisible = () => __DEV__ || (typeof process !== 'undefined' && process.env.EXPO_PUBLIC_INTERNAL_DRAFTS === 'true');
+
 export default function ActivityScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   return <ActivityContent key={id} id={id} />;
@@ -25,7 +29,7 @@ function ActivityContent({ id }: { id: string }) {
   // retake with a prior result or show the player's unsafe recommendation copy.
   const [initialCount] = useState(() => state.results[id]?.length ?? 0);
 
-  if (!__DEV__ || !state.hydrated) return <Unavailable message="Activities are unavailable. Support is still available." />;
+  if (!draftsVisible() || !state.hydrated) return <Unavailable message="Activities are unavailable. Support is still available." />;
   if (!activity) return <Unavailable message="Activity not found." />;
   if (!state.safetyScreenDone && activity.id !== safetyScreen.id) {
     return (

@@ -8,6 +8,10 @@ import { Button, Card, Option, Pill, Screen, Section } from '@/components/ui';
 import { activitiesFor, getModule, isHiddenForSafety, outlinePlanned, TYPE_LABELS } from '@/content';
 import { useStore } from '@/state/store';
 
+// Unreviewed drafts show in development and in internal test builds (eas.json `preview`
+// sets EXPO_PUBLIC_INTERNAL_DRAFTS). Store builds never set it, so they show support only.
+const draftsVisible = () => __DEV__ || (typeof process !== 'undefined' && process.env.EXPO_PUBLIC_INTERNAL_DRAFTS === 'true');
+
 const SECTIONS: { type: ActivityType; title: string }[] = [
   { type: 'assessment', title: 'Assess' },
   { type: 'lesson', title: 'Understand' },
@@ -31,7 +35,7 @@ export default function ModuleScreen() {
     );
   }
 
-  if (!__DEV__ || !state.hydrated || !state.safetyScreenDone || state.safetyMode) {
+  if (!draftsVisible() || !state.hydrated || !state.safetyScreenDone || state.safetyMode) {
     return (
       <Screen>
         <ThemedText type="subtitle">This module is unavailable</ThemedText>
